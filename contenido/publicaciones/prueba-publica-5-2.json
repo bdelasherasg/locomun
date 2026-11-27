@@ -1,0 +1,53 @@
+{
+  "slug": "prueba-publica-5-2",
+  "tipo": "articulo",
+  "clase": "Análisis con prueba pública",
+  "serie": "Prueba pública",
+  "numero": 5,
+  "fecha": "2026-11-27",
+  "lectura_minutos": 20,
+  "autor": "Bernardo de Las Heras",
+  "cargo_autor": "Codirector de Lo Común",
+  "titulo": "La frontera agotada. Una prueba pública al gobierno: gabinete, Chile Vamos y relato",
+  "titulo_corto": "La frontera agotada: gabinete, Chile Vamos y relato",
+  "bajada": "Examina si el gobierno de José Antonio Kast puede seguir gobernando sin compartir la conducción política con los partidos de Chile Vamos. Sostiene que, con menos aprobación ciudadana y menos respaldo internacional, deberá entregarles más cargos y participación. Esa apertura tiene un costo: disuelve la distinción entre el Partido Republicano y la derecha tradicional y lo deja expuesto ante el Partido Nacional Libertario.",
+  "presentacion": [
+    "Examina la relación del gobierno con los partidos de <strong>Chile Vamos</strong>. Revisa el reparto de ministerios, la caída de la aprobación presidencial, los reveses de fuerzas afines en otros países y los votos que el gobierno necesita en el Congreso.",
+    "Aplica la distinción de Gramsci entre dominar y dirigir, y la idea de Laclau de <strong>frontera política</strong>, que separa un nosotros de un otro. Concluye que el gobierno deberá abrir el gabinete, con costo para la identidad republicana, y registra tres anticipaciones verificables."
+  ],
+  "resumen_portada": "El gobierno de Kast perdió aprobación y respaldo externo. El análisis anticipa que deberá dar más cargos y participación a Chile Vamos, con un costo para la identidad del Partido Republicano.",
+  "marco": "Dominio y dirección (Gramsci, 1975); hegemonía, frontera política y significantes (Laclau y Mouffe, 1985; Laclau, 2005); capital político como crédito fundado en el reconocimiento (Bourdieu, 1981); falsación (Popper, 1963)",
+  "fuentes": "Prensa nacional e internacional, resultados de las encuestas Cadem, Criteria y AtlasIntel publicados por medios, y bibliografía teórica",
+  "condicion": "La tesis queda refutada si al 30 de abril de 2027 no hubo un cambio de gabinete que sume al menos dos nuevos ministros de Renovación Nacional, la UDI o Evópoli y aumente el total de esos partidos.",
+  "conflictos": "Lo Común asesora a parlamentarios del espacio progresista y liberal. Este análisis no fue encargado por un cliente",
+  "revision": "Revisado por una persona distinta de su autor antes de publicarse",
+  "original": null,
+  "proxima_prueba": "30 de abril de 2027: verificación de las tres anticipaciones.",
+  "predicciones": [
+    {
+      "afirmacion": "Antes del 30 de abril de 2027 habrá un cambio de gabinete con al menos dos ministros de Renovación Nacional, la UDI o Evópoli que no lo integraban el 16 de noviembre de 2026, y esos partidos tendrán más ministros que en esa fecha.",
+      "refuta": "Al 30 de abril de 2027 no hubo cambio de gabinete, o lo hubo sin cumplir ambas condiciones.",
+      "verificacion": "30 abr. 2027",
+      "origen": "",
+      "estado": "pendiente",
+      "nota": ""
+    },
+    {
+      "afirmacion": "Si la primera se cumple, la aprobación entre quienes votaron por Kast en la segunda vuelta no superará, en las cuatro semanas siguientes al cambio, la última medición de Cadem anterior a él que informe ese grupo.",
+      "refuta": "Alguna medición de Cadem de ese periodo supera la anterior en más de tres puntos. Si Cadem no informa ese grupo, el resultado es indeterminado.",
+      "verificacion": "Cuatro semanas tras el cambio",
+      "origen": "",
+      "estado": "pendiente",
+      "nota": ""
+    },
+    {
+      "afirmacion": "Si la primera se cumple, el Partido Nacional Libertario no integrará el nuevo gabinete y, dentro de dos semanas, su presidente o su directiva calificarán el cambio como concesión a Chile Vamos o alejamiento del programa.",
+      "refuta": "Un militante de ese partido asume un ministerio, o su dirigencia respalda el cambio sin reservas.",
+      "verificacion": "Dos semanas tras el cambio",
+      "origen": "",
+      "estado": "pendiente",
+      "nota": ""
+    }
+  ],
+  "publicado_por": "bernardo"
+}
