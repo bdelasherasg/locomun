@@ -1,8 +1,20 @@
 {
  "sitio": "https://locomun.cl",
  "descripcion": "Resumen de la producción pública de Lo Común para que otros sitios la muestren, entre ellos Urgencias Kast, que lo lee cada tres horas. Al publicar una entrega o un estudio nuevo en locomun.cl, agréguelo aquí.",
- "actualizado": "2026-11-27",
+ "actualizado": "2026-12-01",
  "publicaciones": [
+  {
+   "serie": "",
+   "numero": null,
+   "titulo": "Dirección antes del dominio: China, Estados Unidos y la trampa de Tucídides",
+   "autor": "Bernardo de Las Heras y Esteban Pinto",
+   "fecha": "2026-12-01",
+   "fecha_texto": "1 de diciembre de 2026",
+   "minutos": 52,
+   "proxima_prueba": "",
+   "resumen": "Un ensayo sostiene que medir el poder de China y Estados Unidos por el tamaño de la economía, las armas y la tecnología deja fuera el consentimiento de su población.",
+   "url": "https://locomun.cl/analisis/direccion-antes-del-dominio-china-y-estados-unidos.html"
+  },
   {
    "serie": "Prueba pública",
    "numero": 5,
