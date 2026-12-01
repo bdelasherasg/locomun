@@ -64,7 +64,7 @@ Producción pública
 Cada publicación declara qué observación la refutaría y en qué fecha se verifica. Los resultados se publican aunque nos contradigan. Toda la producción pública se distribuye con licencia CC BY-SA 4.0.
 Ensayo teórico
 #### Dirección antes del dominio: China y Estados Unidos
-Un ensayo sostiene que medir el poder de China y Estados Unidos por el tamaño de la economía, las armas y la tecnología deja fuera el consentimiento de su población. La entrega Ensayo teórico está en Publicaciones.
+Un ensayo sostiene que medir el poder de China y Estados Unidos por el tamaño de la economía, las armas y la tecnología deja fuera el consentimiento de su población. La entrega Columna de análisis está en Publicaciones.
 Autor
 Bernardo de Las Heras y Esteban Pinto
 Fecha
@@ -200,6 +200,24 @@ Marco declarado
 Hegemonía, dirección, dominio y crisis orgánica (Gramsci, 1975); hegemonía en las relaciones internacionales (Cox, 1983); dominación sin hegemonía (Arrighi, 2005); sentido común (Gramsci, 1975); economía como capacidad de dar bienestar material a la población, definición normativa declarada con apoyo en Sen (1999)
 Fuentes
 Literatura académica y teórica, datos de organismos internacionales y de oficinas estadísticas, encuestas, informes de centros de estudio y prensa internacional
+Revisión
+Revisado por una persona distinta de su autor antes de publicarse
+Licencia
+CC BY-SA 4.0
+Columna de análisis · 1 de diciembre de 2026
+### Los nombres prohibidos de las mujeres afganas: un bulo que ya no alcanza para una guerra
+La columna examina la noticia, difundida en noviembre de 2026, de que los talibanes prohibieron los nombres de las mujeres en la provincia afgana de Balkh. Revisa qué se publicó, qué desmintió la activista citada como fuente y qué quedó sin sustento verificable.
+Con la noción de sentido común de Gramsci y otros autores, compara el caso con relatos usados antes para justificar decisiones de fuerza. Concluye que hoy el desmentido llega rápido y que un relato así resta credibilidad a quien lo difunde.
+Leer el artículo completo →
+Ficha epistémicaColumna de análisis
+Clase
+Columna de análisis
+Autor
+Bernardo de Las Heras
+Marco declarado
+Sentido común, dominio y dirección (Gramsci, 1981–2000); orientalismo (Said, 1978); justificación colonial (Spivak, 1988); retórica del rescate de la mujer musulmana (Abu-Lughod, 2013); capital simbólico (Bourdieu, 1997)
+Fuentes
+Prensa y portales de noticias, verificaciones, publicaciones en X, documentos de Estados Unidos, estudios sobre modelos de lenguaje y literatura teórica
 Revisión
 Revisado por una persona distinta de su autor antes de publicarse
 Licencia
@@ -972,6 +990,97 @@ Yicai. (2020, 27 de abril). China is likely first country to reach 96% urban hom
 - Conflictos de interés: el autor no declara conflictos de interés ni financiamiento externo para este ensayo.
 - Licencia: CC BY-SA 4.0.
 - Versión: Final (v13.4), 30 de noviembre de 2026.
+
+## Los nombres prohibidos de las mujeres afganas: un bulo que ya no alcanza para una guerra
+
+- Autor: Bernardo de Las Heras
+- Fecha: 1 de diciembre de 2026
+- Clase: Columna de análisis
+- Marco declarado: Sentido común, dominio y dirección (Gramsci, 1981–2000); orientalismo (Said, 1978); justificación colonial (Spivak, 1988); retórica del rescate de la mujer musulmana (Abu-Lughod, 2013); capital simbólico (Bourdieu, 1997)
+- Fuentes: Prensa y portales de noticias, verificaciones, publicaciones en X, documentos de Estados Unidos, estudios sobre modelos de lenguaje y literatura teórica
+- Revisión: Revisado por una persona distinta de su autor antes de publicarse
+- URL: https://locomun.cl/analisis/el-bulo-sobre-los-nombres-de-las-afganas.html
+
+Una supuesta orden talibán de borrar los nombres de las mujeres en la provincia de Balkh dio la vuelta al mundo y su propia fuente la desmintió en cinco días. En 1990, un falso testimonio sobre bebés kuwaitíes tardó más de un año en caer y alcanzó a justificar una guerra. ¿Qué cambió para que la misma clase de relato que antes justificaba una guerra hoy solo le reste credibilidad a quien lo difunde?
+
+A fines de noviembre de 2026 circuló por el mundo una noticia según la cual los talibanes habían prohibido los nombres de las mujeres en la provincia afgana de Balkh. Según los titulares, hospitales y oficinas debían llamarlas «Bibi» y, en algunos casos, «cabra» o «vaca». En cinco días, la activista citada como fuente desmintió haber dicho lo que se le atribuía, y las verificaciones posteriores no encontraron sustento para el resto.
+Esta columna sostiene que el caso muestra un procedimiento ya conocido y su pérdida de eficacia. La prensa occidental de referencia sigue produciendo relatos que confirman el sentido común con que Occidente justificó sus intervenciones, aunque las condiciones que les daban eficacia ya desaparecieron. El acceso a la información acortó el tiempo de la refutación por debajo del tiempo de la decisión política. Por eso el relato ya no produce dirección: la resta a quien lo emite y la traslada a quien lo refuta.
+### Qué se publicó y qué quedó en pie
+El 12 de noviembre, el medio afgano en el exilio Zan Times publicó con The Guardian una investigación sobre las barreras de las mujeres para recibir atención médica. En ella, personal de salud de Balkh relataba que funcionarios del ministerio de moralidad les habían instruido usar «Bibi», un tratamiento que significa abuela o señora, en lugar del nombre de las pacientes en fichas y recetas (Newscubby, 2026). La afirmación descansaba en testimonios protegidos y no en un documento escrito.
+El 23 de noviembre, El País publicó entrevistas con activistas sobre el mismo tema. Una de ellas, Laleh Osmany, conocida por la campaña #WhereIsMyName, que promovió el registro de los nombres de las madres en los documentos de identidad afganos, mencionó que a algunas mujeres se las llamaba «cabra» o «vaca». A partir de ahí, la cadena de reproducción fundió ambas cosas en un decreto. Un portal internacional tituló que los talibanes prohibían los nombres de las mujeres y ordenaban llamarlas «Bibi», «cabra» o «vaca» (Menafn, 2026).
+En los días siguientes la noticia se desarmó por partes:
+- El 28 de noviembre, Osmany aclaró en X que nunca dijo que los talibanes hubieran ordenado llamar «cabras» o «vacas» a las mujeres, ni que esos términos se usaran en documentos oficiales. Se refería a una práctica cultural de algunas zonas (Osmany, 2026; DOAM, 2026).
+- Ese mismo día, Haji Zaid, portavoz del gobernador de Balkh, negó que su oficina hubiera dado orden alguna sobre los nombres de las mujeres en los centros de salud (Zan TV, 2026).
+- La Dirección de Salud Pública de Balkh declaró que las pacientes siguen registradas con sus nombres. La BBC entrevistó a personal médico en Balkh, Kabul y Kunduz, que afirmó lo mismo, y el periodista Hafizullah Maroof consultó a más de media docena de personas sin que ninguna confirmara la prohibición (Cinemedios, 2026).
+- No apareció el documento de la supuesta instrucción, y la investigación de Zan Times y The Guardian constituye un solo trabajo periodístico, no dos fuentes independientes.
+El resultado admite una formulación precisa. La parte más difundida de la noticia fue desmentida por quien la habría dicho. La parte restante carece de sustento verificable: descansa en testimonios anónimos de una sola investigación, contradichos por todas las verificaciones posteriores. No consta que El País haya corregido su nota después de la aclaración de su propia fuente.
+### Por qué se creyó
+Una noticia sin documento ni confirmación independiente recorrió medios de varios continentes porque calzaba con un relato previo. Antonio Gramsci, el teórico de la hegemonía, llamó sentido común a la concepción del mundo que un bloque social difunde hasta que sus premisas dejan de examinarse (Gramsci, 1981–2000). Lo que confirma el sentido común no necesita prueba; lo que lo contradice la necesita doble.
+El relato en cuestión tiene historia académica. Edward Said describió cómo Occidente construyó un Oriente atrasado y cruel como reverso de su propia imagen (Said, 1978). Gayatri Spivak resumió la justificación colonial en una fórmula: «hombres blancos que salvan a mujeres de piel oscura de hombres de piel oscura» (Spivak, 1988, p. 296, traducción propia). Lila Abu-Lughod mostró que la retórica del rescate de la mujer afgana acompañó la invasión de 2001 (Abu-Lughod, 2013). El 17 de noviembre de ese año, por primera vez una primera dama dio el mensaje radial semanal del presidente de Estados Unidos, y Laura Bush lo dedicó a la brutalidad del régimen talibán contra las mujeres (Bush, 2001). La noticia de Balkh reprodujo ese relato punto por punto: un régimen bárbaro, mujeres sin nombre y una opinión pública occidental llamada a indignarse.
+Ese sentido común es racista y es falso. Es racista porque atribuye la barbarie a pueblos enteros por su religión y su origen, y reserva para Occidente el papel de civilizador; Said mostró que esa jerarquía entre culturas fue la base intelectual de la dominación colonial (Said, 1978). Es falso porque presenta a las sociedades musulmanas como un bloque homogéneo y a sus mujeres como víctimas sin voz que esperan ser rescatadas, cuando han sido ellas, como la propia Osmany con su campaña por el registro del nombre de las madres, quienes han dado la disputa por sus derechos (Abu-Lughod, 2013). La falsedad del relato no niega las restricciones que el régimen talibán impone efectivamente a las mujeres; consiste en convertir esas restricciones en prueba de la inferioridad de un pueblo y en mandato de intervención para otro.
+Un ejercicio simple expone el doble estándar. La versión viral del bulo afirmaba que se obligaba a las mujeres afganas a ser llamadas solo como parientes de un hombre (The Factum, 2026). Si eso hubiera sido cierto, en una cita médica en Balkh se llamaría a la paciente en voz alta por su vínculo con un varón. En Estados Unidos ocurre lo mismo con la mayoría de las mujeres casadas: en la sala de espera se las llama «Mrs.» seguido del apellido del marido, porque el 79 % de las estadounidenses casadas con un hombre adoptó ese apellido (Lin, 2023). La práctica que la prensa occidental presentó como prueba de la barbarie talibán es la que su propia sociedad aplica todos los días. El bulo, aun si hubiera sido cierto, describía una costumbre que Occidente comparte, y que se leyera como borrado de la identidad de las mujeres solo en un caso muestra que ese sentido común juzga la misma conducta según quién la practica.
+El mismo sentido común se reproduce en las herramientas con las que hoy se informa gran parte de la población. Según la propia empresa, los resúmenes generados por inteligencia artificial que Google ubica sobre los resultados de búsqueda llegaron en 2026 a más de 2.500 millones de usuarios al mes, cerca de un tercio de la población mundial (Dataconomy, 2026). Quien busca una noticia recibe primero la versión de un modelo de lenguaje, y estos modelos se entrenan sobre todo con textos del bloque occidental y heredan su punto de vista. Atari et al. (2023) mostraron que las respuestas de estos modelos a pruebas psicológicas se parecen a las de personas de sociedades occidentales, educadas, industrializadas, ricas y democráticas, y que la semejanza cae a medida que se comparan con poblaciones más distantes de ellas (r = −0,70). Tao et al. (2024) compararon cinco versiones de GPT con encuestas nacionales representativas y encontraron en todas valores semejantes a los de los países de habla inglesa y de Europa protestante. Naous et al. (2024) observaron que los modelos multilingües y los entrenados solo en árabe prefieren contenidos occidentales aun cuando se les escribe en árabe y en un contexto árabe.
+Durante la preparación de esta columna se consultó sobre la noticia a Claude, el modelo de lenguaje de Anthropic, y la consulta reprodujo el patrón que describen esos estudios. Se le pidió analizar una noticia que se había revelado falsa. El modelo buscó la noticia y los desmentidos de la autoridad talibán, pero no buscó si la fuente se había retractado, y la presentó como una afirmación en disputa. En sus primeras respuestas cometió cinco errores:
+- Dio más peso a la investigación de The Guardian y Zan Times que a quienes la desmentían.
+- Descartó el desmentido de la autoridad provincial por su origen y no por su contenido.
+- Ofreció como respaldo de la noticia restricciones que no tenían relación con ella.
+- Describió como simple falta de pruebas el hallazgo de la BBC, que entrevistó a personal médico que afirmaba lo contrario.
+- Atribuyó al autor una afirmación que no había hecho.
+El modelo reconoció estos errores solo después de que se le señalaran más de una vez. La pieza decisiva, la retractación pública de la activista citada como fuente, se la presentó el autor; el modelo la confirmó después. El sesgo no apareció como error aislado: orientó desde el principio qué se buscaba y qué se daba por cierto.
+### Un procedimiento con historia
+Amplificar relatos falsos o no verificados para justificar decisiones de fuerza tiene antecedentes documentados en la política exterior occidental. A fines del siglo XIX y comienzos del XX, la «misión civilizadora» acompañó la explotación del Estado Libre del Congo bajo Leopoldo II y la campaña alemana contra herero y nama en el actual Namibia, que Alemania reconoció oficialmente como genocidio en 2021. En ambos casos, la representación de un pueblo como bárbaro hizo aceptable para la opinión pública metropolitana lo que ocurría en el territorio.
+En el siglo XX el procedimiento se repitió con relatos puntuales, y una variable permite compararlos: el tiempo entre la publicación del relato y su desmentido, frente al momento en que el relato ya había servido de justificación política.
+Caso
+Publicación del relato
+Desmentido
+Decisión tomada antes del desmentido
+Segundo ataque en el golfo de Tonkín
+Agosto de 1964
+2005, con la desclasificación del estudio de la NSA (Hanyok, 2001/2005)
+Resolución del golfo de Tonkín y escalada en Vietnam
+Incubadoras de Kuwait
+Octubre de 1990
+Enero de 1992 (MacArthur, 1992)
+Guerra del Golfo
+Armas de destrucción masiva en Irak
+2002 y 2003
+2004 (Central Intelligence Agency, 2004)
+Invasión de Irak
+Nombres de mujeres en Balkh
+23 de noviembre de 2026
+28 de noviembre de 2026
+Ninguna
+El caso de las incubadoras es el más próximo al de Balkh. El 10 de octubre de 1990, una adolescente identificada solo como Nayirah declaró ante el Caucus de Derechos Humanos del Congreso de Estados Unidos que había visto a soldados iraquíes sacar bebés de sus incubadoras y dejarlos morir. Senadores y el presidente George H. W. Bush citaron el testimonio para justificar la acción militar. En enero de 1992 se supo que Nayirah era hija del embajador de Kuwait en Washington y que su declaración formaba parte de una campaña de la firma de relaciones públicas Hill & Knowlton, contratada por el gobierno kuwaití (MacArthur, 1992). El desmentido llegó un año después de la guerra.
+### Por qué hoy resta dirección
+Gramsci distinguió dos formas de supremacía de un grupo: el dominio, que se ejerce por la coerción, y la dirección, que se obtiene por el consenso de quienes la aceptan (Gramsci, 1981–2000). El consenso depende de la credibilidad de quien dirige. Durante el siglo XX, un relato como el de las incubadoras podía sostener la dirección porque su desmentido llegaba cuando la decisión ya era irreversible. El costo de la mentira se pagaba tarde y lo absorbía la historia.
+En 2026 esa secuencia se invirtió. El bulo de Balkh se desmintió en cinco días, y el desmentido no vino de la prensa de referencia que lo difundió. Vino de la propia activista, desde su cuenta en X; de verificadores independientes, como el fact-check publicado por la iniciativa DOAM (2026); de medios en otras lenguas, como Cinemedios (2026); y de la BBC, que entrevistó a personal médico afgano. El historial de los casos anteriores agrava el efecto: un lector que conoce lo ocurrido con las incubadoras o con las armas de Irak tiene motivos para desconfiar antes de que llegue el desmentido.
+Cabe pensar que el resultado tiene un signo contrario al buscado. Pierre Bourdieu describió el capital simbólico como el crédito que un agente acumula ante otros y que le permite ser creído (Bourdieu, 1997). Un medio que difunde una afirmación desmentida por su fuente, y que no la corrige, gasta ese capital. El crédito que pierde lo ganan quienes refutaron el bulo, incluido el régimen talibán, que obtuvo un desmentido fácil sobre una restricción inexistente.
+Puede objetarse que la pérdida de eficacia se debe a la menor capacidad de Estados Unidos para intervenir después de su retiro de Afganistán en 2021, y no al acceso a la información. Ambos procesos coinciden y se refuerzan. El dominio retrocede, y el relato que antes acompañaba a la coerción ya no alcanza a sostener el consenso por sí solo. Estados Unidos perdió además el control que ejercía sobre la circulación mundial de la información: las plataformas, los verificadores y los públicos ya no dependen de unas pocas agencias y cadenas occidentales para saber qué ocurrió en una provincia afgana.
+### Una mentira que ya no alcanza
+El caso de Balkh muestra a un bloque que recurre a un relato cuya eficacia ya se agotó. La prensa occidental de referencia publicó sin verificar una afirmación que confirmaba su sentido común, la vio desmentida por su propia fuente y no la corrigió. Esa omisión agrava la falta original: la verdad de hecho se pierde tanto al publicar el error como al mantenerlo después de conocerlo.
+Hace dos o tres décadas, un relato así podía acompañar una guerra. Hoy solo alcanza a erosionar la credibilidad de quien lo emite. Todo indica que la dirección en el mundo contemporáneo se disputa en el terreno de la verificación, y que allí el centro ya no tiene la ventaja. El costo lo pagan también las mujeres afganas: cada denuncia falsa sobre ellas debilita la credibilidad de las restricciones que sí están documentadas.
+### Referencias
+Abu-Lughod, L. (2013). Do Muslim women need saving? Harvard University Press.
+Atari, M., Xue, M. J., Park, P. S., Blasi, D. E. y Henrich, J. (2023). Which humans? PsyArXiv. https://doi.org/10.31234/osf.io/5b26t
+Bourdieu, P. (1997). Razones prácticas: Sobre la teoría de la acción. Anagrama.
+Bush, L. (2001, 17 de noviembre). Radio address by Mrs. Bush [Mensaje radial]. The White House. https://georgewbush-whitehouse.archives.gov/news/releases/2001/11/20011117.html
+Central Intelligence Agency. (2004). Comprehensive report of the Special Advisor to the DCI on Iraq's WMD.
+Cinemedios. (2026). ¿Las mujeres de Afganistán ya no tienen nombre? Lo que sabemos del Talibán y la noticia viral. https://cinemedios.com/noticias/afganistan-taliban-mujeres-nombres-desinformacion/
+Dataconomy. (2026, 12 de junio). Google says AI Overviews reach 2.5 billion monthly users. https://dataconomy.com/2026/06/12/ai-overviews-25-billion-monthly-users/
+DOAM. (2026). Fact check: Did the Taliban order women to be called "goats" or "cows"? https://doamuslims.substack.com/p/fact-check-did-the-taliban-order
+Gramsci, A. (1981–2000). Cuadernos de la cárcel (V. Gerratana, Ed.; 6 vols.). Era.
+Hanyok, R. J. (2001/2005). Skunks, bogies, silent hounds, and the flying fish: The Gulf of Tonkin mystery, 2–4 August 1964. Cryptologic Quarterly, 19(4)–20(1). National Security Agency.
+Lin, L. (2023, 7 de septiembre). About 8 in 10 women in opposite-sex marriages say they took their husband's last name. Pew Research Center. https://www.pewresearch.org/short-reads/2023/09/07/about-eight-in-ten-women-in-opposite-sex-marriages-say-they-took-their-husbands-last-name/
+MacArthur, J. R. (1992, 6 de enero). Remember Nayirah, witness for Kuwait? The New York Times.
+Menafn. (2026). Taliban bans women's names in Afghanistan, orders them to be called 'Bibi', 'goat' or 'cow': Reports. https://menafn.com/1112031219/Taliban-Bans-Womens-Names-In-Afghanistan-Orders-Them-To-Be-Called-Bibi-Goat-Or-Cow-Reports
+Naous, T., Ryan, M. J., Ritter, A. y Xu, W. (2024). Having beer after prayer? Measuring cultural bias in large language models. En Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Vol. 1, pp. 16366–16393). https://doi.org/10.18653/v1/2024.acl-long.862
+Newscubby. (2026, 28 de noviembre). Taliban reportedly strip women's names from records in Balkh. https://www.newscubby.com/briefings/taliban-balkh-women-names-bibi-medical-records-november-28-2026
+Osmany, L. [@LalehOsmany]. (2026, 28 de noviembre). [Aclaración sobre lo publicado acerca de los nombres de las mujeres en Balkh] [Publicaciones en X]. https://x.com/LalehOsmany/status/2126742389884665895 y https://x.com/LalehOsmany/status/2126742393823297688
+Said, E. W. (1978). Orientalism. Pantheon Books.
+Spivak, G. C. (1988). Can the subaltern speak? En C. Nelson y L. Grossberg (Eds.), Marxism and the interpretation of culture (pp. 271–313). University of Illinois Press.
+Tao, Y., Viberg, O., Baker, R. S. y Kizilcec, R. F. (2024). Cultural bias and cultural alignment of large language models. PNAS Nexus, 3(9), pgae346. https://doi.org/10.1093/pnasnexus/pgae346
+The Factum. (2026, 27 de noviembre). In Afghanistan's Balkh province, Taliban morality officials ordered clinics to stop using women's real names and write "Bibi" instead. https://thefactum.ai/articles/452fda8b-7a93-42da-b0eb-2f76ef38417c
+Zan TV. (2026). 'Bibi' instead of women's real names; new Taliban restriction. https://www.zantvnetwork.com/post/bibi-instead-of-women-s-real-names-new-taliban-restriction
 
 ## La frontera agotada. Una prueba pública al gobierno: gabinete, Chile Vamos y relato
 
