@@ -385,7 +385,7 @@ SECCIONES.forEach(([v, , ruta], k) => escribir(v === 'inicio' ? 'index.html' : r
 /* ---------- feed compartido (lo lee Urgencias Kast) ---------- */
 const feedRuta = 'contenido/feed.json';
 const feedPrevio = fs.existsSync(path.join(RAIZ, feedRuta)) ? JSON.parse(leer(feedRuta)) : {};
-const hoy = new Date().toISOString().slice(0, 10);
+const hoy = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Santiago' }).format(new Date()); // fecha de Chile, no UTC
 const feed = {
   sitio: 'https://locomun.cl',
   descripcion: feedPrevio.descripcion || 'Resumen de la producción pública de Lo Común para que otros sitios la muestren.',
