@@ -1,0 +1,28 @@
+{
+  "slug": "prueba-publica-7",
+  "tipo": "articulo",
+  "clase": "Análisis con prueba pública",
+  "serie": "Prueba pública",
+  "numero": 7,
+  "fecha": "2026-12-03",
+  "lectura_minutos": 15,
+  "autor": "Esteban Pinto",
+  "cargo_autor": "Codirector de Lo Común",
+  "titulo": "Del relato al hemiciclo: auditoría final sobre el cruce Mirosevic–PDG y la votación de la Acusación Constitucional contra Fernando Rabat",
+  "titulo_corto": "Cruce Mirosevic–PDG y acusación contra Rabat",
+  "bajada": "Entre el 14 y el 30 de noviembre de 2026, el Observatorio auditó el cruce del senador Vlado Mirosevic con el Partido de la Gente en redes, prensa y votaciones de la Cámara. Concluye que la acusación constitucional contra el ministro Fernando Rabat fue rechazada por dos votos y que los registros no acreditan un «cogobierno» del PDG con el Presidente.",
+  "presentacion": [
+    "Examina el cruce entre el senador <strong>Vlado Mirosevic</strong> y el Partido de la Gente (PDG), que lo acusó de operar como «cogobierno» del Presidente Kast. Revisa el período entre el 14 y el 30 de noviembre de 2026, hasta la votación de la acusación constitucional contra el ministro Fernando Rabat.",
+    "Contrasta titulares de prensa, publicaciones en Meta y votaciones nominales de la Cámara, y distingue hechos, inferencias y evaluación de falsación. Informa que la acusación fue rechazada por dos votos, que 10 de 15 parlamentarios del PDG votaron a favor y que la predicción N.° 6 de Prueba Pública N.° 2 quedó <strong>corroborada</strong>."
+  ],
+  "resumen_portada": "Auditoría del cruce Mirosevic–PDG y de la votación que rechazó por dos votos la acusación contra el ministro Rabat. Cierra una predicción registrada.",
+  "marco": "Hegemonía y fronteras políticas (Laclau y Mouffe, 1985; Laclau, 2005); agonismo (Mouffe, 2005); populismo como ideología delgada (Mudde, 2004; Taggart, 2000); democracia de audiencia (Manin, 1997); encuadres (Lakoff, 2004; Entman, 1993); decodificación de audiencias (Hall, 1980); verdad de hecho (Arendt, 1967); ética de la responsabilidad y realismo político (Weber, 1919; Rochau, 1853); dominio y dirección (Gramsci, 1975); Índice de Cohesión de Rice (Rice, 1925)",
+  "fuentes": "Registros legislativos de la Cámara (votación nominal del 30 de noviembre y partidas del Presupuesto 2027), bases Cámara Abierta y Voto Visible, titulares de prensa nacional, paneles de radio y televisión, y publicaciones públicas en Instagram y Facebook.",
+  "condicion": "Cada hipótesis trae su regla de evaluación fijada el 24 de noviembre; la tesis fuerte del «cogobierno» se refuta si la mayoría del PDG vota para destituir al ministro Rabat.",
+  "conflictos": "Lo Común asesora a parlamentarios del espacio progresista y liberal. Este análisis no fue encargado por un cliente",
+  "revision": "Sin revisión previa por una persona distinta de su autor",
+  "original": null,
+  "proxima_prueba": "",
+  "predicciones": [],
+  "publicado_por": "bernardo"
+}
