@@ -5,6 +5,18 @@
  "publicaciones": [
   {
    "serie": "Prueba pública",
+   "numero": 7,
+   "titulo": "Del relato al hemiciclo: auditoría final sobre el cruce Mirosevic–PDG y la votación de la Acusación Constitucional contra Fernando Rabat",
+   "autor": "Esteban Pinto",
+   "fecha": "2026-12-03",
+   "fecha_texto": "3 de diciembre de 2026",
+   "minutos": 15,
+   "proxima_prueba": "",
+   "resumen": "Auditoría del cruce Mirosevic–PDG y de la votación que rechazó por dos votos la acusación contra el ministro Rabat. Cierra una predicción registrada.",
+   "url": "https://locomun.cl/analisis/prueba-publica-7.html"
+  },
+  {
+   "serie": "Prueba pública",
    "numero": 6,
    "titulo": "¿Obstrucción política o cuello de botella legislativo? Auditoría de hechos y consistencia sobre el cruce entre La Moneda y la Comisión de Constitución del Senado",
    "autor": "Esteban Pinto",

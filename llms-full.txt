@@ -62,15 +62,13 @@ Llamamos acción comunicativa correcta a la que reúne estas cinco condiciones. 
 Producción pública
 ### Publicamos lo que hacemos, con sus fuentes y sus fechas de prueba
 Cada publicación declara qué observación la refutaría y en qué fecha se verifica. Los resultados se publican aunque nos contradigan. Toda la producción pública se distribuye con licencia CC BY-SA 4.0.
-Prueba públicaN.° 6
-#### Cruce entre La Moneda y la Comisión de Constitución
-Contrasta con registros de tramitación la acusación de «obstrucción política» del Presidente Kast al presidente de la Comisión de Constitución del Senado. La entrega N.° 5 está en Publicaciones.
+Prueba públicaN.° 7
+#### Cruce Mirosevic–PDG y acusación contra Rabat
+Auditoría del cruce Mirosevic–PDG y de la votación que rechazó por dos votos la acusación contra el ministro Rabat. Cierra una predicción registrada. La entrega N.° 6 está en Publicaciones.
 Autor
 Esteban Pinto
 Fecha
 3 de diciembre de 2026
-Próxima prueba
-Viernes 18 de diciembre de 2026
 Leer el artículo →
 Monitor económico2 estudios
 #### Desempleo y fractura estructural en la Región de Valparaíso
@@ -188,6 +186,26 @@ URL: https://locomun.cl/publicaciones.html
 Publicaciones
 ## Análisis expuestos a la prueba de los hechos
 Publicamos análisis propios y de autores externos con los mismos criterios. Cada uno declara su marco, sus fuentes y, cuando hace una afirmación sobre el futuro, el dato y la fecha que la pondrán a prueba.
+Serie Prueba pública · N.° 7 · 3 de diciembre de 2026
+### Del relato al hemiciclo: auditoría final sobre el cruce Mirosevic–PDG y la votación de la Acusación Constitucional contra Fernando Rabat
+Examina el cruce entre el senador Vlado Mirosevic y el Partido de la Gente (PDG), que lo acusó de operar como «cogobierno» del Presidente Kast. Revisa el período entre el 14 y el 30 de noviembre de 2026, hasta la votación de la acusación constitucional contra el ministro Fernando Rabat.
+Contrasta titulares de prensa, publicaciones en Meta y votaciones nominales de la Cámara, y distingue hechos, inferencias y evaluación de falsación. Informa que la acusación fue rechazada por dos votos, que 10 de 15 parlamentarios del PDG votaron a favor y que la predicción N.° 6 de Prueba Pública N.° 2 quedó corroborada.
+Leer el artículo completo →
+Ficha epistémicaN.° 7
+Clase
+Análisis con prueba pública
+Autor
+Esteban Pinto
+Marco declarado
+Hegemonía y fronteras políticas (Laclau y Mouffe, 1985; Laclau, 2005); agonismo (Mouffe, 2005); populismo como ideología delgada (Mudde, 2004; Taggart, 2000); democracia de audiencia (Manin, 1997); encuadres (Lakoff, 2004; Entman, 1993); decodificación de audiencias (Hall, 1980); verdad de hecho (Arendt, 1967); ética de la responsabilidad y realismo político (Weber, 1919; Rochau, 1853); dominio y dirección (Gramsci, 1975); Índice de Cohesión de Rice (Rice, 1925)
+Fuentes
+Registros legislativos de la Cámara (votación nominal del 30 de noviembre y partidas del Presupuesto 2027), bases Cámara Abierta y Voto Visible, titulares de prensa nacional, paneles de radio y televisión, y publicaciones públicas en Instagram y Facebook.
+Condición de refutación
+Cada hipótesis trae su regla de evaluación fijada el 24 de noviembre; la tesis fuerte del «cogobierno» se refuta si la mayoría del PDG vota para destituir al ministro Rabat.
+Revisión
+Sin revisión previa por una persona distinta de su autor
+Licencia
+CC BY-SA 4.0
 Serie Prueba pública · N.° 6 · 3 de diciembre de 2026
 ### ¿Obstrucción política o cuello de botella legislativo? Auditoría de hechos y consistencia sobre el cruce entre La Moneda y la Comisión de Constitución del Senado
 Examina el cruce público entre el Presidente José Antonio Kast y el senador Vlado Mirosevic, presidente de la Comisión de Constitución del Senado. Kast sostiene que hay obstrucción política en proyectos de seguridad e inmigración. Mirosevic sostiene que el Ejecutivo falta a la verdad.
@@ -773,6 +791,294 @@ Si cambiamos los datos que pedimos, el uso que les damos o los servicios con que
 Última actualización: 15 de noviembre de 2026.
 
 # Publicaciones
+
+## Del relato al hemiciclo: auditoría final sobre el cruce Mirosevic–PDG y la votación de la Acusación Constitucional contra Fernando Rabat
+
+- Autor: Esteban Pinto
+- Fecha: 3 de diciembre de 2026
+- Clase: Análisis con prueba pública
+- Serie: Prueba pública N.° 7
+- Marco declarado: Hegemonía y fronteras políticas (Laclau y Mouffe, 1985; Laclau, 2005); agonismo (Mouffe, 2005); populismo como ideología delgada (Mudde, 2004; Taggart, 2000); democracia de audiencia (Manin, 1997); encuadres (Lakoff, 2004; Entman, 1993); decodificación de audiencias (Hall, 1980); verdad de hecho (Arendt, 1967); ética de la responsabilidad y realismo político (Weber, 1919; Rochau, 1853); dominio y dirección (Gramsci, 1975); Índice de Cohesión de Rice (Rice, 1925)
+- Fuentes: Registros legislativos de la Cámara (votación nominal del 30 de noviembre y partidas del Presupuesto 2027), bases Cámara Abierta y Voto Visible, titulares de prensa nacional, paneles de radio y televisión, y publicaciones públicas en Instagram y Facebook.
+- Condición de refutación: Cada hipótesis trae su regla de evaluación fijada el 24 de noviembre; la tesis fuerte del «cogobierno» se refuta si la mayoría del PDG vota para destituir al ministro Rabat.
+- Revisión: Sin revisión previa por una persona distinta de su autor
+- URL: https://locomun.cl/analisis/prueba-publica-7.html
+
+Entre el 14 y el 30 de noviembre de 2026, el Observatorio auditó el cruce del senador Vlado Mirosevic con el Partido de la Gente en redes, prensa y votaciones de la Cámara. Concluye que la acusación constitucional contra el ministro Fernando Rabat fue rechazada por dos votos y que los registros no acreditan un «cogobierno» del PDG con el Presidente.
+
+##### Ficha epistémica y de trazabilidad (Protocolo de Publicación · Herramienta 14)
+Clase de publicación: Informe final de Prueba Pública con verificación empírica multiplataforma y cierre de predicción pre-registrada.
+Línea de trabajo: Observatorio de Coherencia · Estrategia e Incidencia (locomun.cl y urgenciaskast.cl).
+Ventana completa auditada: Viernes 13 de noviembre al martes 1 de diciembre de 2026 (cubriendo desde el emplazamiento inicial del Partido Liberal hasta el cierre de la votación en la Sala de la Cámara de Diputadas y Diputados el lunes 30 de noviembre y las reacciones posteriores).
+Convenciones de rigor metodológico: Conforme al protocolo del Laboratorio, este documento separa explícitamente los hechos verificables ([H]), las inferencias analíticas ([I]) y la evaluación de condiciones de falsación ([F]), acompañados de su nivel de confianza (A: alta; M: media; B: baja).
+Marco teórico declarado: Teoría de la hegemonía y fronteras políticas (Laclau y Mouffe, 1985; Laclau, 2005); agonismo democrático (Mouffe, 2005); caracterización del populismo como ideología delgada (Mudde, 2004; Taggart, 2000); democracia de audiencia y personalización (Manin, 1997); psicología social de los encuadres (Lakoff, 2004; Entman, 1993); decodificación de audiencias (Hall, 1980); verdad de hecho (Arendt, 1967); ética de la responsabilidad y realismo político (Weber, 1919; Rochau, 1853); dominio y dirección (Gramsci, 1975); e Índice de Cohesión de Rice (Rice, 1925).
+● ●Herramientas aplicadas: Herramientas 3 (Encuadres), 4 (Frontera y significantes), 6 (Trazabilidad y personalización), 7 (Compromisos de gestión vs. resultado), 8 (Índice de Coherencia), 10 (Correlación de fuerzas y costo de oportunidad), 12 (Recepción de audiencias), 14 (Prueba Pública) y 15 (Libro de Códigos). Estándar de neutralidad y revisión: Este informe evalúa la eficacia estratégica y la
+correspondencia entre palabra y acto de todos los actores involucrados bajo las mismas reglas documentales, sin pronunciarse sobre el mérito ideológico de sus proyectos. Todo actor medido dispone de derecho a réplica documental con incorporación fechada.
+##### Resumen ejecutivo
+Entre el 14 y el 30 de noviembre de 2026, el sistema político chileno vivió un episodio ejemplar de tensión entre comunicación digital, cálculo parlamentario y coherencia verificable: el cruce abierto por el senador Vlado Mirosevic (Partido Liberal) contra Franco Parisi y el Partido de la Gente (PDG), acusándolos de operar como un «cogobierno» del presidente José Antonio Kast, en la antesala de la Acusación Constitucional (AC) contra el ministro de Justicia, Fernando Rabat.
+Tras someter el ciclo completo a una auditoría empírica en redes sociales, prensa nacional, registros de votación nominal del Congreso y el desenlace de la sesión en Sala del lunes 30 de noviembre, Lo Común establece cuatro conclusiones verificables:
+1. El PDG inclinó efectivamente la balanza y salvó al ministro por dos votos ([H]):
+La AC contra Fernando Rabat fue rechazada en la Sala de la Cámara por 75 votos a favor, 69 en contra y 9 abstenciones sobre 153 diputados presentes (quórum requerido: 77 votos). Con libertad de acción, los 15 parlamentarios vinculados al PDG (14 de bancada formal más 1 independiente ex-PDG) se dividieron en 10 a favor, 2 en contra y 3 abstenciones, confirmando su rol estructural de actor bisagra sin responsabilidad de resultados.
+2. Paradoja comunicacional del Partido Liberal ([H] + [I]): La ofensiva de Mirosevic
+logró instalar el debate inicial y concentró casi la mitad de las interacciones digitales del cruce, pero con cero despliegue de su bancada o estructura partidaria. En los titulares de prensa depurados (𝑛 = 28), la tesis del «cogobierno» alcanzó apenas el 21 %, superada por el contramarco de autonomía del PDG («nadie nos da órdenes», 43 %) y por el choque entre Parisi y el vocero de Gobierno Gonzalo Arenas (36 %).
+3. Los votos acreditan colaboración presupuestaria transaccional, no
+«cogobierno» ([H] + [I]): Los registros nominales de noviembre muestran que el PDG facilitó partidas clave del Presupuesto 2027 (como Justicia por 12 votos contra 1), pero exhibió alta dispersión interna (Índice de Cohesión de Rice de 0,53 en la votación de la AC) y dos tercios de su bloque votaron finalmente para destituir al ministro Rabat, refutando la tesis fuerte de blindaje incondicional al Ejecutivo.
+4. Cierre de Predicción Registrada ([H]): Se corrobora la sexta predicción registrada
+por este Observatorio en Prueba Pública N.° 2: el Presidente mantuvo a Fernando Rabat en el cargo hasta la votación en la Cámara. Con ello se ejecutó el Escenario 2 proyectado por nuestra matriz de correlación de fuerzas (blindaje hasta el límite): La Moneda evitó la destitución en el Senado, pero pagó el costo de oportunidad máximo de quedar expuesta al arbitraje de una bancada fragmentada.
+##### 1. El desenlace legislativo verificable ([H], lunes 30 de noviembre de 2026)
+1.1. Resultado oficial de la sesión en Sala
+● ●Ausencia de cuestión previa: La defensa del ministro Fernando Rabat, encabezada por el abogado Juan Ignacio Piña, declinó interponer reparos formales al inicio de la sesión, pasando directamente al debate y votación de admisibilidad sobre el fondo del libelo acusatorio. Cómputo global en la Cámara: Con 153 diputados presentes en Sala (y solo dos
+ausencias registradas: Jaime Mulet por viaje al exterior y Marlene Pérez por licencia médica, sin aplicación de pareos efectivos), el quórum constitucional de mayoría absoluta de los presentes se fijó en 77 votos.
+●Asistencia de parlamentarios con licencias médicas previas: Concurrieron○ ○ ○Votos a favor: 75 Votos en contra: 69 Abstenciones: 9 (reglamentariamente computan contra la aprobación al impedir alcanzar el quórum requerido; la acusación quedó a 2 votos de prosperar).
+presencialmente a votar diputados que registraban licencias médicas en los días previos, entre ellos Francisca Bello (FA), Andrés Celis (RN) y las diputadas del PDG Pamela Jiles y Zandra Parisi.
+1.2. Desglose nominal exacto de la bancada del PDG
+Tras oficializar la libertad de acción, los 15 diputados asociados al bloque del PDG (14 integrantes formales de comité más el diputado independiente ex-PDG Cristián Contreras, contabilizado en el bloque por los registros parlamentarios de prensa) votaron divididos de la siguiente manera:
+Sentido del
+voto (30 nov.N.° de votosDiputados nominadosObservación metodológica
+2026)
+- Pamela Jiles, Zandra
+- Parisi, Fabián
+- Ossandón, Lilian
+- Dos tercios del bloque
+- Betancurt, Cristián
+A favor de la
+- (66,7 %) votó para
+- 10 Contreras (Ind. ex-PDG),
+AC
+- aprobar el libelo y
+- Alex Nahuelquín, Paula
+- destituir al ministro.
+- Olmos, Tamara Ramírez,
+- Eileen Urqueta y
+- Guillermo Valdés.
+- Ambos figuraban en la nómina de tres indecisos
+En contra de la AC2Javier Olivares y Roberto Arroyo.críticos identificada
+- previamente por este Observatorio.
+- Sus 3 abstenciones, sumadas a los 2 votos en
+- Juan Marcelo Valenzuela
+- contra, totalizaron 5
+- (jefe de bancada),
+Abstención 3 votos no favorables
+- Patricio Briones y Flor
+- dentro del bloque,
+- Contreras.
+- impidiendo alcanzar los 77 votos necesarios.
+1.3. Reacciones posteriores y estado institucional del ministro Rabat
+- Continuidad en el cargo: Al archivarse el libelo en la Cámara sin pasar al Senado,
+Fernando Rabat se mantiene en ejercicio como ministro de Justicia y Derechos Humanos. En un punto de prensa desde el Patio de los Naranjos junto al vocero Gonzalo Arenas, Rabat señaló: «Es un resultado que nos da tranquilidad, pero no satisfacción, porque estamos con una legislación de rebaja de condenas que presenta importantes vacíos y, por lo tanto, el desafío es, a partir de mañana, trabajar en su derogación».
+- Justificación de los voceros del PDG: Tras abstenerse, el jefe de bancada Juan
+Marcelo Valenzuela rechazó los emplazamientos opositores calificándolos de «un fariseísmo impresentable» y recordando el voto anterior de sectores opositores en la acusación contra la jueza Silvana Donoso. En contraste, el diputado Fabián Ossandón justificó su voto favorable señalando: «Siempre estaré del lado de las víctimas, de sus familias y de la gente. Jamás del lado de los violadores ni de los abusadores sexuales». Ni Franco Parisi ni Vlado Mirosevic emitieron declaraciones nuevas durante las primeras horas posteriores al cierre de la votación.
+##### 2. Auditoría multiplataforma: medios, redes y registros legislativos (14 al 30 de noviembre)
+2.1. Share of Voice en prensa, radio y televisión (Herramientas 3 y 12)
+El análisis de la muestra depurada de titulares informativos publicados en portales nacionales y regionales entre el 14 y el 23 de noviembre (𝑛 = 28, excluyendo notas previas fuera de ventana) junto a paneles políticos (Tolerancia Cero, Mesa Central, Radio Cooperativa y Radio 13C) confirma que el Partido Liberal abrió la agenda el 14 de noviembre, pero perdió el control del encuadre a partir del día siguiente:
+Encuadre dominanteProporciónDinámica comunicacional verificada
+en el titular (n=28)depurada([H] + [I])
+1. Autonomía del PDG
+(«Nadie nos da órdenes» / «libertad de43 %La respuesta coral de Zandra Parisi, Fabián Ossandón, Roberto Arroyo y
+acción»)Lilian Betancurt convirtió la crítica de
+- subordinación en una consigna corta, identitaria y altamente portable en titulares.
+- Tras los dichos del vocero Arenas en Tolerancia Cero (16–17 nov.)
+2. Choque Parisi–La
+- calificando al PDG como un «cúmulo de
+Moneda (Caso Gonzalo 36 %
+- deseos», Parisi reapropió el insulto
+Arenas / críticas a Kast)
+- como orgullo de clase media y desplazó al PL del centro noticioso.
+- Quedó encapsulada en la apertura del
+3. Tesis del14 de noviembre y en notas de réplica;
+«cogobierno» (Emplazamiento de21 %explicar votaciones presupuestarias requería argumentación técnica que
+Mirosevic)perdió tracción frente a consignas
+- breves.
+2.2. Ecosistema Meta, decodificación de audiencias (Hall) y personalización (Herramientas 6 y 12)
+La auditoría de publicaciones públicas recuperadas en Instagram y Facebook entre el 18 y el 23 de noviembre (9 piezas principales: 3 registros de Vlado Mirosevic equivalentes a 2 contenidos, y 6 piezas de figuras/cuentas del PDG) arroja tres hallazgos operativos:
+Métrica en muestra pública Meta (18–23 nov.)Vlado Mirosevic (3 registros)Piezas del PDG (6 registros)Participación de Mirosevic
+Me gusta12.50013.27048,5 %
+Comentarios5.0004.61852,0 %
+Hiperpersonalización sin respaldo partidario ([H]): Durante toda la quincena no se registró ninguna publicación institucional en @liberales_chile ni intervenciones de los 3 diputados del Partido Liberal vinculadas al cruce sobre el PDG (la única aparición en prensa de un diputado liberal correspondió a Luis Malla el 10 de noviembre en el debate presupuestario con Hacienda). Toda la visibilidad, y todo el desgaste de rostridad, recayó exclusivamente en Vlado Mirosevic.
+- Recepción en audiencias y efecto «ataque en pinza» ([I]): En la clasificación
+cualitativa de los hilos de comentarios de Mirosevic (aplicando la tipología de Stuart Hall), el apoyo explícito al senador se estimó en 28 %, frente a un 42 % de defensa del PDG («nadie nos da órdenes», «es el niñito de los mandados de Elizalde y Boric») y un 30 % de desafección transversal («todos los políticos son iguales»). Tras el exabrupto de Gonzalo Arenas, los comentaristas independientes dejaron de leer a Mirosevic como un fiscalizador autónomo para encuadrarlo junto al Gobierno como parte de un ataque concertado del establishment contra Parisi.
+2.3. Contraste legislativo: ¿tenía sustento fáctico la tesis del «cogobierno»? (Herramientas 8 y 15)
+Para auditar la veracidad material de las afirmaciones de Mirosevic, contrastamos cada componente de su emplazamiento con los registros nominales de votación de la Cámara en noviembre de 2026 (Cámara Abierta y Voto Visible):
+Componente de la acusación de MirosevicEvidencia nominal verificada en noviembre de 2026 ([H])Veredicto empírico (Observatorio Lo Común)
+- En la votación separada de la
+- Acreditado. El PDG
+- Partida 10 (Ministerio de
+- facilitó la aprobación
+- Justicia, 11 nov.), el PDG votó
+- presupuestaria de la
+1. Aprobó
+- 12 a favor, 1 en contra y 1 sin
+- cartera, aunque aprobar
+partidas del
+- votar (aprobada 85–59), y votó
+- recursos de servicios
+Presupuesto
+- 13 en contra y 1 ausente frente
+- judiciales no equivale
+2027
+- a una indicación opositora
+- jurídicamente a respaldar
+- (Manouchehri) que rebajaba a
+- los decretos del ministro
+- $1 una glosa de Justicia.
+- Rabat.
+- En Partida 08 (Hacienda, 10
+- nov.), el PDG votó dividido (5 a
+2. «Aprobarlefavor en Tesorerías). SusNo acreditado /
+todo» a Kast yindicadores de cohesión en elContradicho. No existe
+actuar comoPresupuesto oscilaron entre 54obediencia automática ni
+bloque% y 77 % (Partida 07), 62 %disciplina monolítica de
+disciplinado(Partida 10) y 58 %–75 %
+- coalición.
+- (Partida 16), con descuelgues
+- recurrentes.
+3. AprobarEn noviembre solo se tramitaron
+rebajas de impuestos a grandes empresas deen Comisión de Hacienda iniciativas sobre combustibles (Boletines 18.885-05 y 18.887-07) y firma electrónicaSin votación de Sala verificada en el período auditado.
+Quiroz(18.286-03).
+4. «Defender a sus ministros»En la votación de fondo de la AC contra Fernando Rabat (30 nov.), 10 de los 15 parlamentariosRefutado en su forma fuerte. El bloque no opera como blindaje ministerial
+- vinculados al PDG votaron a
+- incondicional.
+- favor de destituir al ministro.
+##### 3. Evaluación consolidada en el Índice de Coherencia del PDG (Herramienta 8)
+Aplicando el Libro de Códigos del Observatorio de Coherencia, el comportamiento del Partido de la Gente durante el ciclo completo (14 al 30 de noviembre) cierra con la siguiente codificación:
+Dimensión del
+Índice (HerramientaEstado codificado al cierre (30 nov. 2026)Fundamento empírico y cálculo métricoConfianza
+8)
+- La promesa de «autonomía» (decidir sin órdenes de gobierno ni oposición) se verifica en su comportamiento
+Cumplidomixto: aprueba partidas
+1. Promesa y
+parcialmente /presupuestarias delM
+conducta
+Coherencia mediaEjecutivo y divide sus
+- votos en la AC. La promesa de «defensa de la clase media» no tuvo votaciones de Sala evaluables en el corte. Desde el 16 de noviembre (cuando Pamela Jiles comprometió 12 votos) hasta el 30 de noviembre (cuando
+2.Oscilación devotaron 10 a favor), el
+Consistenciacerteza sin reversiónbloque sufrió unaA
+temporalmayoritaria
+- erosión neta de 2 votos, pero mantuvo una mayoría interna de dos tercios favorable a la AC, explicando públicamente su libertad de acción.
+- Mientras el relato externo contra Mirosevic y Arenas fue cohesionado, la votación nominal en Sala se fracturó en tres direcciones (10 a favor, 2 en contra, 3 abstenciones). Aplicando la fórmula de Rice ($\vert{}\% \text{ a
+3.Baja cohesiónfavor} - \% \text{ en
+Consistenciaparlamentariacontra}\vert{}$), elA
+interna(Índice de Rice: 0,53)
+- bloque registra un índice de 0,53 (53,3 % sobre los 15 tracked; 0,50 sobre los 14 de comité formal), confirmando la hipótesis de la Sección 6.6.4 del tratado sobre la vulnerabilidad de los partidos sin núcleo programático al ejercer poder de decisión. Aunque Franco Parisi declaró recibir presiones «ofreciendo de todo» y mantuvo canales abiertos con Hacienda mientras endurecía su
+4. Principios y decisionesNo evaluable concluyentementediscurso, no existenB
+- concesiones públicas verificables que acrediten una transacción a cambio de los 2 votos en contra o las 3 abstenciones.
+##### 4. Veredicto de Prueba Pública: falsación de hipótesis y cierre de predicción (Herramienta 14)
+4.1. Evaluación final de las hipótesis estratégicas (H1 y H2)
+- Regla de
+- Resultado empírico
+Hipótesis pre-registradaevaluación fijada el 24 detras la votación del 30Veredicto final
+- de noviembre
+- noviembre
+- Sostenida si se
+- verifican
+- Mirosevic lideró las
+- métricas altas
+- interacciones
+H1 · Táctica de
+- Corroborada
+- de audiencia
+- personales en Meta
+audiencia (La
+- en alcance
+- personal sin
+- (48,5 % de me gusta y
+ofensiva disputa
+- personal; nula
+- canal
+- 52 % de comentarios en
+visibilidad digital
+- en proyección
+- negociador
+- la muestra), sin vocerías
+sin incidir en
+- partidaria
+- asociado y sin
+- partidarias paralelas y
+votos)
+- (Confianza: M)
+- impacto en el
+- sin modificar el
+- resultado
+- desenlace en Sala.
+- legislativo.
+- Se cumplió el umbral numérico exacto (10 votos a favor, 5 votos no favorables, AC
+- Escenario
+- rechazada por 2 votos).
+- ≤ 10 votos
+H2 · Error de
+- Sin embargo, los votos
+frontera política
+- favorables del
+- en contra se
+- Compatible en
+(Atacar al actor
+- PDG con
+- concentraron en dos de
+- efecto de
+bisagra como
+- rechazo de la
+- los tres indecisos
+- marco, pero no
+adversario
+- AC por margen
+- previos (Olivares y
+- probada como
+principal
+- Arroyo), sumados a tres
+- ≤ votos no
+- causa única
+encarece la
+- abstenciones
+- favorables del
+- (Confianza: M)
+mayoría
+- encabezadas por
+- PDG (sujeto a
+opositora)
+- Valenzuela, quien
+- regla de
+- justificó su postura
+- atribución).
+- apelando a criterios procedimentales y a la incoherencia histórica de la oposición.
+- 10 de los 15
+Tesis fuerte del
+Refutada si laparlamentarios
+«cogobierno»
+mayoría delasociados al PDG
+(BlindajeRefutada
+PDG vota paravotaron a favor de la
+incondicional del(Confianza: A)
+destituir alAcusación
+PDG a ministros
+ministro Rabat.Constitucional contra
+de Kast)
+- Fernando Rabat.
+4.2. Cierre de Predicción Registrada N.° 6 (locomun.cl)
+En el registro abierto de Prueba Pública N.° 2 (publicado el 29 de octubre de 2026), este Observatorio dejó consignada una predicción específica sobre la conducción presidencial de la crisis:
+Predicción
+- Condición de
+examinada (Prueba Pública N.° 2) https://locomun.cl/refutación pre-registrada https://Hito de verificación https://locomun.cl/ #inicioEstado final
+- locomun.cl/#inicio
+#inicio
+«El Presidente
+- Que el Presidente lo
+mantendrá a Rabat hasta el final del procedimiento deremueva antes de la votación en laVotación en la Cámara (30 de noviembre de 2026).CORROBORADA
+- Cámara.
+acusación»
+La corroboración de esta predicción confirma la ejecución del Escenario 2 de nuestra matriz de correlación de fuerzas (Herramienta 10): al optar por el blindaje hasta el límite en lugar de un ajuste ministerial amplio, el Ejecutivo salvó formalmente al ministro, pero pagó un costo de oportunidad máximo. El Gobierno exhibió dominio formal en la Cámara a costa de depender de abstenciones de una bancada que semanas antes había sido descalificada por su propio vocero, dejando abierta la crisis de credibilidad en su eje identitario de seguridad.
+##### 5. Tres lecciones estratégicas para la conducción política
+El ciclo completo de este caso deja tres aprendizajes operativos que trascienden la coyuntura puntual y anticipan los desafíos del período legislativo 2026–2030 (como ya quedó demostrado apenas 48 horas después, el 2 de diciembre, cuando La Moneda abrió un nuevo flanco directo contra Vlado Mirosevic por el trámite de la agenda de seguridad en la Comisión de Constitución del Senado):
+1. No confundir al árbitro parlamentario con el adversario estructural
+(Herramienta 4): Cuando una oposición minoritaria necesita los votos de una bancada bisagra para construir mayoría, convertir a ese actor en el blanco principal de descalificaciones globales activa su reflejo defensivo anti-élite y dispersa el foco respecto del Ejecutivo.
+2. Sustituir adjetivos políticos por trazabilidad verificable (Herramientas 6 y 8):
+Etiquetas como «cogobierno» son fáciles de desmentir mediante consignas identitarias («nadie nos da órdenes»). En cambio, publicar el registro nominal exacto de cómo vota cada diputado en partidas presupuestarias o reformas económicas expone las contradicciones internas del adversario con hechos que no admiten réplica retórica.
+3. Superar la hiperpersonalización mediante despliegue coral (Herramientas 6 y
+10): En la democracia de audiencia, concentrar el 100 % de la ofensiva comunicacional en un solo liderazgo nacional genera visibilidad inmediata, pero sin vocerías paralelas de bancada y estructura partidaria esa atención no se transforma en dirección política ni en acumulación institucional.
+##### Registro de fuentes primarias y nota editorial
+● ●Registros legislativos y actas oficiales: Cámara de Diputadas y Diputados de Chile (sesión especial y votación nominal de la Acusación Constitucional contra el ministro Fernando Rabat, 30 de noviembre de 2026; votaciones separadas de la Ley de Presupuestos 2027 en Partidas 07, 08, 10 y 16, noviembre de 2026); bases de seguimiento legislativo Cámara Abierta, Voto Visible y urgenciaskast.cl. Fuentes periodísticas verificadas: La Tercera, BioBioChile, El Mostrador, T13,
+CNN Chile, Radio Cooperativa, Radio Universidad de Chile, Emol, The Clinic, El Dínamo, 24horas.cl, Radio 13C, Interferencia y Ex-Ante (cobertura publicada entre el 14 de noviembre y el 1 de diciembre de 2026).
+● ●Monitoreo digital: Muestra pública verificada en ecosistemas Meta (Instagram, Facebook y Threads) entre el 13 y el 23 de noviembre de 2026. Derecho a respuesta y licencia: Conforme al protocolo ético del Observatorio Lo
+Común, cualquier actor mencionado en este informe puede remitir antecedentes documentales o precisiones sobre los registros citados; toda rectificación verificable se incorpora a la vista con fecha. Producción distribuida bajo licencia abierta Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0).
 
 ## ¿Obstrucción política o cuello de botella legislativo? Auditoría de hechos y consistencia sobre el cruce entre La Moneda y la Comisión de Constitución del Senado
 
