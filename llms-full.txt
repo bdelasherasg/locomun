@@ -62,13 +62,15 @@ Llamamos acción comunicativa correcta a la que reúne estas cinco condiciones. 
 Producción pública
 ### Publicamos lo que hacemos, con sus fuentes y sus fechas de prueba
 Cada publicación declara qué observación la refutaría y en qué fecha se verifica. Los resultados se publican aunque nos contradigan. Toda la producción pública se distribuye con licencia CC BY-SA 4.0.
-Ensayo teórico
-#### Dirección antes del dominio: China y Estados Unidos
-Un ensayo sostiene que medir el poder de China y Estados Unidos por el tamaño de la economía, las armas y la tecnología deja fuera el consentimiento de su población. La entrega Columna de análisis está en Publicaciones.
+Prueba públicaN.° 6
+#### Cruce entre La Moneda y la Comisión de Constitución
+Contrasta con registros de tramitación la acusación de «obstrucción política» del Presidente Kast al presidente de la Comisión de Constitución del Senado. La entrega N.° 5 está en Publicaciones.
 Autor
-Bernardo de Las Heras y Esteban Pinto
+Esteban Pinto
 Fecha
-30 de noviembre de 2026
+3 de diciembre de 2026
+Próxima prueba
+Viernes 18 de diciembre de 2026
 Leer el artículo →
 Monitor económico2 estudios
 #### Desempleo y fractura estructural en la Región de Valparaíso
@@ -186,6 +188,26 @@ URL: https://locomun.cl/publicaciones.html
 Publicaciones
 ## Análisis expuestos a la prueba de los hechos
 Publicamos análisis propios y de autores externos con los mismos criterios. Cada uno declara su marco, sus fuentes y, cuando hace una afirmación sobre el futuro, el dato y la fecha que la pondrán a prueba.
+Serie Prueba pública · N.° 6 · 3 de diciembre de 2026
+### ¿Obstrucción política o cuello de botella legislativo? Auditoría de hechos y consistencia sobre el cruce entre La Moneda y la Comisión de Constitución del Senado
+Examina el cruce público entre el Presidente José Antonio Kast y el senador Vlado Mirosevic, presidente de la Comisión de Constitución del Senado. Kast sostiene que hay obstrucción política en proyectos de seguridad e inmigración. Mirosevic sostiene que el Ejecutivo falta a la verdad.
+Contrasta cinco afirmaciones con registros de prensa y de tramitación, y aplica el Índice de Coherencia. Concluye que no hay parálisis de la comisión y que el relato oficialista tiene inconsistencias internas. Registra condiciones de refutación con fecha de verificación el 18 de diciembre de 2026.
+Leer el artículo completo →
+Ficha epistémicaN.° 6
+Clase
+Análisis con prueba pública
+Autor
+Esteban Pinto
+Marco declarado
+Verdad de hecho (Arendt, 1967); teoría de encuadres (Entman, 1993; Lakoff, 2004); separación entre hechos, inferencias y valoraciones (Weber, 1919)
+Fuentes
+Prensa nacional (Emol, La Tercera, BioBioChile, T13, 24 Horas, El Mostrador, Radio Universidad de Chile), declaraciones públicas de los actores y registros de tramitación del Senado monitoreados en urgenciaskast.cl.
+Condición de refutación
+La tesis de «obstrucción política» queda refutada si la comisión mantiene tres sesiones semanales y despacha a Sala los proyectos con texto acordado; la tesis de falta de priorización queda confirmada si el Ejecutivo mantiene la saturación de urgencias sin acuerdo legislativo.
+Revisión
+Revisado por una persona distinta de su autor antes de publicarse
+Licencia
+CC BY-SA 4.0
 Ensayo teórico · 30 de noviembre de 2026
 ### Dirección antes del dominio: China, Estados Unidos y la trampa de Tucídides
 El ensayo examina cómo se mide el poder de China y Estados Unidos en el debate sobre la trampa de Tucídides, el riesgo de guerra cuando una potencia en ascenso amenaza con desplazar a la dominante. Observa que esa medición usa indicadores de dominio, como producción, gasto militar y tecnología.
@@ -524,6 +546,16 @@ Prueba pública N.° 5
 Un militante de ese partido asume un ministerio, o su dirigencia respalda el cambio sin reservas.
 Dos semanas tras el cambio
 Pendiente
+La tesis oficialista de «obstrucción política» de la presidencia de la Comisión de Constitución.
+Prueba pública N.° 6
+Que la comisión mantenga tres sesiones semanales y despache a Sala al menos los proyectos con texto acordado en mesas técnicas. Se respalda si suspende sesiones ordinarias o se niega a votar proyectos priorizados formalmente por el Ejecutivo tras acuerdo de comités.
+18 dic. 2026
+Pendiente
+La tesis opositora de «operación comunicacional y falta de priorización» del Ejecutivo.
+Prueba pública N.° 6
+Que La Moneda reduzca las urgencias simultáneas y concentre la discusión inmediata en dos o tres proyectos prioritarios con acuerdo previo de votos. Se confirma si mantiene la saturación de urgencias sin acuerdo legislativo y escala los emplazamientos públicos.
+18 dic. 2026
+Pendiente
 Protocolo de publicación
 ### Cómo evaluamos lo que publicamos
 Recibimos aportes del equipo y de autores externos: académicos, investigadores, asesores y estudiantes. Se evalúan por su calidad, con independencia de quién los firma y de si coinciden con nuestras tesis.
@@ -741,6 +773,71 @@ Si cambiamos los datos que pedimos, el uso que les damos o los servicios con que
 Última actualización: 15 de noviembre de 2026.
 
 # Publicaciones
+
+## ¿Obstrucción política o cuello de botella legislativo? Auditoría de hechos y consistencia sobre el cruce entre La Moneda y la Comisión de Constitución del Senado
+
+- Autor: Esteban Pinto
+- Fecha: 3 de diciembre de 2026
+- Clase: Análisis con prueba pública
+- Serie: Prueba pública N.° 6
+- Marco declarado: Verdad de hecho (Arendt, 1967); teoría de encuadres (Entman, 1993; Lakoff, 2004); separación entre hechos, inferencias y valoraciones (Weber, 1919)
+- Fuentes: Prensa nacional (Emol, La Tercera, BioBioChile, T13, 24 Horas, El Mostrador, Radio Universidad de Chile), declaraciones públicas de los actores y registros de tramitación del Senado monitoreados en urgenciaskast.cl.
+- Condición de refutación: La tesis de «obstrucción política» queda refutada si la comisión mantiene tres sesiones semanales y despacha a Sala los proyectos con texto acordado; la tesis de falta de priorización queda confirmada si el Ejecutivo mantiene la saturación de urgencias sin acuerdo legislativo.
+- Revisión: Revisado por una persona distinta de su autor antes de publicarse
+- URL: https://locomun.cl/analisis/prueba-publica-6.html
+
+Entre el 1 y el 3 de diciembre de 2026, el Presidente Kast acusó de «obstrucción política» al presidente de la Comisión de Constitución del Senado, Vlado Mirosevic. El informe contrasta esas declaraciones con los registros de tramitación, evalúa la consistencia del relato oficialista y deja condiciones de refutación para el 18 de diciembre.
+
+#### Ficha epistémica y de trazabilidad (Protocolo de Publicación · Herramienta 14)
+- Clase de publicación: Análisis con prueba pública y auditoría de coherencia legislativa.
+- Línea de trabajo: Observatorio Lo Común · Seguimiento Legislativo (urgenciaskast.cl).
+- Fecha de corte de datos: Jueves 3 de diciembre de 2026, 09:00 hrs.
+- Marco teórico y metodológico declarado: Distinción entre verdades de hecho y opiniones (Arendt, 1967); teoría de encuadres (Entman, 1993; Lakoff, 2004); separación entre hechos, inferencias y valoraciones (Weber, 1919); distinción entre compromisos de gestión y compromisos de resultado (Herramienta 7); auditoría de consistencia temporal e interna del Índice de Coherencia (Herramientas 8 y 15); y condiciones de refutación empírica (Herramienta 14).
+- Estándar de neutralidad y separación de niveles: Este informe evalúa las afirmaciones y conductas de todos los actores involucrados bajo las mismas reglas documentales. Para proteger la verificabilidad ciudadana, el texto distingue explícitamente entre hechos verificables ([H]), inferencias analíticas ([I]) y condiciones de refutación futura ([F]).
+#### Resumen ejecutivo
+El cruce público registrado entre el 1 y el 3 de diciembre de 2026 entre el presidente José Antonio Kast y el presidente de la Comisión de Constitución del Senado, Vlado Mirosevic (PL), instaló una controversia central sobre el trámite de la Agenda Contra el Crimen Organizado y el Terrorismo (ACOT) y los proyectos migratorios antes del plazo autoimpuesto del 25 de diciembre. Mientras La Moneda acusa «obstrucción política» y detención deliberada de iniciativas, la presidencia de la comisión sostiene que el Ejecutivo «falta a la verdad» y busca desviar la atención.
+El contraste objetivo entre las declaraciones públicas, las actas de tramitación parlamentaria y el monitoreo legislativo permite establecer tres conclusiones verificables:
+- Los registros parlamentarios refutan la tesis de parálisis legislativa ([H]): La Comisión de Constitución sesiona tres veces por semana (triplicando su frecuencia ordinaria mediante sesiones extraordinarias), despachó iniciativas relevantes en las últimas semanas, como Defensoría de las Víctimas y Responsabilidad Penal Adolescente, y recibió recién el martes 1 de diciembre el proyecto sobre rebajas de condenas. Por su parte, la norma sobre detención de migrantes irregulares se tramita como una insistencia tras haber sido rechazada previamente por la Cámara de Diputados, lo que exige construir acuerdos de mayoría en una instancia donde el oficialismo tiene dos votos frente a tres de la oposición.
+- El relato oficialista exhibe una fractura de consistencia interna en menos de 24 horas ([H] + [I]): Un día antes de que el Presidente y el vocero Gonzalo Arenas imputaran el retraso a la voluntad política de Mirosevic, el senador oficialista e integrante titular de la misma comisión, Andrés Longton (RN), reconoció públicamente que el plazo navideño no se cumplirá porque el Gobierno carece de mayoría en la instancia y enfrenta una cola de cerca de 14 proyectos en segundo trámite. Asimismo, el endurecimiento presidencial contradice los elogios públicos que días antes había formulado el propio ministro de Seguridad Pública, Martín Arrau, hacia la gestión de Mirosevic.
+- La saturación de urgencias diluye la prioridad legislativa ([H] + [I]): Al aplicar simultáneamente la calificación de discusión inmediata o suma urgencia a múltiples iniciativas sin jerarquizar prioridades ni asegurar acuerdos previos de votación, el Ejecutivo confunde compromisos de gestión (conducción operativa y priorización administrativa) con compromisos de resultado (despacho bicameral sujeto a mayorías parlamentarias).
+#### 1. Cronología verificable de los hechos ([H], 1 al 3 de diciembre de 2026)
+- Martes 1 de diciembre, La admisión desde el oficialismo y la votación en Sala: Un día antes de la ofensiva presidencial, el senador Andrés Longton (RN), integrante titular de la Comisión de Constitución, descartó en entrevistas televisivas (CNN Chile, consignado por Emol y Radio U. de Chile) que el Gobierno alcance a despachar la totalidad de la ACOT antes del 25 de diciembre: «No, no vamos a cumplir por una razón muy simple: no tenemos mayoría en la Comisión de Constitución», precisando que existe «una cola de aproximadamente 14 proyectos de ley que están en segundo trámite en la Comisión de Constitución y que no han avanzado con la celeridad y rapidez que nos gustaría». Ese mismo día, la Sala del Senado votó el proyecto de Responsabilidad Penal Adolescente despachado por esa comisión (Emol, 3 dic. 2026), mientras ingresó formalmente a la instancia el proyecto sobre rebajas de condenas tras ser aprobado en la Comisión de Seguridad (BioBioChile; 24 Horas, 2 dic. 2026). Paralelamente, el Ejecutivo enfrentó cuestionamientos públicos por la matización de su compromiso de campaña de expulsar a más de 300 mil migrantes irregulares y por la difusión de cifras adversas en delitos asociados a armas y drogas (Emol, 3 dic. 2026; BioBioChile, 2 dic. 2026).
+- Miércoles 2 de diciembre, 08:43 hrs, Primer emplazamiento presidencial en X: El presidente José Antonio Kast publicó en su cuenta @PresidenteKast: «La discusión de proyectos de ley en materias de seguridad e inmigración están detenidos en la Comisión de Constitución del Senado. La obstrucción política no puede anteponerse a las urgencias de la ciudadanía. Le pido al Presidente de la Comisión de Constitución que saquemos adelante estos proyectos con la rapidez que los chilenos demandan» (Emol, 3 dic. 2026; La Tercera, 2 dic. 2026).
+- Miércoles 2 de diciembre, mediodía, Punto de prensa y minuta de La Moneda: Encabezando un balance sobre operativos policiales contra «motochorros», el Mandatario nombró directamente al titular de la comisión y vinculó el trámite legislativo con su circunscripción: «Hay más normas que están ahí, esperando una tramitación ágil. ¿De quién depende? De la voluntad del presidente de la comisión de Constitución del Senado, el senador Vlado Milosevic [Mirosevic], que es representante de la zona de Arica Parinacota, donde hemos hecho un trabajo incansable por cerrar las fronteras» (Emol, 3 dic. 2026). En paralelo, Palacio distribuyó una minuta a parlamentarios oficialistas detallando los proyectos pendientes en Constitución, destacando la ampliación del plazo de detención de migrantes irregulares, mientras el biministro Claudio Alvarado llamó a respetar las urgencias (Radio U. de Chile, 2 dic. 2026) y el vocero Gonzalo Arenas afirmó que Mirosevic «sin duda puede estar cumpliendo su objetivo político, que es no permitir que el Gobierno cumpla con su agenda antidelincuencia de aquí a fin de años», reprochando además una supuesta «ignorancia del senador» sobre los resultados gubernamentales en seguridad (Emol, 3 dic. 2026).
+- Miércoles 2 de diciembre, tarde, Réplica de Mirosevic y respaldo de Vodanovic: El senador Vlado Mirosevic (PL) acusó al Presidente de «faltar a la verdad», recordando que días antes el ministro de Seguridad Pública, Martín Arrau, había destacado públicamente su trabajo y colaboración al mando de la comisión (Emol, 3 dic. 2026). La minuta difundida por su equipo acreditó la incorporación de sesiones extraordinarias hasta alcanzar tres sesiones semanales (frente a la sesión ordinaria semanal habitual) y sostuvo que todos los proyectos puestos en tabla han contado con urgencia del Ejecutivo (Emol, 3 dic. 2026). La presidenta del Partido Socialista e integrante de la comisión, Paulina Vodanovic, respaldó esa versión, calificó la arremetida como una «operación comunicacional del gobierno en contra del presidente de la Comisión de Constitución, que no resiste ningún análisis» y cuestionó la estrategia de urgencias de Palacio: «Cuando el gobierno le da discusión inmediata a todos los proyectos, es como cuando uno dice: todo es urgente, por lo tanto, nada es urgente. Aquí tiene que haber una agenda desde el Gobierno, que tal vez el Presidente desconoce, de darle prioridad a algunos proyectos sobre otros» (Emol, 3 dic. 2026).
+#### 2. Auditoría factual ([H]): contraste entre declaraciones y registros públicos
+Para determinar objetivamente qué afirmaciones cuentan con respaldo documental y cuáles carecen de sustento en la tramitación legislativa, la siguiente matriz contrasta las cinco proposiciones principales del debate:
+Afirmación en disputaEmisor y fuente citadaContraste con registros verificables ([H])Verificación factual
+1. «Los proyectos de seguridad e inmigración están detenidos en la Comisión de Constitución»Presidente José Antonio Kast (Emol; La Tercera, 2 dic.) y vocero Gonzalo Arenas (Radio U. de Chile, 2 dic.).La comisión sesiona tres veces por semana mediante sesiones extraordinarias (Emol, 3 dic.). En las últimas semanas despachó proyectos como Defensoría de las Víctimas y Responsabilidad Penal Adolescente (votado en Sala el 1 de diciembre) (Emol, 3 dic.), y mantiene mesas técnicas de asesores en reclutamiento de menores y notificaciones a Carabineros (BioBioChile, 2 dic.).Contradicha por las actas de sesión. No existe parálisis ni suspensión de trabajo, sino un cuello de botella acumulado de ~14 proyectos en segundo trámite (Emol, 3 dic.).
+2. «El retraso en la ley de detención de migrantes obedece a obstrucción política de la presidencia»Presidente Kast (Emol; La Tercera, 2 dic.) y biministro Claudio Alvarado (Radio U. de Chile, 2 dic.).El proyecto original del Ejecutivo sobre ampliación del plazo de detención de migrantes irregulares fue rechazado previamente en la Cámara de Diputados, por lo que se tramita en el Senado como insistencia (T13; Radio U. de Chile, 2 dic.). Aprobar una insistencia exige reunir mayoría en una instancia donde el oficialismo tiene 2 votos frente a 3 de la oposición (Emol, 3 dic.), motivo por el cual el ministerio sectorial y la presidencia de la comisión negocian un texto de acuerdo (T13, 2 dic.).Imprecisión procedimental. La demora responde a la necesidad de construir mayoría para revertir un rechazo previo de la Cámara, no a un bloqueo unilateral de tabla (T13; Emol).
+3. «El proyecto sobre rebajas de condenas está detenido por la presidencia de la comisión»Presidente Kast (emplazamiento del 2 dic. sobre agenda penal y rebajas de condenas).De acuerdo con los registros parlamentarios consignados por la prensa (BioBioChile; 24 Horas, 2 dic.), la iniciativa sobre rebajas de condenas ingresó recién el martes 1 de diciembre a la Comisión de Constitución tras ser despachada desde la Comisión de Seguridad.Falso en su premisa temporal. El proyecto llevaba menos de 24 horas en la comisión al momento del emplazamiento presidencial.
+4. «Despachar toda la agenda antes del 25 de diciembre depende solo de la voluntad de Mirosevic»Presidente Kast y vocero Gonzalo Arenas (Emol, 3 dic.).El martes 1 de diciembre, el senador oficialista Andrés Longton (RN), integrante titular de la misma comisión, declaró públicamente (Emol, 3 dic.): «No, no vamos a cumplir por una razón muy simple: no tenemos mayoría en la Comisión de Constitución» y advirtió la acumulación de ~14 proyectos en segundo trámite.Desmentido por un senador oficialista de la propia comisión. La inviabilidad del plazo responde a carga legislativa y correlación de votos, no a voluntad individual.
+5. «El ministro de Seguridad Pública, Martín Arrau, había destacado días antes la labor de Mirosevic»Senador Vlado Mirosevic (Emol, 3 dic.; El Mostrador, 2 dic.).Registros de prensa de la semana previa acreditan que el ministro Martín Arrau valoró públicamente la disposición y el diálogo legislativo de Mirosevic para sacar adelante proyectos de seguridad en la comisión (Emol, 3 dic.; El Mostrador, 2 dic.).Acreditada. Existe registro público reciente de la valoración positiva del ministro sectorial del Ejecutivo.
+#### 3. Evaluación de consistencia del relato oficialista ([H] + [I])
+Aplicando las dimensiones del Índice de Coherencia y la distinción entre compromisos de gestión y compromisos de resultado del marco metodológico de Lo Común, el desempeño comunicacional del Ejecutivo presenta tres tensiones estructurales:
+##### A. Inconsistencia interna dentro del propio oficialismo (Dimensión 3)
+En un lapso menor a 24 horas, La Moneda proyectó dos diagnósticos incompatibles sobre el mismo hecho legislativo ([H]):
+- Presidencia vs. Bancada oficialista: Mientras el Presidente Kast y el vocero Gonzalo Arenas atribuyeron la demora de la agenda a «obstrucción política» y a un supuesto objetivo deliberado de Mirosevic de impedir que el Gobierno cumpla su agenda antidelincuencia (Emol, 3 dic.), un senador titular del propio oficialismo en esa comisión (Andrés Longton) había explicado la víspera que la meta navideña es incumplible porque el Ejecutivo carece de mayoría (2 votos contra 3) frente a 14 proyectos acumulados (Emol, 3 dic.).
+- Presidencia vs. Ministerio sectorial: Mientras el ministro de Seguridad Pública, Martín Arrau, destacaba días antes la colaboración de Mirosevic en la comisión y los ministros sectoriales negociaban textos de acuerdo para viabilizar las insistencias (Emol, 3 dic.; T13, 2 dic.), la ofensiva presidencial desautorizó en los hechos esa mesa técnica y endureció el clima político en una instancia donde el Gobierno requiere votos opositores para aprobar sus proyectos ([I]).
+##### B. Inconsistencia temporal en compromisos migratorios y plazos autoimpuestos (Dimensión 2)
+El emplazamiento presidencial ocurre inmediatamente después de que el Ejecutivo enfrentara cuestionamientos públicos por la matización de su promesa de campaña de expulsar a más de 300 mil migrantes irregulares (Emol, 3 dic.) y tras conocerse indicadores adversos en materia de delitos con armas y drogas (BioBioChile, 2 dic.). Al interpelar a Mirosevic en su condición de senador por Arica y Parinacota y contraponer su labor legislativa al «trabajo incansable por cerrar las fronteras» (Emol, 3 dic.), el relato oficialista intenta reencuadrar el debate migratorio desplazando la responsabilidad de los resultados desde la gestión fronteriza hacia el trámite de una ley en el Senado ([I]).
+##### C. Confusión entre compromiso de gestión y compromiso de resultado (Herramienta 7)
+En el análisis institucional de Lo Común, controlar las fronteras, ejecutar operativos policiales y jerarquizar qué proyectos de ley reciben urgencia administrativa son compromisos de gestión que dependen exclusivamente de la conducción del Ejecutivo. En cambio, despachar 14 proyectos de ley en tres semanas en una comisión bicameral donde no se dispone de mayoría es un compromiso de resultado sujeto a negociación y tiempos deliberativos del Congreso.
+Como advierte la senadora Paulina Vodanovic («cuando uno dice: todo es urgente, por lo tanto, nada es urgente», Emol, 3 dic.) y confirma el seguimiento continuo de urgencias en urgenciaskast.cl, calificar simultáneamente con discusión inmediata o suma urgencia a una decena de iniciativas en la misma comisión sin acordar un orden de prelación neutraliza el efecto acelerador del instrumento constitucional y produce atascos previsibles ([I]).
+#### 4. Claves estratégicas del trasfondo ([I] Inferencias analíticas)
+Más allá de la disputa puntual por los tiempos de tabla, la ofensiva comunicacional de La Moneda responde a cuatro factores convergentes del escenario político de diciembre de 2026 ([I]):
+- La presión del reloj del 11 de marzo («plazo de los cien días» de verano): De acuerdo con los antecedentes consignados por Emol (3 dic. 2026), el Presidente Kast fijó internamente la meta de exhibir un cambio «radical» en la calidad de vida al cumplirse el primer año de su mandato el 11 de marzo de 2027, instruyendo a ministros y autoridades regionales a acelerar programas durante el verano. El plazo navideño del 25 de diciembre para la ACOT operaba como el hito legislativo previo de ese cronograma; ante su inminente incumplimiento, Palacio opta por anticipar la atribución de responsabilidad hacia el Senado.
+- Transferencia de costos frente a flancos de gestión: El cruce permite desplazar la atención mediática desde el alza de delitos con armas (BioBioChile, 2 dic.) y la controversia por las expulsiones migratorias (Emol, 3 dic.) hacia un conflicto procedimental con una comisión de mayoría opositora.
+- Recuperación de iniciativa tras el cierre del caso Rabat: Tras el rechazo de la Acusación Constitucional contra el ministro de Justicia, Fernando Rabat, en la Cámara de Diputados (Emol, 3 dic.), el Ejecutivo busca retomar la ofensiva comunicacional en su eje identitario de seguridad y orden público.
+- El cambio de interlocución en la Comisión de Constitución: Como recuerda Emol (3 dic. 2026), la decisión del Socialismo Democrático de remover al senador Pedro Araya (PPD) de la presidencia de la Comisión de Constitución, con quien el Ejecutivo había logrado fraguar acuerdos en reformas de seguridad, para instalar a Vlado Mirosevic (PL) alteró el equilibrio operativo de la instancia. Aunque tanto Araya como el biministro Claudio Alvarado descartaron que su reunión del martes 1 de diciembre en La Moneda buscara remover a Mirosevic (Emol, 3 dic.), la ofensiva presidencial expone la incomodidad de Palacio con la nueva conducción de la comisión.
+#### 5. Prueba pública y condiciones de refutación ([F] · Herramienta 14)
+En cumplimiento del protocolo de falsabilidad del Observatorio Lo Común, dejamos registradas de antemano las condiciones empíricas verificables al viernes 18 de diciembre de 2026 (última semana legislativa previa a Navidad) que permitirán validar o refutar las tesis en disputa:
+- Sobre la tesis oficialista de «obstrucción política»: Quedará respaldada si durante las próximas dos semanas la presidencia de la Comisión de Constitución suspende sesiones ordinarias o se niega a poner en votación proyectos priorizados formalmente por el Ejecutivo tras acuerdo de comités; quedará refutada si la comisión mantiene su ritmo de tres sesiones semanales y despacha a Sala al menos los proyectos que cuentan con texto acordado en mesas técnicas (como notificaciones a Carabineros, reclutamiento de menores o el acuerdo negociado sobre detención de migrantes).
+- Sobre la tesis opositora de «operación comunicacional y falta de priorización»: Quedará debilitada si La Moneda reduce la dispersión de urgencias simultáneas en la Comisión de Constitución para concentrar la discusión inmediata en dos o tres proyectos prioritarios con acuerdo previo de votos; quedará confirmada si el Ejecutivo mantiene la saturación de urgencias sin acuerdo legislativo y escala los emplazamientos públicos de cara al receso de verano y al hito del 11 de marzo.
+#### Registro de fuentes primarias y nota editorial
+- Fuentes periodísticas y documentales verificadas: Emol («Qué hay detrás de la ofensiva de Kast contra Mirosevic», 3 de diciembre de 2026); La Tercera (cobertura del emplazamiento presidencial en X y punto de prensa, 2 de diciembre de 2026); BioBioChile (minuta de sesiones y cifras de seguridad, 2 de diciembre de 2026); T13 y Radio Universidad de Chile (declaraciones de Vlado Mirosevic, Claudio Alvarado, Gonzalo Arenas, Paulina Vodanovic y Andrés Longton, 2 de diciembre de 2026); 24 Horas y El Mostrador (tramitación de rebajas de condenas y declaraciones previas del ministro Martín Arrau, 2 de diciembre de 2026); y registros de tramitación del Senado monitoreados en urgenciaskast.cl.
+- Derecho a respuesta y corrección pública: Conforme al código ético de Lo Común, cualquier actor mencionado en este informe puede remitir antecedentes documentales o precisiones sobre los registros citados; toda rectificación verificable se incorpora a la vista con fecha.
+- Licencia: Producción pública de Lo Común · Laboratorio Político y Estratégico (locomun.cl), distribuida bajo licencia abierta Creative Commons CC BY-SA 4.0.
 
 ## Dirección antes del dominio: China, Estados Unidos y la trampa de Tucídides
 

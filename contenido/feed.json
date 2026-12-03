@@ -1,8 +1,20 @@
 {
  "sitio": "https://locomun.cl",
  "descripcion": "Resumen de la producción pública de Lo Común para que otros sitios la muestren, entre ellos Urgencias Kast, que lo lee cada tres horas. Al publicar una entrega o un estudio nuevo en locomun.cl, agréguelo aquí.",
- "actualizado": "2026-11-30",
+ "actualizado": "2026-12-03",
  "publicaciones": [
+  {
+   "serie": "Prueba pública",
+   "numero": 6,
+   "titulo": "¿Obstrucción política o cuello de botella legislativo? Auditoría de hechos y consistencia sobre el cruce entre La Moneda y la Comisión de Constitución del Senado",
+   "autor": "Esteban Pinto",
+   "fecha": "2026-12-03",
+   "fecha_texto": "3 de diciembre de 2026",
+   "minutos": 14,
+   "proxima_prueba": "Viernes 18 de diciembre de 2026",
+   "resumen": "Contrasta con registros de tramitación la acusación de «obstrucción política» del Presidente Kast al presidente de la Comisión de Constitución del Senado.",
+   "url": "https://locomun.cl/analisis/prueba-publica-6.html"
+  },
   {
    "serie": "",
    "numero": null,
