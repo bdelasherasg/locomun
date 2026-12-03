@@ -1,0 +1,45 @@
+{
+  "slug": "prueba-publica-6",
+  "tipo": "articulo",
+  "clase": "Análisis con prueba pública",
+  "serie": "Prueba pública",
+  "numero": 6,
+  "fecha": "2026-12-03",
+  "lectura_minutos": 14,
+  "autor": "Esteban Pinto",
+  "cargo_autor": "Codirector de Lo Común",
+  "titulo": "¿Obstrucción política o cuello de botella legislativo? Auditoría de hechos y consistencia sobre el cruce entre La Moneda y la Comisión de Constitución del Senado",
+  "titulo_corto": "Cruce entre La Moneda y la Comisión de Constitución",
+  "bajada": "Entre el 1 y el 3 de diciembre de 2026, el Presidente Kast acusó de «obstrucción política» al presidente de la Comisión de Constitución del Senado, Vlado Mirosevic. El informe contrasta esas declaraciones con los registros de tramitación, evalúa la consistencia del relato oficialista y deja condiciones de refutación para el 18 de diciembre.",
+  "presentacion": [
+    "Examina el cruce público entre el Presidente <strong>José Antonio Kast</strong> y el senador <strong>Vlado Mirosevic</strong>, presidente de la Comisión de Constitución del Senado. Kast sostiene que hay obstrucción política en proyectos de seguridad e inmigración. Mirosevic sostiene que el Ejecutivo falta a la verdad.",
+    "Contrasta cinco afirmaciones con registros de prensa y de tramitación, y aplica el Índice de Coherencia. Concluye que no hay parálisis de la comisión y que el relato oficialista tiene inconsistencias internas. Registra <strong>condiciones de refutación</strong> con fecha de verificación el 18 de diciembre de 2026."
+  ],
+  "resumen_portada": "Contrasta con registros de tramitación la acusación de «obstrucción política» del Presidente Kast al presidente de la Comisión de Constitución del Senado.",
+  "marco": "Verdad de hecho (Arendt, 1967); teoría de encuadres (Entman, 1993; Lakoff, 2004); separación entre hechos, inferencias y valoraciones (Weber, 1919)",
+  "fuentes": "Prensa nacional (Emol, La Tercera, BioBioChile, T13, 24 Horas, El Mostrador, Radio Universidad de Chile), declaraciones públicas de los actores y registros de tramitación del Senado monitoreados en urgenciaskast.cl.",
+  "condicion": "La tesis de «obstrucción política» queda refutada si la comisión mantiene tres sesiones semanales y despacha a Sala los proyectos con texto acordado; la tesis de falta de priorización queda confirmada si el Ejecutivo mantiene la saturación de urgencias sin acuerdo legislativo.",
+  "conflictos": "Lo Común asesora a parlamentarios del espacio progresista y liberal. Este análisis no fue encargado por un cliente",
+  "revision": "Revisado por una persona distinta de su autor antes de publicarse",
+  "original": null,
+  "proxima_prueba": "Viernes 18 de diciembre de 2026",
+  "predicciones": [
+    {
+      "afirmacion": "La tesis oficialista de «obstrucción política» de la presidencia de la Comisión de Constitución.",
+      "refuta": "Que la comisión mantenga tres sesiones semanales y despache a Sala al menos los proyectos con texto acordado en mesas técnicas. Se respalda si suspende sesiones ordinarias o se niega a votar proyectos priorizados formalmente por el Ejecutivo tras acuerdo de comités.",
+      "verificacion": "18 dic. 2026",
+      "origen": "",
+      "estado": "pendiente",
+      "nota": ""
+    },
+    {
+      "afirmacion": "La tesis opositora de «operación comunicacional y falta de priorización» del Ejecutivo.",
+      "refuta": "Que La Moneda reduzca las urgencias simultáneas y concentre la discusión inmediata en dos o tres proyectos prioritarios con acuerdo previo de votos. Se confirma si mantiene la saturación de urgencias sin acuerdo legislativo y escala los emplazamientos públicos.",
+      "verificacion": "18 dic. 2026",
+      "origen": "",
+      "estado": "pendiente",
+      "nota": ""
+    }
+  ],
+  "publicado_por": "bernardo"
+}
