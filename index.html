@@ -281,6 +281,10 @@ td b{color:var(--fg);font-weight:600}
 .persona h3{font-size:1.6rem}
 .persona .cargo{font:600 .68rem var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--gold-ink)}
 .persona p{color:var(--fg-2);font-size:.95rem;max-width:var(--measure)}
+.persona-foto{margin:0 0 14px;width:min(100%,280px);position:relative}
+.persona-foto::before{content:"";position:absolute;inset:14px -14px -14px 14px;border:1px solid var(--oro);z-index:0}
+.persona-foto img{position:relative;z-index:1;display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;background:var(--bg-2);filter:saturate(.9) contrast(1.02)}
+@media (max-width:680px){.persona-foto{width:min(100%,240px)}}
 
 /* Monitor */
 .cifras{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0;border-top:1px solid var(--line)}

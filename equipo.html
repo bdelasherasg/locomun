@@ -280,6 +280,10 @@ td b{color:var(--fg);font-weight:600}
 .persona h3{font-size:1.6rem}
 .persona .cargo{font:600 .68rem var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--gold-ink)}
 .persona p{color:var(--fg-2);font-size:.95rem;max-width:var(--measure)}
+.persona-foto{margin:0 0 14px;width:min(100%,280px);position:relative}
+.persona-foto::before{content:"";position:absolute;inset:14px -14px -14px 14px;border:1px solid var(--oro);z-index:0}
+.persona-foto img{position:relative;z-index:1;display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;background:var(--bg-2);filter:saturate(.9) contrast(1.02)}
+@media (max-width:680px){.persona-foto{width:min(100%,240px)}}
 
 /* Monitor */
 .cifras{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0;border-top:1px solid var(--line)}
@@ -373,6 +377,7 @@ main:focus{outline:none}
   <section class="sec" aria-label="Codirectores">
     <div class="wrap grid-2">
       <article class="persona" id="bernardo-de-las-heras">
+        <figure class="persona-foto"><img src="img/equipo/bernardo-de-las-heras.jpg" alt="Retrato de Bernardo de Las Heras, codirector de Lo Común" loading="lazy" width="720" height="900"></figure>
         <span class="cargo">Codirector</span>
         <h2>Bernardo de Las Heras</h2>
         <p>Pocos recuerdan el nombre de Alonso Quijano, el hidalgo a quien, según Cervantes, «del poco dormir y del mucho leer se le secó el celebro». Se puso una armadura, se rebautizó Don Quijote y salió a pelear contra gigantes. Bernardo también pasó muchas noches en vela con los libros, aunque los suyos eran de teoría y filosofía política y social. El efecto fue parecido: al ver el estado de la política chilena, se puso su armadura, Lo Común; tomó su lanza, Urgencias Kast, y salió a enfrentar a su gigante: un país que tiene a mano las ciencias sociales y no las usa.</p>
@@ -380,6 +385,7 @@ main:focus{outline:none}
         <p>En Lo Común dirige el desarrollo teórico y metodológico, el diseño de herramientas y productos digitales, como Urgencias Kast, y la serie de análisis Prueba pública.</p>
       </article>
       <article class="persona" id="esteban-pinto">
+        <figure class="persona-foto"><img src="img/equipo/esteban-pinto.jpg" alt="Retrato de Esteban Pinto, codirector de Lo Común" loading="lazy" width="720" height="900"></figure>
         <span class="cargo">Codirector</span>
         <h2>Esteban Pinto</h2>
         <p>Ingeniero Comercial de la Universidad de Valparaíso con más de 15 años de trayectoria en la intersección entre planificación estratégica, gestión pública, articulación territorial y consultoría organizacional. Es codirector de Lo Común: Laboratorio de Relato y Producción Narrativa y coautor de su tratado de fundamentación metodológica, Relato, dispositivo y medición.</p>
