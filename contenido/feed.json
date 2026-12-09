@@ -1,8 +1,20 @@
 {
  "sitio": "https://locomun.cl",
  "descripcion": "Resumen de la producción pública de Lo Común para que otros sitios la muestren, entre ellos Urgencias Kast, que lo lee cada tres horas. Al publicar una entrega o un estudio nuevo en locomun.cl, agréguelo aquí.",
- "actualizado": "2026-12-05",
+ "actualizado": "2026-12-09",
  "publicaciones": [
+  {
+   "serie": "",
+   "numero": null,
+   "titulo": "Zoopolítica Aplicada y los límites de la organización política en Chile",
+   "autor": "Juan Carlos Oróstica López",
+   "fecha": "2026-12-08",
+   "fecha_texto": "8 de diciembre de 2026",
+   "minutos": 23,
+   "proxima_prueba": "",
+   "resumen": "Un ensayo sobre las relaciones de poder entre humanos, animales e instituciones, que propone la Zoopolítica Aplicada para estudiar cómo Chile regula la vida de otras especies.",
+   "url": "https://locomun.cl/analisis/zoopolitica-aplicada-y-la-politica-en-chile.html"
+  },
   {
    "serie": "",
    "numero": null,
