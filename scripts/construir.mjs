@@ -51,22 +51,21 @@ const parrafos = (p) => { const x = (p.presentacion || []).filter((t) => String(
 
 /* ---------- index.html ---------- */
 function bloquePublicacion(p, i) {
-  const clase = i % 2 ? 'sec sec-alt' : 'sec';
   const filas = [
     ['Clase', p.clase], ['Autor', p.autor],
     p.original ? ['Publicación', `${fechaTexto(p.fecha)}, originalmente en ${p.original.sitio}`] : null,
     ['Marco declarado', p.marco], ['Fuentes', p.fuentes], ['Condición de refutación', p.condicion],
     ['Revisión', p.revision], ['Licencia', 'CC BY-SA 4.0'],
   ].filter((x) => x && x[1]);
-  return `  <section class="${clase}" aria-labelledby="t-${p.slug}">
+  return `  <section class="sec pub" aria-labelledby="t-${p.slug}">
     <div class="wrap split">
-      <div style="display:grid;gap:22px">
+      <div class="pila">
         <span class="eyebrow">${esc(etiquetaSerie(p))}</span>
-        <h2 id="t-${p.slug}" style="font-size:clamp(1.7rem,2.8vw,2.3rem);line-height:1.2">${esc(p.titulo)}</h2>
+        <h2 id="t-${p.slug}" class="t-pub">${esc(p.titulo)}</h2>
         <div class="prose">
 ${parrafos(p).map((x) => `          <p>${rico(x)}</p>`).join('\n')}
         </div>
-        <a class="btn btn-ink" href="analisis/${p.slug}.html" style="justify-self:start">Leer el artículo completo <span class="arrow">→</span></a>
+        <a class="btn ${i ? 'btn-outline' : 'btn-ink'}" href="analisis/${p.slug}.html">Leer el artículo completo <span class="arrow">→</span></a>
       </div>
       <aside class="ficha" aria-label="Ficha epistémica: ${esc(p.titulo)}">
         <div class="ficha-h"><span>Ficha epistémica</span><span>${esc(numeroTexto(p))}</span></div>
@@ -88,23 +87,23 @@ function filasPredicciones() {
     const [cl, tx] = ESTADOS[x.estado] || ESTADOS.pendiente;
     const origen = x.origen || (p.serie ? `${p.serie} ${numeroTexto(p)}` : p.titulo_corto || p.titulo);
     filas.push(`            <tr>
-              <td><b>${esc(x.afirmacion)}</b><br><span style="font-size:.82rem;color:var(--fg-3)">${esc(origen)}</span></td>
+              <td><b>${esc(x.afirmacion)}</b><br><span class="apoyo">${esc(origen)}</span></td>
               <td>${esc(x.refuta)}</td>
               <td style="white-space:nowrap">${esc(x.verificacion)}</td>
-              <td><span class="estado ${cl}">${tx}</span>${x.nota ? `<br><span style="font-size:.78rem;color:var(--fg-3)">${esc(x.nota)}</span>` : ''}</td>
+              <td><span class="estado ${cl}">${tx}</span>${x.nota ? `<br><span class="apoyo">${esc(x.nota)}</span>` : ''}</td>
             </tr>`);
   }));
   return filas.join('\n');
 }
 
 function tarjetaEstudio(e) {
-  return `      <article class="ficha">
+  return `      <article class="ficha ficha-amplia">
         <div class="ficha-h"><span>Estudio ${esc(e.numero)}</span><span>${esc(e.etiqueta || mesTexto(e.fecha))}</span></div>
-        <div class="ficha-b" style="gap:20px;padding:30px 30px 32px">
-          <h3 style="font-size:1.8rem">${esc(e.titulo)}</h3>
-${e.resumen ? `          <p style="font-size:1rem;max-width:var(--measure)">${esc(e.resumen)}</p>\n` : ''}${(e.cifras || []).length ? `          <ul class="cifras">
+        <div class="ficha-b">
+          <h3>${esc(e.titulo)}</h3>
+${e.resumen ? `          <p>${esc(e.resumen)}</p>\n` : ''}${(e.cifras || []).length ? `          <ul class="cifras">
 ${e.cifras.map((c) => `            <li><b>${esc(c.valor)}</b><span>${esc(c.texto)}</span></li>`).join('\n')}
-          </ul>\n` : ''}${(e.autor || e.revision || e.fuentes) ? `          <dl class="kv">${dato('Autor', esc(e.autor))}${dato('Revisión', esc(e.revision))}${dato('Fuentes', esc(e.fuentes))}</dl>\n` : ''}${e.url ? `          <a class="btn btn-ink" href="${esc(e.url)}" target="_blank" rel="noopener" style="justify-self:start">Ver estudio completo <span class="arrow">→</span></a>` : ''}
+          </ul>\n` : ''}${(e.autor || e.revision || e.fuentes) ? `          <dl class="kv">${dato('Autor', esc(e.autor))}${dato('Revisión', esc(e.revision))}${dato('Fuentes', esc(e.fuentes))}</dl>\n` : ''}${e.url ? `          <a class="btn btn-ink" href="${esc(e.url)}" target="_blank" rel="noopener">Ver estudio completo <span class="arrow">→</span></a>` : ''}
         </div>
       </article>`;
 }
@@ -146,9 +145,9 @@ index = reemplazar(index, 'publicaciones', pubs.map(bloquePublicacion).join('\n'
 index = reemplazar(index, 'predicciones', filasPredicciones());
 index = reemplazar(index, 'monitor', estudios.map(tarjetaEstudio).join('\n\n'));
 index = reemplazar(index, 'portada', portada());
-// Las secciones fijas que siguen a las publicaciones mantienen la alternancia de fondos.
+// Las secciones fijas que siguen a las publicaciones alternan el fondo entre sí.
 ['registro', 'protocolo', 'indice'].forEach((id, k) => {
-  const alt = (pubs.length + k) % 2 === 1;
+  const alt = k % 2 === 0;
   index = index.replace(new RegExp(`<section class="sec( sec-alt)?" aria-labelledby="t-${id}">`), `<section class="${alt ? 'sec sec-alt' : 'sec'}" aria-labelledby="t-${id}">`);
 });
 
@@ -227,7 +226,7 @@ function pagina(p) {
   const misma = pubs.filter((x) => x.serie && x.serie === p.serie).sort((a, b) => (a.numero || 0) - (b.numero || 0));
   const pos = misma.indexOf(p);
   const vecinos = [misma[pos - 1], misma[pos + 1]].filter(Boolean)
-    .map((x) => `      <a class="btn btn-ink" href="${x.slug}.html" style="justify-self:start">Leer la entrega ${esc(numeroTexto(x))} <span class="arrow">→</span></a>`);
+    .map((x) => `      <a class="btn btn-outline" href="${x.slug}.html">Leer la entrega ${esc(numeroTexto(x))} <span class="arrow">→</span></a>`);
   const filas = [
     ['Clase', p.clase], p.serie ? ['Serie', `${p.serie}, entrega ${numeroTexto(p)}`] : null, ['Autor', p.autor],
     ['Publicación', p.original ? `${fechaTexto(p.fecha)}, originalmente en <a href="${esc(p.original.url)}" target="_blank" rel="noopener">${esc(p.original.sitio)}</a>` : esc(fechaTexto(p.fecha))],
@@ -299,7 +298,7 @@ ${filas.map(([k, v]) => `          <div><dt>${esc(k)}</dt><dd>${v}</dd></div>`).
         </dl></div>
       </aside>
 ${vecinos.join('\n')}
-      <a class="btn btn-ink" href="/publicaciones.html" style="justify-self:start">Volver a Publicaciones <span class="arrow">→</span></a>
+      <a class="btn btn-outline" href="/publicaciones.html">Volver a Publicaciones <span class="arrow">→</span></a>
     </div>
   </div></section>
 </main>
