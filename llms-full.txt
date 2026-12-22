@@ -14,16 +14,63 @@ Lo Común: Laboratorio de Relato y Producción Narrativa diseña el relato, la c
 Conocer el método →
 Leer las publicaciones
 Ex Congreso Nacional, Santiago
+Producción pública
+### Publicamos lo que hacemos, con sus fuentes y sus fechas de prueba
+Cada publicación declara qué observación la refutaría y en qué fecha se verifica. Los resultados se publican aunque nos contradigan. Toda la producción pública se distribuye con licencia CC BY-SA 4.0.
+Ensayo teórico
+#### Zoopolítica Aplicada y la política en Chile
+Un ensayo sobre las relaciones de poder entre humanos, animales e instituciones, que propone la Zoopolítica Aplicada para estudiar cómo Chile regula la vida de otras especies.
+Autor
+Juan Carlos Oróstica López
+Fecha
+8 de diciembre de 2026
+Leer el artículo →
+Monitor económico2 estudios
+#### Desempleo y fractura estructural en la Región de Valparaíso
+Desocupación, informalidad y subempleo por provincia, con la situación de las mujeres y de los mayores de 55 años, según las series del INE. También en el Monitor: mercado de cannabis de uso adulto en Chile.
+Autor
+Esteban Pinto
+Fuente base
+INE, Boletín N.° 125 (julio a septiembre de 2026)
+Ver en el Monitor →
+Seguimiento diarioEn línea
+#### Urgencias Kast
+Los proyectos de ley que el Ejecutivo apura con urgencias y la agenda de ambas cámaras para las próximas dos semanas. Cada proyecto tiene un resumen verificable, las posiciones públicas de las organizaciones y la explicación de sus plazos. Se actualiza cada tres horas desde el Senado y la Cámara.
+Para
+Equipos parlamentarios, partidos, empresas y gremios, sindicatos y organizaciones sociales, periodistas
+Costo
+Gratuito
+Abrir Urgencias Kast →
+#### Próximas fechas de prueba
+Ver el registro de predicciones →
+- 31diciembre 2026
+El Gobierno no invalidará ningún decreto por la vía del artículo 53 de la Ley 19.880
+Prueba pública N.° 2
+- 31enero 2027
+OpenAI pone en marcha el fondo común de tokens entre ChatGPT y Codex sin publicar la cantidad de tokens incluida en el plan Plus.
+Prueba pública N.° 3
+- 30abril 2027
+Antes del 30 de abril de 2027 habrá un cambio de gabinete con al menos dos ministros de Renovación Nacional, la UDI o Evópoli que no lo integraban el 16 de noviembre de 2026, y esos partidos tendrán más ministros que en esa fecha.
+Prueba pública N.° 5
+- 31mayo 2027
+Cada proveedor modifica al menos tres veces los límites o condiciones de uso de su plan básico entre el 1 de diciembre de 2026 y el 31 de mayo de 2027.
+Prueba pública N.° 3
+- 30junio 2027
+El plan pagado básico de OpenAI, Anthropic y Google mantiene su precio de lista de US$20 mensuales. Y 2 más.
+Prueba pública N.° 3
+- 31diciembre 2027
+Al menos uno de los procesos en curso (Kahn v. Anthropic, la investigación de la FTC o las de la CMA y la AGCM) produce una resolución, un acuerdo o documentos internos publicados que muestran que el proveedor sabía que su presentación de la capacidad no correspondía al uso real, o que decidió no publicar unidades medibles.
+Prueba pública N.° 3
 El problema
 ### Un campo con teoría y sin herramientas
 El progresismo y el liberalismo chilenos producen la teoría que explica las políticas públicas y la que explica por qué la población adhiere, desconfía o se retrae. Esa segunda teoría se usa casi siempre para diagnosticar. Falta la capa de trabajo que la convierte en comunicación eficaz.
-Diagnóstico01
+- Diagnóstico 01
 #### La comunicación sigue el modelo de transmisión
 Comunicado, punto de prensa, cuña y publicación de actividades. El modelo supone un emisor central, un medio masivo y un receptor que procesa información. La investigación sobre identidad, circulación en red y espectáculo muestra que ese modelo explica una parte cada vez menor de la adhesión política.
-Diagnóstico02
+- Diagnóstico 02
 #### El adversario usa la teoría que no produjo
 La extrema derecha tomó la teoría de la hegemonía y el diagnóstico posmoderno y los convirtió en un programa de producción cultural. Avanza más rápido que el campo que escribió esa teoría, y lo hace sin restricción factual.
-Diagnóstico03
+- Diagnóstico 03
 #### Los resultados no se convierten en reconocimiento
 Un gobierno puede aprobar reformas, cumplir compromisos medidos por terceros y cerrar su período sin que sus votantes reconozcan esos resultados como propios. La diferencia está en el relato, en su circulación y en la medición que los sostiene.
 Qué hacemos
@@ -59,33 +106,6 @@ Llamamos acción comunicativa correcta a la que reúne estas cinco condiciones. 
 - 3Método públicoEl procedimiento puede exponerse a la crítica, sin humillar personas y tratando al adversario como legítimo.
 - 4Conformidad a derechoSe ajusta a las normas de la función parlamentaria y declara las restricciones materiales de cada compromiso.
 - 5Eficacia falsableDeclara antes de circular el efecto que espera y el indicador que mostraría su fracaso.
-Producción pública
-### Publicamos lo que hacemos, con sus fuentes y sus fechas de prueba
-Cada publicación declara qué observación la refutaría y en qué fecha se verifica. Los resultados se publican aunque nos contradigan. Toda la producción pública se distribuye con licencia CC BY-SA 4.0.
-Ensayo teórico
-#### Zoopolítica Aplicada y la política en Chile
-Un ensayo sobre las relaciones de poder entre humanos, animales e instituciones, que propone la Zoopolítica Aplicada para estudiar cómo Chile regula la vida de otras especies.
-Autor
-Juan Carlos Oróstica López
-Fecha
-8 de diciembre de 2026
-Leer el artículo →
-Monitor económico2 estudios
-#### Desempleo y fractura estructural en la Región de Valparaíso
-Desocupación, informalidad y subempleo por provincia, con la situación de las mujeres y de los mayores de 55 años, según las series del INE. También en el Monitor: mercado de cannabis de uso adulto en Chile.
-Autor
-Esteban Pinto
-Fuente base
-INE, Boletín N.° 125 (julio a septiembre de 2026)
-Ver en el Monitor →
-Seguimiento diarioEn línea
-#### Urgencias Kast
-Los proyectos de ley que el Ejecutivo apura con urgencias y la agenda de ambas cámaras para las próximas dos semanas. Cada proyecto tiene un resumen verificable, las posiciones públicas de las organizaciones y la explicación de sus plazos. Se actualiza cada tres horas desde el Senado y la Cámara.
-Para
-Equipos parlamentarios, partidos, empresas y gremios, sindicatos y organizaciones sociales, periodistas
-Costo
-Gratuito
-Abrir Urgencias Kast →
 Para equipos parlamentarios
 ### Un informe que su parlamentario puede defender
 La Asesoría Técnica Parlamentaria de la Biblioteca del Congreso entrega información técnica sin recomendar posiciones. Nosotros partimos de ahí y agregamos lo que su mandato excluye: qué se juega en un proyecto, quién gana y quién pierde, qué posturas existen de verdad, cuánto cuesta asumir cada una y qué posición y qué relato le convienen al parlamentario.
@@ -100,6 +120,11 @@ URL: https://locomun.cl/metodo.html
 Método
 ## Cómo convertimos un concepto en una herramienta
 Nuestras herramientas se derivan de la teoría política y de la comunicación con un procedimiento de siete pasos. Una herramienta que no cumple las cinco condiciones de la acción comunicativa correcta no se usa.
+- Cuatro fases con clientes y una de producción pública
+- Quince herramientas de ejemplo
+- Cuatro secuencias para situaciones típicas
+- Los recursos existen y hoy los aprovecha un solo sector
+- Cada producto, por la vía que la norma admite
 Etapas del trabajo
 ### Cuatro fases con clientes y una de producción pública
 Las fases se aplican en orden dentro de cada encargo. Todo diagnóstico termina en una recomendación.
@@ -121,22 +146,26 @@ Publicaciones con prueba pública, registro de predicciones e índice de coheren
 Herramientas
 ### Quince herramientas de ejemplo
 Cada una tiene fundamento teórico, procedimiento, entregable, vía de financiamiento y límite declarados. El método permite diseñar herramientas nuevas para situaciones que estas no cubren.
-N.°HerramientaFaseQué entrega
-1Mapa de identidades y demandasDiagnósticoLos grupos de público del territorio y la materia, sus demandas y las experiencias que el debate legislativo no registra.
-2Lectura política de una materiaDiagnósticoQué se juega en un proyecto, quién gana y quién pierde, cómo se votará y qué posición conviene.
-3Análisis del campo discursivoDiagnósticoCómo se encuadra la materia en prensa y plataformas, y qué conceptos están en disputa.
-4Ficha de significanteRelatoEl concepto central, su núcleo definido y las demandas que puede reunir.
-5Estructura del relatoRelatoEl relato de un proyecto, de una fiscalización o de toda una legislatura.
-6Compromisos graduadosRelatoPromesas precisas, con plazos y con las restricciones fiscales e institucionales declaradas.
-7Diseño de piezaComunicaciónLa pieza, su formato y sus insumos, con ficha de respaldo de cada hecho.
-8Red de emisores y calendarioComunicaciónQuiénes publican, en qué espacios y en qué momento.
-9Protocolo de respuesta y resignificaciónComunicaciónRespuestas preparadas para los ataques previsibles y para los términos con que el adversario descalifica.
-10Dispositivo territorial de representaciónComunicaciónActividades con la comunidad del distrito, diseñadas como espacios de deliberación.
-11Declaración de efectoMediciónEl efecto esperado y el indicador de fracaso, registrados antes de publicar.
-12Informe de circulaciónMediciónAlcance, apropiación por otros emisores y encuadre en prensa.
-13Diagnóstico de coherenciaMediciónRelación entre lo declarado y lo realizado por el cliente, de uso privado.
-14Protocolo de aportes y publicaciónProducción públicaRevisión, ficha epistémica y verificación de cada publicación.
-15Índice de coherenciaProducción públicaMedición pública de la coherencia de los actores políticos, con las mismas reglas para todos.
+#### Diagnóstico
+- 1Mapa de identidades y demandasLos grupos de público del territorio y la materia, sus demandas y las experiencias que el debate legislativo no registra.
+- 2Lectura política de una materiaQué se juega en un proyecto, quién gana y quién pierde, cómo se votará y qué posición conviene.
+- 3Análisis del campo discursivoCómo se encuadra la materia en prensa y plataformas, y qué conceptos están en disputa.
+#### Relato
+- 4Ficha de significanteEl concepto central, su núcleo definido y las demandas que puede reunir.
+- 5Estructura del relatoEl relato de un proyecto, de una fiscalización o de toda una legislatura.
+- 6Compromisos graduadosPromesas precisas, con plazos y con las restricciones fiscales e institucionales declaradas.
+#### Comunicación
+- 7Diseño de piezaLa pieza, su formato y sus insumos, con ficha de respaldo de cada hecho.
+- 8Red de emisores y calendarioQuiénes publican, en qué espacios y en qué momento.
+- 9Protocolo de respuesta y resignificaciónRespuestas preparadas para los ataques previsibles y para los términos con que el adversario descalifica.
+- 10Dispositivo territorial de representaciónActividades con la comunidad del distrito, diseñadas como espacios de deliberación.
+#### Medición
+- 11Declaración de efectoEl efecto esperado y el indicador de fracaso, registrados antes de publicar.
+- 12Informe de circulaciónAlcance, apropiación por otros emisores y encuadre en prensa.
+- 13Diagnóstico de coherenciaRelación entre lo declarado y lo realizado por el cliente, de uso privado.
+#### Producción pública
+- 14Protocolo de aportes y publicaciónRevisión, ficha epistémica y verificación de cada publicación.
+- 15Índice de coherenciaMedición pública de la coherencia de los actores políticos, con las mismas reglas para todos.
 Aplicación conjunta
 ### Cuatro secuencias para situaciones típicas
 Las herramientas se encadenan cuando el resultado de una es insumo de la siguiente.
@@ -144,22 +173,50 @@ Secuencia 1Días
 #### Proyecto en tramitación
 Un proyecto se vota en comisión o en Sala en los próximos días y el parlamentario necesita posición, relato y circulación.
 Herramientas
-2, 3, 4, 5, 7, 8, 9, 11 y 12
+- 2
+- 3
+- 4
+- 5
+- 7
+- 8
+- 9
+- 11
+- 12
 Secuencia 2Período
 #### Relato de legislatura
 Una dirección sostenida durante el período, que integra las actuaciones del parlamentario en una identidad reconocible.
 Herramientas
-1, 3, 4, 5, 6, 8, 10, 12 y 13
+- 1
+- 3
+- 4
+- 5
+- 6
+- 8
+- 10
+- 12
+- 13
 Secuencia 3Horas
 #### Respuesta a una crisis
 Un hecho imprevisto desordena la agenda. La respuesta solo es rápida si los conceptos, la red de emisores y el protocolo se prepararon antes.
 Herramientas
-3, 9, 4, 7, 8, 11 y 12
+- 3
+- 9
+- 4
+- 7
+- 8
+- 11
+- 12
 Secuencia 4Semanas
 #### Fiscalización
 Solicitudes de información, comisiones investigadoras o interpelaciones, comunicadas solo con los hechos que el procedimiento establece.
 Herramientas
-2, 5, 6, 7, 9 y 13, con ficha de hechos reforzada
+- 2
+- 5
+- 6
+- 7
+- 9
+- 13
+con ficha de hechos reforzada
 El contexto
 ### Los recursos existen y hoy los aprovecha un solo sector
 Las asignaciones parlamentarias financian asesoría externa para el ejercicio de la función parlamentaria. La forma correcta de usarlas está definida por las normas del Consejo Resolutivo de Asignaciones Parlamentarias: informes originales, con todas sus fuentes, publicables y referidos al trabajo legislativo, fiscalizador o de representación.
@@ -186,12 +243,16 @@ URL: https://locomun.cl/publicaciones.html
 Publicaciones
 ## Análisis expuestos a la prueba de los hechos
 Publicamos análisis propios y de autores externos con los mismos criterios. Cada uno declara su marco, sus fuentes y, cuando hace una afirmación sobre el futuro, el dato y la fecha que la pondrán a prueba.
-Ensayo teórico · 8 de diciembre de 2026
+- Predicciones registradas
+- Cómo evaluamos lo que publicamos
+- Índice de coherencia
+Todas 17Análisis con prueba pública 7Columna de análisis 6Ensayo teórico 3Informe de análisis estratégico 1
+Ensayo teórico8 de diciembre de 2026Juan Carlos Oróstica López
 ### Zoopolítica Aplicada y los límites de la organización política en Chile
 El ensayo examina qué queda fuera de la política cuando los animales se tratan solo como objetos de protección, recursos o responsabilidades privadas. Revisa las decisiones humanas que organizan la vida de otras especies y cuatro leyes chilenas sobre animales.
-Aplica teoría política y filosofía, y responde la objeción contractualista, que limita la justicia a quienes pueden pactar acuerdos. Propone la Zoopolítica Aplicada, un marco para estudiar instituciones, normas, economía, territorio y representación de los animales.
 Leer el artículo completo →
-Ficha epistémicaEnsayo teórico
+Más detalle y ficha epistémica
+Aplica teoría política y filosofía, y responde la objeción contractualista, que limita la justicia a quienes pueden pactar acuerdos. Propone la Zoopolítica Aplicada, un marco para estudiar instituciones, normas, economía, territorio y representación de los animales.
 Clase
 Ensayo teórico
 Autor
@@ -204,12 +265,12 @@ Revisión
 Revisado por una persona distinta de su autor antes de publicarse
 Licencia
 CC BY-SA 4.0
-Columna de análisis · 5 de diciembre de 2026
+Columna de análisis5 de diciembre de 2026Bernardo de Las Heras
 ### La autoridad que se demuestra: Kast, Poduje y el costo de mandar para otro
 El texto examina la salida del ministro de Vivienda, Iván Poduje, el 4 de diciembre de 2026, tras sus críticas a la Dirección de Presupuestos. La compara con el alza de los combustibles y con el caso del ministro de Justicia, Fernando Rabat.
-Aplica las ideas de poder, autoridad y violencia de Hannah Arendt y la ética de la responsabilidad de Max Weber, con cifras de la encuesta Cadem. Concluye que sostener decisiones para mostrar autoridad le ha costado apoyo ciudadano al gobierno.
 Leer el artículo completo →
-Ficha epistémicaColumna de análisis
+Más detalle y ficha epistémica
+Aplica las ideas de poder, autoridad y violencia de Hannah Arendt y la ética de la responsabilidad de Max Weber, con cifras de la encuesta Cadem. Concluye que sostener decisiones para mostrar autoridad le ha costado apoyo ciudadano al gobierno.
 Clase
 Columna de análisis
 Autor
@@ -222,12 +283,12 @@ Revisión
 Revisado por una persona distinta de su autor antes de publicarse
 Licencia
 CC BY-SA 4.0
-Serie Prueba pública · N.° 7 · 3 de diciembre de 2026
+Serie Prueba pública · N.° 73 de diciembre de 2026Esteban Pinto
 ### Del relato al hemiciclo: auditoría final sobre el cruce Mirosevic–PDG y la votación de la Acusación Constitucional contra Fernando Rabat
 Examina el cruce entre el senador Vlado Mirosevic y el Partido de la Gente (PDG), que lo acusó de operar como «cogobierno» del Presidente Kast. Revisa el período entre el 14 y el 30 de noviembre de 2026, hasta la votación de la acusación constitucional contra el ministro Fernando Rabat.
-Contrasta titulares de prensa, publicaciones en Meta y votaciones nominales de la Cámara, y distingue hechos, inferencias y evaluación de falsación. Informa que la acusación fue rechazada por dos votos, que 10 de 15 parlamentarios del PDG votaron a favor y que la predicción N.° 6 de Prueba Pública N.° 2 quedó corroborada.
 Leer el artículo completo →
-Ficha epistémicaN.° 7
+Más detalle y ficha epistémica
+Contrasta titulares de prensa, publicaciones en Meta y votaciones nominales de la Cámara, y distingue hechos, inferencias y evaluación de falsación. Informa que la acusación fue rechazada por dos votos, que 10 de 15 parlamentarios del PDG votaron a favor y que la predicción N.° 6 de Prueba Pública N.° 2 quedó corroborada.
 Clase
 Análisis con prueba pública
 Autor
@@ -242,12 +303,12 @@ Revisión
 Sin revisión previa por una persona distinta de su autor
 Licencia
 CC BY-SA 4.0
-Serie Prueba pública · N.° 6 · 3 de diciembre de 2026
+Serie Prueba pública · N.° 63 de diciembre de 2026Esteban Pinto
 ### ¿Obstrucción política o cuello de botella legislativo? Auditoría de hechos y consistencia sobre el cruce entre La Moneda y la Comisión de Constitución del Senado
 Examina el cruce público entre el Presidente José Antonio Kast y el senador Vlado Mirosevic, presidente de la Comisión de Constitución del Senado. Kast sostiene que hay obstrucción política en proyectos de seguridad e inmigración. Mirosevic sostiene que el Ejecutivo falta a la verdad.
-Contrasta cinco afirmaciones con registros de prensa y de tramitación, y aplica el Índice de Coherencia. Concluye que no hay parálisis de la comisión y que el relato oficialista tiene inconsistencias internas. Registra condiciones de refutación con fecha de verificación el 18 de diciembre de 2026.
 Leer el artículo completo →
-Ficha epistémicaN.° 6
+Más detalle y ficha epistémica
+Contrasta cinco afirmaciones con registros de prensa y de tramitación, y aplica el Índice de Coherencia. Concluye que no hay parálisis de la comisión y que el relato oficialista tiene inconsistencias internas. Registra condiciones de refutación con fecha de verificación el 18 de diciembre de 2026.
 Clase
 Análisis con prueba pública
 Autor
@@ -262,12 +323,12 @@ Revisión
 Revisado por una persona distinta de su autor antes de publicarse
 Licencia
 CC BY-SA 4.0
-Ensayo teórico · 30 de noviembre de 2026
+Ensayo teórico30 de noviembre de 2026Bernardo de Las Heras y Esteban Pinto
 ### Dirección antes del dominio: China, Estados Unidos y la trampa de Tucídides
 El ensayo examina cómo se mide el poder de China y Estados Unidos en el debate sobre la trampa de Tucídides, el riesgo de guerra cuando una potencia en ascenso amenaza con desplazar a la dominante. Observa que esa medición usa indicadores de dominio, como producción, gasto militar y tecnología.
-Con la teoría de la hegemonía de Gramsci y una definición de economía centrada en el bienestar, compara coerción, condiciones de vida y valores compartidos. Sostiene que Estados Unidos domina más de lo que dirige y que China conserva la dirección, es decir, el consentimiento de su sociedad.
 Leer el artículo completo →
-Ficha epistémicaEnsayo teórico
+Más detalle y ficha epistémica
+Con la teoría de la hegemonía de Gramsci y una definición de economía centrada en el bienestar, compara coerción, condiciones de vida y valores compartidos. Sostiene que Estados Unidos domina más de lo que dirige y que China conserva la dirección, es decir, el consentimiento de su sociedad.
 Clase
 Ensayo teórico
 Autor
@@ -280,12 +341,12 @@ Revisión
 Revisado por una persona distinta de su autor antes de publicarse
 Licencia
 CC BY-SA 4.0
-Columna de análisis · 30 de noviembre de 2026
+Columna de análisis30 de noviembre de 2026Bernardo de Las Heras
 ### Los nombres prohibidos de las mujeres afganas: un bulo que ya no alcanza para una guerra
 La columna examina la noticia, difundida en noviembre de 2026, de que los talibanes prohibieron los nombres de las mujeres en la provincia afgana de Balkh. Revisa qué se publicó, qué desmintió la activista citada como fuente y qué quedó sin sustento verificable.
-Con la noción de sentido común de Gramsci y otros autores, compara el caso con relatos usados antes para justificar decisiones de fuerza. Concluye que hoy el desmentido llega rápido y que un relato así resta credibilidad a quien lo difunde.
 Leer el artículo completo →
-Ficha epistémicaColumna de análisis
+Más detalle y ficha epistémica
+Con la noción de sentido común de Gramsci y otros autores, compara el caso con relatos usados antes para justificar decisiones de fuerza. Concluye que hoy el desmentido llega rápido y que un relato así resta credibilidad a quien lo difunde.
 Clase
 Columna de análisis
 Autor
@@ -298,12 +359,12 @@ Revisión
 Revisado por una persona distinta de su autor antes de publicarse
 Licencia
 CC BY-SA 4.0
-Serie Prueba pública · N.° 5 · 27 de noviembre de 2026
+Serie Prueba pública · N.° 527 de noviembre de 2026Bernardo de Las Heras
 ### La frontera agotada. Una prueba pública al gobierno: gabinete, Chile Vamos y relato
 Examina la relación del gobierno con los partidos de Chile Vamos. Revisa el reparto de ministerios, la caída de la aprobación presidencial, los reveses de fuerzas afines en otros países y los votos que el gobierno necesita en el Congreso.
-Aplica la distinción de Gramsci entre dominar y dirigir, y la idea de Laclau de frontera política, que separa un nosotros de un otro. Concluye que el gobierno deberá abrir el gabinete, con costo para la identidad republicana, y registra tres anticipaciones verificables.
 Leer el artículo completo →
-Ficha epistémicaN.° 5
+Más detalle y ficha epistémica
+Aplica la distinción de Gramsci entre dominar y dirigir, y la idea de Laclau de frontera política, que separa un nosotros de un otro. Concluye que el gobierno deberá abrir el gabinete, con costo para la identidad republicana, y registra tres anticipaciones verificables.
 Clase
 Análisis con prueba pública
 Autor
@@ -318,12 +379,12 @@ Revisión
 Revisado por una persona distinta de su autor antes de publicarse
 Licencia
 CC BY-SA 4.0
-Ensayo teórico · 19 de noviembre de 2026
+Ensayo teórico19 de noviembre de 2026Bernardo de Las Heras
 ### Lo que la física cuántica y la filosofía de Deleuze permiten decir sobre los modelos de lenguaje
 Examina la pregunta «¿qué tan cerca está la singularidad?», el momento en que las máquinas superarían a la inteligencia humana. Revisa los supuestos que esa pregunta trae consigo, con ayuda de la cognición cuántica y del esquizoanálisis de Deleuze y Guattari.
-Compara cómo juzgan las personas y cómo funcionan los modelos de lenguaje, y revisa las pruebas de capacidad de METR y el programa de Penrose sobre el cerebro. Propone cinco proposiciones y declara qué evidencia debilitaría su tesis.
 Leer el artículo completo →
-Ficha epistémicaEnsayo teórico
+Más detalle y ficha epistémica
+Compara cómo juzgan las personas y cómo funcionan los modelos de lenguaje, y revisa las pruebas de capacidad de METR y el programa de Penrose sobre el cerebro. Propone cinco proposiciones y declara qué evidencia debilitaría su tesis.
 Clase
 Ensayo teórico
 Autor
@@ -338,12 +399,12 @@ Revisión
 Revisado por una persona distinta de su autor antes de publicarse
 Licencia
 CC BY-SA 4.0
-Serie Economía y Estado · N.° 1 · 18 de noviembre de 2026
+Serie Economía y Estado · N.° 118 de noviembre de 2026Esteban Pinto y Jaime Rojas Catalán
 ### La coartada del «pueblo accionista»: Anatomía del relato gubernamental sobre Codelco, realidad geológica de la ley del cobre y disputa por la propiedad minera
 El texto examina la secuencia de declaraciones del ministro de Hacienda y del biministro de Economía y Minería sobre Codelco entre abril y noviembre de 2026. Revisa cómo presentan a los ciudadanos como accionistas de la empresa y qué propuestas de apertura al capital privado se desprenden.
-Aplica el análisis del encuadre y la evaluación de coherencia con datos de Cochilco, CESCO, el Consejo Minero y la Dipres. Concluye que la inversión de Codelco evitó una caída de producción y deja registrada una condición de refutación para su tesis central.
 Leer el artículo completo →
-Ficha epistémicaN.° 1
+Más detalle y ficha epistémica
+Aplica el análisis del encuadre y la evaluación de coherencia con datos de Cochilco, CESCO, el Consejo Minero y la Dipres. Concluye que la inversión de Codelco evitó una caída de producción y deja registrada una condición de refutación para su tesis central.
 Clase
 Informe de análisis estratégico
 Autor
@@ -358,12 +419,12 @@ Revisión
 Revisado por una persona distinta de su autor antes de publicarse
 Licencia
 CC BY-SA 4.0
-Serie Prueba pública · N.° 4 · 16 de noviembre de 2026
+Serie Prueba pública · N.° 416 de noviembre de 2026Esteban Pinto
 ### El actor bisagra bajo presión: el dilema del PDG y el error de frontera del Partido Liberal
 El texto examina el cruce público entre el Partido Liberal y la bancada del Partido de la Gente antes de la votación de la acusación constitucional contra el ministro de Justicia, Fernando Rabat. Describe los hechos de la primera quincena de noviembre de 2026.
-Aplica la teoría de la hegemonía y el análisis de correlación de fuerzas. Concluye que el PDG queda expuesto como bancada bisagra y que el Partido Liberal comete un error de frontera. Propone dos condiciones de refutación.
 Leer el artículo completo →
-Ficha epistémicaN.° 4
+Más detalle y ficha epistémica
+Aplica la teoría de la hegemonía y el análisis de correlación de fuerzas. Concluye que el PDG queda expuesto como bancada bisagra y que el Partido Liberal comete un error de frontera. Propone dos condiciones de refutación.
 Clase
 Análisis con prueba pública
 Autor
@@ -378,12 +439,12 @@ Revisión
 Revisado por una persona distinta al autor antes de su publicación
 Licencia
 CC BY-SA 4.0
-Serie Prueba pública · N.° 3 · 12 de noviembre de 2026
+Serie Prueba pública · N.° 312 de noviembre de 2026Esteban Pinto
 ### El Contrato Móvil de la Inteligencia Artificial: Devaluación de Cuotas, Economía Agéntica y Asimetría de Información
 El informe examina si la pérdida de capacidad de las suscripciones de inteligencia artificial entre 2023 y 2026 responde a causas económicas o a una estrategia comercial. Revisa el precio fijo de US$20 mensuales, los cambios de límites en Claude y ChatGPT, y los litigios y las investigaciones de autoridades en varios países.
-Aplica la economía de la información y del comportamiento, con autores como Akerlof (1970) y Kahneman y Tversky (1979). Concluye que la erosión es estructural en sus causas y deliberada en su instrumentación, y propone seis condiciones de refutación con una hipótesis rival.
 Leer el artículo completo →
-Ficha epistémicaN.° 3
+Más detalle y ficha epistémica
+Aplica la economía de la información y del comportamiento, con autores como Akerlof (1970) y Kahneman y Tversky (1979). Concluye que la erosión es estructural en sus causas y deliberada en su instrumentación, y propone seis condiciones de refutación con una hipótesis rival.
 Clase
 Análisis con prueba pública
 Autor
@@ -398,12 +459,12 @@ Revisión
 Revisado por una persona distinta de su autor antes de publicarse
 Licencia
 CC BY-SA 4.0
-Columna de análisis · 12 de noviembre de 2026
+Columna de análisis12 de noviembre de 2026Esteban Pinto
 ### Retiro del proyecto de tope de $20 y nuevo proyecto de congelamiento de combustibles: ficha técnica, diagnóstico y vías de acción
 El documento examina cómo el Gobierno pasó, entre el 4 y el 11 de noviembre de 2026, de descartar medidas sobre el diésel a anunciar un congelamiento de precios de combustibles y franquicias tributarias para el transporte de carga.
-Aplica herramientas de Lo Común: separa los hechos verificables, pre-codifica la coherencia del Ejecutivo, describe la posición de cuatro actores y propone acciones y frases de vocería para la oposición.
 Leer el artículo completo →
-Ficha epistémicaColumna de análisis
+Más detalle y ficha epistémica
+Aplica herramientas de Lo Común: separa los hechos verificables, pre-codifica la coherencia del Ejecutivo, describe la posición de cuatro actores y propone acciones y frases de vocería para la oposición.
 Clase
 Columna de análisis
 Autor
@@ -416,12 +477,12 @@ Revisión
 Revisado por una persona distinta de su autor antes de publicarse
 Licencia
 CC BY-SA 4.0
-Columna de análisis · 12 de noviembre de 2026
+Columna de análisis12 de noviembre de 2026Esteban Pinto
 ### Sucursales de campaña y políticos de Excel: por qué los partidos chilenos solo existen cada cuatro años
 La columna examina por qué los partidos políticos chilenos concentran recursos y decisiones en las campañas y tienen poca presencia en regiones el resto del período. Sostiene que ese diseño explica parte de su distancia con la sociedad.
-Es un texto de opinión. Propone cuatro pilares para un partido descentralizado: una red de nodos territoriales, auditorías públicas de coherencia, compromisos de gestión separados de los de resultado, y práctica interna del ejemplo.
 Leer el artículo completo →
-Ficha epistémicaColumna de análisis
+Más detalle y ficha epistémica
+Es un texto de opinión. Propone cuatro pilares para un partido descentralizado: una red de nodos territoriales, auditorías públicas de coherencia, compromisos de gestión separados de los de resultado, y práctica interna del ejemplo.
 Clase
 Columna de análisis
 Autor
@@ -432,12 +493,12 @@ Revisión
 Revisado por una persona distinta de su autor antes de publicarse
 Licencia
 CC BY-SA 4.0
-Columna de análisis · 10 de noviembre de 2026
+Columna de análisis10 de noviembre de 2026Esteban Pinto
 ### El mercado del cannabis ya existe en Chile. La única pregunta es quién se queda con el dinero.
 La columna examina el tamaño del mercado de cannabis de uso adulto en Chile. Parte del 16° Estudio Nacional de Drogas de SENDA (2024) y del documento de investigación de mercado de Lo Común, y plantea quién captura hoy ese dinero.
-Compara el precio legal estimado de $2.325 por gramo con el precio informal de $6.500 a $8.000. Estima una recaudación de $37.000 a $105.000 millones anuales y reconoce riesgos si la regulación es mala.
 Leer el artículo completo →
-Ficha epistémicaColumna de análisis
+Más detalle y ficha epistémica
+Compara el precio legal estimado de $2.325 por gramo con el precio informal de $6.500 a $8.000. Estima una recaudación de $37.000 a $105.000 millones anuales y reconoce riesgos si la regulación es mala.
 Clase
 Columna de análisis
 Autor
@@ -448,12 +509,12 @@ Revisión
 Revisado por una persona distinta de su autor antes de publicarse
 Licencia
 CC BY-SA 4.0
-Columna de análisis · 31 de octubre de 2026
+Columna de análisis31 de octubre de 2026Bernardo de Las Heras
 ### Rebaja de condenas: coherencia y palabras en la respuesta del Congreso
 La columna examina las seis iniciativas del Congreso sobre la rebaja de condenas a 56 personas sentenciadas por delitos sexuales contra menores: cuatro refundidas en el Senado, una reforma constitucional en la Cámara y una acusación constitucional anunciada.
-Aplica el modelo de encuadre de Entman (1993) y una lectura exploratoria de coherencia con las cuatro dimensiones del índice. Concluye que el Ejecutivo sostiene a la vez dos respuestas, sin asignar puntajes.
 Leer el artículo completo →
-Ficha epistémicaColumna de análisis
+Más detalle y ficha epistémica
+Aplica el modelo de encuadre de Entman (1993) y una lectura exploratoria de coherencia con las cuatro dimensiones del índice. Concluye que el Ejecutivo sostiene a la vez dos respuestas, sin asignar puntajes.
 Clase
 Columna de análisis
 Autor
@@ -468,12 +529,12 @@ Revisión
 Revisado por una persona distinta de su autor antes de publicarse
 Licencia
 CC BY-SA 4.0
-Serie Prueba pública · N.° 2 · 29 de octubre de 2026
+Serie Prueba pública · N.° 229 de octubre de 2026Bernardo de Las Heras
 ### Las cuatro tesis del ministro Rabat: una prueba pública a la defensa de las rebajas de condena
 Para defender las 56 rebajas de condena a agresores sexuales de menores, el ministro de Justicia formuló cuatro afirmaciones verificables: que la Corte Suprema lo obligaba, que el ministerio no tenía margen, que el gobierno anterior hizo lo mismo y que los decretos se ajustaron a la ley.
-El artículo aplica a cada una el criterio de falsabilidad de la entrega N.° 1. Las cuatro quedaron refutadas, tres por documentos del propio ministerio y la cuarta por el Presidente. Cierra con cuatro pruebas pendientes, incorporadas al registro público.
 Leer el artículo completo →
-Ficha epistémicaN.° 2
+Más detalle y ficha epistémica
+El artículo aplica a cada una el criterio de falsabilidad de la entrega N.° 1. Las cuatro quedaron refutadas, tres por documentos del propio ministerio y la cuarta por el Presidente. Cierra con cuatro pruebas pendientes, incorporadas al registro público.
 Clase
 Análisis con prueba pública
 Autor
@@ -488,12 +549,12 @@ Revisión
 Doble revisión, con un revisor del equipo y uno externo
 Licencia
 CC BY-SA 4.0
-Serie Prueba pública · N.° 1 · 20 de octubre de 2026
+Serie Prueba pública · N.° 120 de octubre de 2026Bernardo de Las Heras
 ### Falsabilidad y discurso político: una prueba pública a los primeros siete meses del gobierno de Kast
 Una afirmación política tiene valor de conocimiento cuando indica qué hechos la dejarían en evidencia. El artículo explica en términos simples el criterio de falsabilidad de Karl Popper y lo aplica a las principales afirmaciones del gobierno entre marzo y octubre de 2026.
-Clasifica cada afirmación en uno de cuatro destinos: corroborada, refutada, inmunizada o pendiente. Varias fueron refutadas por datos públicos, otras se reformularon después de los hechos y la tesis económica de fondo tiene fecha de examen.
 Leer el artículo completo →
-Ficha epistémicaN.° 1
+Más detalle y ficha epistémica
+Clasifica cada afirmación en uno de cuatro destinos: corroborada, refutada, inmunizada o pendiente. Varias fueron refutadas por datos públicos, otras se reformularon después de los hechos y la tesis económica de fondo tiene fecha de examen.
 Clase
 Análisis con prueba pública
 Autor
@@ -513,102 +574,88 @@ CC BY-SA 4.0
 Registro público
 ### Predicciones registradas
 Cada predicción queda registrada con su criterio de refutación antes de que llegue el dato. Al vencer la fecha publicamos el resultado, sea favorable o contrario a lo que sostuvimos.
-Afirmación examinadaQué la refutaríaVerificaciónEstado
-Recorte de US$6.000 millones del gasto público en 18 meses, sin afectar beneficios sociales
-Promesa de campaña; criterio fijado por el propio candidato
-Que la ejecución presupuestaria no muestre una reducción del gasto de esa magnitud al vencer el plazo.
-11 sep. 2027
-Inmunizada
-Hacienda la redefinió como ahorro proyectado
-Crecimiento de 3,3% en 2027, impulsado por la inversión tras la rebaja del impuesto corporativo
-Proyección de Hacienda
-Crecimiento claramente bajo 3,3% y sin el salto anunciado de la inversión, sin un shock externo documentado.
-Cuentas Nacionales 2027
+Promesa de campaña; criterio fijado por el propio candidato1 predicción
+- Recorte de US$6.000 millones del gasto público en 18 meses, sin afectar beneficios sociales
+Qué la refutaríaQue la ejecución presupuestaria no muestre una reducción del gasto de esa magnitud al vencer el plazo.
+Verificación11 sep. 2027
+InmunizadaHacienda la redefinió como ahorro proyectado
+Proyección de Hacienda1 predicción
+- Crecimiento de 3,3% en 2027, impulsado por la inversión tras la rebaja del impuesto corporativo
+Qué la refutaríaCrecimiento claramente bajo 3,3% y sin el salto anunciado de la inversión, sin un shock externo documentado.
+VerificaciónCuentas Nacionales 2027
 Pendiente
-La reparación anunciada excluirá las tres rebajas a condenados por crímenes de la dictadura
-Prueba pública N.° 2
-Que el proyecto de ley ingresado incluya expresamente esas rebajas.
-Ingreso del proyecto
+Prueba pública N.° 24 predicciones
+- La reparación anunciada excluirá las tres rebajas a condenados por crímenes de la dictadura
+Qué la refutaríaQue el proyecto de ley ingresado incluya expresamente esas rebajas.
+VerificaciónIngreso del proyecto
 Pendiente
-Rabat sostendrá ante la acusación constitucional la legalidad de los decretos
-Prueba pública N.° 2
-Que su contestación admita la ilegalidad o atribuya el criterio a un tercero sin sostener la legalidad.
-Contestación de la acusación
+- Rabat sostendrá ante la acusación constitucional la legalidad de los decretos
+Qué la refutaríaQue su contestación admita la ilegalidad o atribuya el criterio a un tercero sin sostener la legalidad.
+VerificaciónContestación de la acusación
 Pendiente
-El Gobierno no invalidará ningún decreto por la vía del artículo 53 de la Ley 19.880
-Prueba pública N.° 2
-Que algún decreto sea invalidado por ilegalidad en sede administrativa.
-31 dic. 2026
+- El Gobierno no invalidará ningún decreto por la vía del artículo 53 de la Ley 19.880
+Qué la refutaríaQue algún decreto sea invalidado por ilegalidad en sede administrativa.
+Verificación31 dic. 2026
 Pendiente
-El Presidente mantendrá a Rabat hasta el final del procedimiento de acusación
-Prueba pública N.° 2
-Que el Presidente lo remueva antes de la votación en la Cámara.
-Votación en la Cámara
+- El Presidente mantendrá a Rabat hasta el final del procedimiento de acusación
+Qué la refutaríaQue el Presidente lo remueva antes de la votación en la Cámara.
+VerificaciónVotación en la Cámara
 Pendiente
-El plan pagado básico de OpenAI, Anthropic y Google mantiene su precio de lista de US$20 mensuales.
-Prueba pública N.° 3
-Alguno de los tres sube el precio de lista mensual de ese plan.
-30 jun. 2027
+Prueba pública N.° 36 predicciones
+- El plan pagado básico de OpenAI, Anthropic y Google mantiene su precio de lista de US$20 mensuales.
+Qué la refutaríaAlguno de los tres sube el precio de lista mensual de ese plan.
+Verificación30 jun. 2027
 Pendiente
-Ninguno de los tres lanza un plan individual con precio de lista entre US$30 y US$90 mensuales.
-Prueba pública N.° 3
-Alguno lanza un plan en ese rango entre el 1 de diciembre de 2026 y el 30 de junio de 2027.
-30 jun. 2027
+- Ninguno de los tres lanza un plan individual con precio de lista entre US$30 y US$90 mensuales.
+Qué la refutaríaAlguno lanza un plan en ese rango entre el 1 de diciembre de 2026 y el 30 de junio de 2027.
+Verificación30 jun. 2027
 Pendiente
-Ninguno de los tres publica, para su plan de US$20, un mínimo garantizado en unidades absolutas: mensajes, tokens o tiempo de cómputo.
-Prueba pública N.° 3
-Dos de los tres publican ese mínimo.
-30 jun. 2027
+- Ninguno de los tres publica, para su plan de US$20, un mínimo garantizado en unidades absolutas: mensajes, tokens o tiempo de cómputo.
+Qué la refutaríaDos de los tres publican ese mínimo.
+Verificación30 jun. 2027
 Pendiente
-Cada proveedor modifica al menos tres veces los límites o condiciones de uso de su plan básico entre el 1 de diciembre de 2026 y el 31 de mayo de 2027.
-Prueba pública N.° 3
-Dos de los tres registran menos de tres modificaciones en ese período.
-31 may. 2027
+- Cada proveedor modifica al menos tres veces los límites o condiciones de uso de su plan básico entre el 1 de diciembre de 2026 y el 31 de mayo de 2027.
+Qué la refutaríaDos de los tres registran menos de tres modificaciones en ese período.
+Verificación31 may. 2027
 Pendiente
-OpenAI pone en marcha el fondo común de tokens entre ChatGPT y Codex sin publicar la cantidad de tokens incluida en el plan Plus.
-Prueba pública N.° 3
-OpenAI no lo pone en marcha al 31 de enero de 2027, o publica la cantidad de tokens del plan Plus antes del 30 de junio de 2027.
-31 ene. y 30 jun. 2027
+- OpenAI pone en marcha el fondo común de tokens entre ChatGPT y Codex sin publicar la cantidad de tokens incluida en el plan Plus.
+Qué la refutaríaOpenAI no lo pone en marcha al 31 de enero de 2027, o publica la cantidad de tokens del plan Plus antes del 30 de junio de 2027.
+Verificación31 ene. y 30 jun. 2027
 Pendiente
-Al menos uno de los procesos en curso (Kahn v. Anthropic, la investigación de la FTC o las de la CMA y la AGCM) produce una resolución, un acuerdo o documentos internos publicados que muestran que el proveedor sabía que su presentación de la capacidad no correspondía al uso real, o que decidió no publicar unidades medibles.
-Prueba pública N.° 3
-Todos esos procesos concluyen sin un hallazgo de ese tipo, o ninguno lo ha producido al 31 de diciembre de 2027.
-31 dic. 2027
+- Al menos uno de los procesos en curso (Kahn v. Anthropic, la investigación de la FTC o las de la CMA y la AGCM) produce una resolución, un acuerdo o documentos internos publicados que muestran que el proveedor sabía que su presentación de la capacidad no correspondía al uso real, o que decidió no publicar unidades medibles.
+Qué la refutaríaTodos esos procesos concluyen sin un hallazgo de ese tipo, o ninguno lo ha producido al 31 de diciembre de 2027.
+Verificación31 dic. 2027
 Pendiente
-El costo electoral de blindar a una autoridad cuestionada impide al PDG sostener una disciplina de apoyo al Ejecutivo.
-Prueba pública N.° 4
-La mayoría de los 14 diputados del PDG vota en contra o se abstiene de forma coordinada para salvar al ministro Rabat.
-Votación en la Sala de la Cámara
+Prueba pública N.° 42 predicciones
+- El costo electoral de blindar a una autoridad cuestionada impide al PDG sostener una disciplina de apoyo al Ejecutivo.
+Qué la refutaríaLa mayoría de los 14 diputados del PDG vota en contra o se abstiene de forma coordinada para salvar al ministro Rabat.
+VerificaciónVotación en la Sala de la Cámara
 Pendiente
-El ataque frontal del Partido Liberal fortalece el encuadre independiente del PDG sin generar réditos opositores.
-Prueba pública N.° 4
-Ruptura formal de la bancada del PDG a favor de una alianza estable con Unidad por Chile, o traslado neto de adhesión desde el electorado del PDG hacia el Partido Liberal en estudios de opinión.
-Estudios de opinión posteriores al cruce
+- El ataque frontal del Partido Liberal fortalece el encuadre independiente del PDG sin generar réditos opositores.
+Qué la refutaríaRuptura formal de la bancada del PDG a favor de una alianza estable con Unidad por Chile, o traslado neto de adhesión desde el electorado del PDG hacia el Partido Liberal en estudios de opinión.
+VerificaciónEstudios de opinión posteriores al cruce
 Pendiente
-Antes del 30 de abril de 2027 habrá un cambio de gabinete con al menos dos ministros de Renovación Nacional, la UDI o Evópoli que no lo integraban el 16 de noviembre de 2026, y esos partidos tendrán más ministros que en esa fecha.
-Prueba pública N.° 5
-Al 30 de abril de 2027 no hubo cambio de gabinete, o lo hubo sin cumplir ambas condiciones.
-30 abr. 2027
+Prueba pública N.° 53 predicciones
+- Antes del 30 de abril de 2027 habrá un cambio de gabinete con al menos dos ministros de Renovación Nacional, la UDI o Evópoli que no lo integraban el 16 de noviembre de 2026, y esos partidos tendrán más ministros que en esa fecha.
+Qué la refutaríaAl 30 de abril de 2027 no hubo cambio de gabinete, o lo hubo sin cumplir ambas condiciones.
+Verificación30 abr. 2027
 Pendiente
-Si la primera se cumple, la aprobación entre quienes votaron por Kast en la segunda vuelta no superará, en las cuatro semanas siguientes al cambio, la última medición de Cadem anterior a él que informe ese grupo.
-Prueba pública N.° 5
-Alguna medición de Cadem de ese periodo supera la anterior en más de tres puntos. Si Cadem no informa ese grupo, el resultado es indeterminado.
-Cuatro semanas tras el cambio
+- Si la primera se cumple, la aprobación entre quienes votaron por Kast en la segunda vuelta no superará, en las cuatro semanas siguientes al cambio, la última medición de Cadem anterior a él que informe ese grupo.
+Qué la refutaríaAlguna medición de Cadem de ese periodo supera la anterior en más de tres puntos. Si Cadem no informa ese grupo, el resultado es indeterminado.
+VerificaciónCuatro semanas tras el cambio
 Pendiente
-Si la primera se cumple, el Partido Nacional Libertario no integrará el nuevo gabinete y, dentro de dos semanas, su presidente o su directiva calificarán el cambio como concesión a Chile Vamos o alejamiento del programa.
-Prueba pública N.° 5
-Un militante de ese partido asume un ministerio, o su dirigencia respalda el cambio sin reservas.
-Dos semanas tras el cambio
+- Si la primera se cumple, el Partido Nacional Libertario no integrará el nuevo gabinete y, dentro de dos semanas, su presidente o su directiva calificarán el cambio como concesión a Chile Vamos o alejamiento del programa.
+Qué la refutaríaUn militante de ese partido asume un ministerio, o su dirigencia respalda el cambio sin reservas.
+VerificaciónDos semanas tras el cambio
 Pendiente
-La tesis oficialista de «obstrucción política» de la presidencia de la Comisión de Constitución.
-Prueba pública N.° 6
-Que la comisión mantenga tres sesiones semanales y despache a Sala al menos los proyectos con texto acordado en mesas técnicas. Se respalda si suspende sesiones ordinarias o se niega a votar proyectos priorizados formalmente por el Ejecutivo tras acuerdo de comités.
-18 dic. 2026
+Prueba pública N.° 62 predicciones
+- La tesis oficialista de «obstrucción política» de la presidencia de la Comisión de Constitución.
+Qué la refutaríaQue la comisión mantenga tres sesiones semanales y despache a Sala al menos los proyectos con texto acordado en mesas técnicas. Se respalda si suspende sesiones ordinarias o se niega a votar proyectos priorizados formalmente por el Ejecutivo tras acuerdo de comités.
+Verificación18 dic. 2026
 Pendiente
-La tesis opositora de «operación comunicacional y falta de priorización» del Ejecutivo.
-Prueba pública N.° 6
-Que La Moneda reduzca las urgencias simultáneas y concentre la discusión inmediata en dos o tres proyectos prioritarios con acuerdo previo de votos. Se confirma si mantiene la saturación de urgencias sin acuerdo legislativo y escala los emplazamientos públicos.
-18 dic. 2026
+- La tesis opositora de «operación comunicacional y falta de priorización» del Ejecutivo.
+Qué la refutaríaQue La Moneda reduzca las urgencias simultáneas y concentre la discusión inmediata en dos o tres proyectos prioritarios con acuerdo previo de votos. Se confirma si mantiene la saturación de urgencias sin acuerdo legislativo y escala los emplazamientos públicos.
+Verificación18 dic. 2026
 Pendiente
 Protocolo de publicación
 ### Cómo evaluamos lo que publicamos
@@ -653,6 +700,7 @@ Cada estudio se publica en su propio sitio, con sus fuentes y su desarrollo comp
 Estudio 2Octubre 2026
 #### Desempleo y fractura estructural en la Región de Valparaíso
 Diagnóstico del desempleo regional con las series trimestrales del INE: tasa de desocupación, informalidad, subempleo por horas, diferencias entre provincias y situación de las mujeres y de las personas mayores de 55 años. Cierra con cuatro medidas de política pública con metas a 24 meses.
+Ver el estudio completo →
 - 9,9%desocupación regional entre julio y septiembre de 2026: 100.640 personas (INE)
 - 28,9%tasa de ocupación informal en la región
 - 11,7%desocupación de las mujeres, frente a 8,4% de los hombres
@@ -664,10 +712,10 @@ Revisión
 Doble revisión, con un revisor del equipo y uno externo
 Fuentes
 INE, Boletín N.° 125 (julio a septiembre de 2026); Observatorio Laboral de Valparaíso; OCEC UDP. Sin encargo de terceros
-Ver estudio completo →
 Estudio 1Datos públicos
 #### Mercado de cannabis de uso adulto en Chile
 Estudio de mercado del cannabis para mayores de 21 años en Chile: demografía de consumo según SENDA, tamaño de mercado, impacto fiscal frente a la Ley 20.000, costos de producción y un modelo de dispensario.
+Ver el estudio completo →
 - 10,1%prevalencia anual en adultos, cerca de 1.000.000 de personas (SENDA, 16.° ENPG)
 - $548.880 MMmercado total estimado al año
 - 34%tasa tributaria propuesta: 19% de IVA y 15% de impuesto específico
@@ -679,7 +727,6 @@ Revisión
 Doble revisión, con un revisor del equipo y uno externo
 Fuentes
 Datos públicos; sin encargo de terceros
-Ver estudio completo →
 
 ## Código ético
 
@@ -701,12 +748,12 @@ Las identidades políticas y los significados compartidos cambian con el tiempo,
 Relación con clientes
 ### Compromisos con quienes trabajamos
 Estas reglas protegen al cliente frente a la prensa, a los órganos de control y a sus adversarios.
-Aceptación1Trabajamos con actores que reconocen a sus adversarios como oponentes legítimos y respetan las reglas de la competencia democrática.
-Rechazo2Rechazamos todo encargo que exija romper una regla de este código, y decimos cuál.
-Confidencialidad3El trabajo para cada cliente es confidencial y le pertenece. Ningún informe se replica entre clientes.
-Vía declarada4Cada encargo declara su vía de financiamiento antes de contratarse, y las partes con vías distintas se contratan por separado.
-Conflictos5Si dos clientes sostienen posiciones opuestas en una materia, lo informamos a ambos y separamos los equipos, o rechazamos uno de los encargos.
-Igualdad6Nuestros clientes se miden en el índice de coherencia con las mismas reglas que cualquier otro actor.
+- AceptaciónTrabajamos con actores que reconocen a sus adversarios como oponentes legítimos y respetan las reglas de la competencia democrática.
+- RechazoRechazamos todo encargo que exija romper una regla de este código, y decimos cuál.
+- ConfidencialidadEl trabajo para cada cliente es confidencial y le pertenece. Ningún informe se replica entre clientes.
+- Vía declaradaCada encargo declara su vía de financiamiento antes de contratarse, y las partes con vías distintas se contratan por separado.
+- ConflictosSi dos clientes sostienen posiciones opuestas en una materia, lo informamos a ambos y separamos los equipos, o rechazamos uno de los encargos.
+- IgualdadNuestros clientes se miden en el índice de coherencia con las mismas reglas que cualquier otro actor.
 Lo que no hacemos
 ### Límites que no dependen del encargo
 - Asesoría de imagenEn ninguna modalidad de contratación.
@@ -732,7 +779,6 @@ Codirector
 Ingeniero Comercial de la Universidad de Valparaíso con más de 15 años de trayectoria en la intersección entre planificación estratégica, gestión pública, articulación territorial y consultoría organizacional. Es codirector de Lo Común: Laboratorio de Relato y Producción Narrativa y coautor de su tratado de fundamentación metodológica, Relato, dispositivo y medición.
 En el ámbito público se ha desempeñado como Jefe de Gabinete y Encargado Provincial de Seguridad en la Delegación Presidencial Provincial de San Antonio, Asesor de Gabinete y Encargado de Gestión Territorial en la Provincia de San Felipe (Ministerio del Interior), y Director de Desarrollo Comunitario (DIDECO) y de Fomento Productivo en el ámbito municipal. En el sector privado cuenta con una década de experiencia en banca corporativa y de empresas, y se desempeña como consultor estratégico senior en diseño organizacional, gobernanza y sistemas de control de gestión.
 En Lo Común lidera la traducción de teoría y evidencia en dispositivos estratégicos, diseño institucional y herramientas de medición verificables, y es autor de los estudios del Monitor económico.
-Investigadores adjuntos
 Investigador adjunto
 ### Juan Carlos Oróstica López
 Consultor en narrativa estratégica, organizacional, social y restaurativa, y presidente de Gestión Ética para la Dignidad Animal. Su área de reflexión es la filosofía de la zoopolítica y la Zoopolítica Aplicada.
@@ -748,20 +794,22 @@ Para solicitar una conversación sobre un encargo, enviar un aporte a nuestras p
 Equipos parlamentariosEncargos
 ### Solicitar una conversación
 Cuéntenos la materia y el plazo. Respondemos con una propuesta escrita que declara las herramientas, el entregable y la vía de financiamiento.
+Escribir sobre un encargo
 AutoresPublicaciones
 ### Enviar un aporte
 Indique la clase de aporte, su tesis, el marco desde el que escribe, la condición de refutación cuando corresponda y sus conflictos de interés. Los aportes se publican con licencia CC BY-SA 4.0.
+Proponer una publicación
 LectoresAportes voluntarios
 ### Apoyar la producción pública
 Las publicaciones y Urgencias Kast son gratuitas. Los aportes voluntarios son ingresos de Lo Común y se respaldan con boleta o factura. No recibimos aportes de actores políticos para estos productos.
 ¿Te gusta lo que hacemos o, al menos, te parece sano que existamos? Puedes hacérnoslo saber con un aporte de $5.000. Es un gesto simbólico que para nosotros significa mucho y que sostiene nuestra producción pública, de libre acceso.
 Invítanos a un café · $5.000
 El pago se hace en Mercado Pago, que se abre en otra pestaña. Si necesita boleta o factura, escríbanos.
-Correo
-Puede escribirnos directamente o usar el formulario.
-contacto@locomun.clCopiar
 ### Envíenos un mensaje
 Llega a los dos codirectores. Respondemos desde contacto@locomun.cl. Los campos marcados con asterisco son obligatorios.
+Correo
+Puede escribirnos directamente o usar el formulario.
+contacto@locomun.clCopiar correo
 Motivo *
 Elija una opción
 Solicitar una conversación o asesoría
@@ -787,6 +835,14 @@ URL: https://locomun.cl/privacidad.html
 Privacidad y datos personales
 ## Qué datos guardamos y cómo pedir que los borremos
 Qué datos personales guardamos, para qué los usamos, dónde quedan y cómo pedir que los borremos. Esta política vale para locomun.cl y para urgenciaskast.cl.
+- Quién responde por sus datos
+- Qué datos guardamos y para qué
+- Dónde se guardan
+- Con qué servicios trabajamos
+- Medición de visitas y almacenamiento en su navegador
+- Cuánto tiempo los guardamos
+- Sus derechos y cómo pedir el borrado
+- Cambios a esta política
 ### Quién responde por sus datos
 El responsable de los datos personales es Lo Común: Laboratorio de Relato y Producción Narrativa, que produce los sitios locomun.cl y urgenciaskast.cl. Esta política vale para los dos sitios.
 Para cualquier consulta o pedido sobre sus datos, escriba a contacto@locomun.cl o use el formulario de contacto con el motivo «Acceso, corrección o eliminación de mis datos personales».
