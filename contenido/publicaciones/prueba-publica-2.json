@@ -23,23 +23,23 @@
   "conflictos": "Lo Común asesora a parlamentarios del espacio progresista y liberal. Este análisis no fue encargado por un cliente",
   "revision": "Doble revisión, con un revisor del equipo y uno externo",
   "original": null,
-  "proxima_prueba": "Ingreso del proyecto de ley",
+  "proxima_prueba": "31 de diciembre de 2026: invalidación de decretos",
   "predicciones": [
     {
       "afirmacion": "La reparación anunciada excluirá las tres rebajas a condenados por crímenes de la dictadura",
       "origen": "",
       "refuta": "Que el proyecto de ley ingresado incluya expresamente esas rebajas.",
       "verificacion": "Ingreso del proyecto",
-      "estado": "pendiente",
-      "nota": ""
+      "estado": "indeterminada",
+      "nota": "El proyecto del Ejecutivo (boletín 18.806-07) no menciona esas rebajas, de modo que la refutación no se cumplió. Tampoco se cuenta como acierto, por dos razones: ingresó el 27 de octubre de 2026, dos días antes de publicarse la prueba, y según la descripción de su contenido no revisa ninguna rebaja ya concedida. Fuente: Senado, mensaje del boletín 18.806-07."
     },
     {
       "afirmacion": "Rabat sostendrá ante la acusación constitucional la legalidad de los decretos",
       "origen": "",
       "refuta": "Que su contestación admita la ilegalidad o atribuya el criterio a un tercero sin sostener la legalidad.",
       "verificacion": "Contestación de la acusación",
-      "estado": "pendiente",
-      "nota": ""
+      "estado": "corroborada",
+      "nota": "En la contestación presentada el 20 de noviembre de 2026, Rabat sostuvo que sus decisiones se ajustaron a la legislación vigente y a criterios de la Corte Suprema. Solo reconoció como falencia la falta de participación de las víctimas. Fuente: Nuevo Poder, 21 de noviembre."
     },
     {
       "afirmacion": "El Gobierno no invalidará ningún decreto por la vía del artículo 53 de la Ley 19.880",
@@ -54,8 +54,8 @@
       "origen": "",
       "refuta": "Que el Presidente lo remueva antes de la votación en la Cámara.",
       "verificacion": "Votación en la Cámara",
-      "estado": "pendiente",
-      "nota": ""
+      "estado": "corroborada",
+      "nota": "Rabat seguía en el cargo el 30 de noviembre de 2026, cuando la Cámara rechazó la acusación: 75 votos a favor, 69 en contra y 9 abstenciones, con 77 votos necesarios. Fuente: Radio Paulina, 30 de noviembre. El resultado se analiza en la Prueba pública N.° 7."
     }
   ]
 }

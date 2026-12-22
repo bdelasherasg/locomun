@@ -44,6 +44,13 @@
     });
   }
 
+  // Registro: Escape cierra la explicación de un resultado; vuelve a abrirse al entrar de nuevo
+  var notas = $('.nota');
+  if (notas.length) {
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') notas.forEach(function (n) { n.classList.add('cerrada'); }); });
+    notas.forEach(function (n) { ['mouseenter', 'focusin'].forEach(function (t) { n.addEventListener(t, function () { n.classList.remove('cerrada'); }); }); });
+  }
+
   // Contacto: cada vía deja elegido su motivo en el formulario
   $('[data-motivo]').forEach(function (a) {
     a.addEventListener('click', function () {

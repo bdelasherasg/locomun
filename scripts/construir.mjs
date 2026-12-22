@@ -102,7 +102,7 @@ function registroPredicciones() {
         <ul>
 ${xs.map((x) => { const [cl, tx] = ESTADOS[x.estado] || ESTADOS.pendiente; return `          <li class="pred"><strong>${esc(x.afirmacion)}</strong>
             <p><small>Qué la refutaría</small>${esc(x.refuta)}</p>
-            <div><small>Verificación</small>${esc(x.verificacion)}<br><span class="estado ${cl}">${tx}</span>${x.nota ? `<p class="nota">${esc(x.nota)}</p>` : ''}</div></li>`; }).join('\n')}
+            <div><small>Verificación</small>${esc(x.verificacion)}<br><span class="estado ${cl}">${tx}</span>${x.nota ? `<span class="nota"><button type="button" aria-label="Explicación del estado">!</button><span role="note">${esc(x.nota)}</span></span>` : ''}</div></li>`; }).join('\n')}
         </ul>
       </details>${CIERRA_EN_CELULAR}`).join('\n');
 }

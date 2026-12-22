@@ -22,15 +22,15 @@
   "conflictos": "Lo Común asesora a parlamentarios del espacio progresista y liberal. Este análisis no fue encargado por un cliente",
   "revision": "Revisado por una persona distinta de su autor antes de publicarse",
   "original": null,
-  "proxima_prueba": "30 de abril de 2027: verificación de las tres anticipaciones.",
+  "proxima_prueba": "15 de enero de 2027: verificación de la segunda anticipación.",
   "predicciones": [
     {
       "afirmacion": "Antes del 30 de abril de 2027 habrá un cambio de gabinete con al menos dos ministros de Renovación Nacional, la UDI o Evópoli que no lo integraban el 16 de noviembre de 2026, y esos partidos tendrán más ministros que en esa fecha.",
       "refuta": "Al 30 de abril de 2027 no hubo cambio de gabinete, o lo hubo sin cumplir ambas condiciones.",
       "verificacion": "30 abr. 2027",
       "origen": "",
-      "estado": "pendiente",
-      "nota": ""
+      "estado": "corroborada",
+      "nota": "El 18 de diciembre de 2026 asumieron Diego Schalper (RN) en Trabajo y Guillermo Ramírez (UDI) en Energía. RN, la UDI y Evópoli pasaron de tres a cinco ministros. El cambio del 9 de diciembre no cuenta, porque ingresaron independientes. El resultado confirma la apertura del gabinete y no demuestra su causa: el desempleo también puede explicarla. Fuentes: Ex-Ante y Canal 9, 18 de diciembre."
     },
     {
       "afirmacion": "Si la primera se cumple, la aprobación entre quienes votaron por Kast en la segunda vuelta no superará, en las cuatro semanas siguientes al cambio, la última medición de Cadem anterior a él que informe ese grupo.",
@@ -38,15 +38,15 @@
       "verificacion": "Cuatro semanas tras el cambio",
       "origen": "",
       "estado": "pendiente",
-      "nota": ""
+      "nota": "Se resuelve el 15 de enero de 2027. Antes del cambio, 43 % de quienes votaron por Kast en la segunda vuelta aprobaba su gestión (Cadem, 13 de diciembre). La anticipación queda refutada si una medición posterior supera 46 %. La encuesta del 20 de diciembre no informa ese grupo."
     },
     {
       "afirmacion": "Si la primera se cumple, el Partido Nacional Libertario no integrará el nuevo gabinete y, dentro de dos semanas, su presidente o su directiva calificarán el cambio como concesión a Chile Vamos o alejamiento del programa.",
       "refuta": "Un militante de ese partido asume un ministerio, o su dirigencia respalda el cambio sin reservas.",
       "verificacion": "Dos semanas tras el cambio",
       "origen": "",
-      "estado": "pendiente",
-      "nota": ""
+      "estado": "corroborada",
+      "nota": "Ningún militante de ese partido asumió un ministerio. El mismo 18 de diciembre su presidente, Johannes Kaiser, dijo que un presidente «extorsionado» por los partidos que dicen apoyarlo debe hacer un cambio de gabinete «para sumarlos y dejarlos tranquilos a costa de su propio partido». No usó la palabra «concesión», pero la descripción equivale a ella. Fuentes: The Clinic y T13, 18 de diciembre."
     }
   ],
   "publicado_por": "bernardo"
