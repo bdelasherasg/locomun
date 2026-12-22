@@ -17,6 +17,7 @@ const escribir = (r, t) => fs.writeFileSync(path.join(RAIZ, r), t);
 const MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
 const fechaTexto = (iso) => { const [a, m, d] = String(iso).split('-').map(Number); return `${d} de ${MESES[m - 1]} de ${a}`; };
 const mesTexto = (iso) => { const [a, m] = String(iso).split('-').map(Number); const t = `${MESES[m - 1]} ${a}`; return t[0].toUpperCase() + t.slice(1); };
+const hoy = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Santiago' }).format(new Date()); // fecha de Chile, no UTC
 const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 // Texto con marcas simples permitidas (<strong>, <em>) que vienen del propio equipo.
 const rico = (s) => esc(s).replace(/&lt;(\/?)(strong|em)&gt;/g, '<$1$2>');
@@ -50,6 +51,9 @@ const kv = (html) => (html ? `<dl class="kv">${html}</dl>` : '');
 const parrafos = (p) => { const x = (p.presentacion || []).filter((t) => String(t || '').trim()); return x.length ? x : [p.bajada].filter(Boolean); };
 
 /* ---------- index.html ---------- */
+// En pantallas angostas, los plegables largos parten cerrados. Va justo después de cada <details open>.
+const CIERRA_EN_CELULAR = "<script>matchMedia('(max-width:900px)').matches&&document.currentScript.previousElementSibling.removeAttribute('open')</script>";
+
 function bloquePublicacion(p, i) {
   const filas = [
     ['Clase', p.clase], ['Autor', p.autor],
@@ -57,53 +61,83 @@ function bloquePublicacion(p, i) {
     ['Marco declarado', p.marco], ['Fuentes', p.fuentes], ['Condición de refutación', p.condicion],
     ['Revisión', p.revision], ['Licencia', 'CC BY-SA 4.0'],
   ].filter((x) => x && x[1]);
-  return `  <section class="sec pub" aria-labelledby="t-${p.slug}">
-    <div class="wrap split">
-      <div class="pila">
-        <span class="eyebrow">${esc(etiquetaSerie(p))}</span>
-        <h2 id="t-${p.slug}" class="t-pub">${esc(p.titulo)}</h2>
-        <div class="prose">
-${parrafos(p).map((x) => `          <p>${rico(x)}</p>`).join('\n')}
+  const [primero, ...resto] = parrafos(p).map((x) => `<p>${rico(x)}</p>`);
+  return `      <article class="pub${i ? '' : ' pub-1'}" data-clase="${esc(p.clase)}" aria-labelledby="t-${p.slug}">
+        <div class="pub-meta"><b>${esc(p.serie ? `Serie ${p.serie} · ${numeroTexto(p)}` : p.clase)}</b><span>${p.fecha ? fechaTexto(p.fecha) : ''}</span><span>${esc(p.autor)}</span></div>
+        <div class="pub-t">
+          <h2 id="t-${p.slug}"><a href="analisis/${p.slug}.html">${esc(p.titulo)}</a></h2>
+          ${primero || ''}
+          ${i ? `<a class="more" href="analisis/${p.slug}.html">` : `<a class="btn btn-ink" style="justify-self:start" href="analisis/${p.slug}.html">`}Leer el artículo completo <span class="arrow">→</span></a>
+          <details aria-label="Ficha epistémica: ${esc(p.titulo)}"><summary>${resto.length ? 'Más detalle y ficha epistémica' : 'Ficha epistémica'}</summary>
+            ${resto.join('\n            ')}
+            <dl class="kv">
+${filas.map(([k, v]) => `              <div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('\n')}
+            </dl>
+          </details>
         </div>
-        <a class="btn ${i ? 'btn-outline' : 'btn-ink'}" href="analisis/${p.slug}.html">Leer el artículo completo <span class="arrow">→</span></a>
-      </div>
-      <aside class="ficha" aria-label="Ficha epistémica: ${esc(p.titulo)}">
-        <div class="ficha-h"><span>Ficha epistémica</span><span>${esc(numeroTexto(p))}</span></div>
-        <div class="ficha-b">
-          <dl class="kv">
-${filas.map(([k, v]) => `            <div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('\n')}
-          </dl>
-        </div>
-      </aside>
+      </article>`;
+}
+
+// Todas las publicaciones en una lista. El filtro por clase lo activa sitio.js; sin él, la lista se ve completa.
+function listaPublicaciones() {
+  const clases = [...new Set(pubs.map((p) => p.clase))].map((c) => [c, pubs.filter((p) => p.clase === c).length]).sort((a, b) => b[1] - a[1]);
+  const boton = (valor, texto, n) => `<button type="button" value="${esc(valor)}" aria-pressed="${valor ? 'false' : 'true'}">${esc(texto)} <span>${n}</span></button>`;
+  return `  <section class="sec" aria-label="Publicaciones">
+    <div class="wrap">
+      <div class="filtros" role="group" aria-label="Filtrar por clase" hidden>${boton('', 'Todas', pubs.length)}${clases.map(([c, n]) => boton(c, c, n)).join('')}</div>
+      <p class="vh" id="filtro-estado" role="status"></p>
+${pubs.map(bloquePublicacion).join('\n')}
     </div>
-  </section>
-`;
+  </section>`;
 }
 
 const ESTADOS = { pendiente: ['e-pend', 'Pendiente'], inmunizada: ['e-inm', 'Inmunizada'], corroborada: ['e-ok', 'Corroborada'], refutada: ['e-inm', 'Refutada'], indeterminada: ['e-pend', 'Indeterminada'] };
-function filasPredicciones() {
-  const filas = [];
-  [...pubs].reverse().forEach((p) => (p.predicciones || []).forEach((x) => {
-    const [cl, tx] = ESTADOS[x.estado] || ESTADOS.pendiente;
-    const origen = x.origen || (p.serie ? `${p.serie} ${numeroTexto(p)}` : p.titulo_corto || p.titulo);
-    filas.push(`            <tr>
-              <td><b>${esc(x.afirmacion)}</b><br><span class="apoyo">${esc(origen)}</span></td>
-              <td>${esc(x.refuta)}</td>
-              <td style="white-space:nowrap">${esc(x.verificacion)}</td>
-              <td><span class="estado ${cl}">${tx}</span>${x.nota ? `<br><span class="apoyo">${esc(x.nota)}</span>` : ''}</td>
-            </tr>`);
-  }));
-  return filas.join('\n');
+const origenDe = (p, x) => x.origen || (p.serie ? `${p.serie} ${numeroTexto(p)}` : p.titulo_corto || p.titulo);
+const PREDICCIONES = [...pubs].reverse().flatMap((p) => (p.predicciones || []).map((x) => ({ ...x, p, origen: origenDe(p, x) })));
+
+function registroPredicciones() {
+  const grupos = new Map();
+  PREDICCIONES.forEach((x) => grupos.set(x.origen, [...(grupos.get(x.origen) || []), x]));
+  return [...grupos].map(([origen, xs]) => `      <details class="registro" open><summary><b>${esc(origen)}</b><span>${xs.length} ${xs.length === 1 ? 'predicción' : 'predicciones'}</span></summary>
+        <ul>
+${xs.map((x) => { const [cl, tx] = ESTADOS[x.estado] || ESTADOS.pendiente; return `          <li class="pred"><strong>${esc(x.afirmacion)}</strong>
+            <p><small>Qué la refutaría</small>${esc(x.refuta)}</p>
+            <div><small>Verificación</small>${esc(x.verificacion)}<br><span class="estado ${cl}">${tx}</span>${x.nota ? `<p class="nota">${esc(x.nota)}</p>` : ''}</div></li>`; }).join('\n')}
+        </ul>
+      </details>${CIERRA_EN_CELULAR}`).join('\n');
+}
+
+// Portada: predicciones pendientes con día de verificación, una columna por fecha. sitio.js oculta las que ya pasaron.
+function proximasFechas() {
+  const fechas = new Map();
+  PREDICCIONES.filter((x) => x.estado === 'pendiente').forEach((x) => {
+    const m = String(x.verificacion).match(/^(\d{1,2}) ([a-z]{3})[a-z]*\.?(?:.*?)(\d{4})$/);
+    const mes = m ? MESES.findIndex((n) => n.startsWith(m[2])) + 1 : 0;
+    if (!mes) return;
+    const iso = `${m[3]}-${String(mes).padStart(2, '0')}-${m[1].padStart(2, '0')}`;
+    if (iso >= hoy) fechas.set(iso, [...(fechas.get(iso) || []), x]);
+  });
+  if (!fechas.size) return '';
+  return `      <div class="fechas">
+        <div class="fechas-h"><h3>Próximas fechas de prueba</h3><a class="more" href="/publicaciones.html#t-registro">Ver el registro de predicciones <span class="arrow">→</span></a></div>
+        <ol>
+${[...fechas].sort().map(([iso, xs]) => { const [d, , mes, , anio] = fechaTexto(iso).split(' '); return `          <li data-fecha="${iso}"><time datetime="${iso}"><b>${d}</b>${mes} ${anio}</time>
+            <p>${esc(xs[0].afirmacion)}${xs.length > 1 ? ` Y ${xs.length - 1} más.` : ''}</p>
+            <a class="apoyo" href="analisis/${xs[0].p.slug}.html">${esc(xs[0].origen)}</a></li>`; }).join('\n')}
+        </ol>
+      </div>`;
 }
 
 function tarjetaEstudio(e) {
-  return `      <article class="ficha ficha-amplia">
-        <div class="ficha-h"><span>Estudio ${esc(e.numero)}</span><span>${esc(e.etiqueta || mesTexto(e.fecha))}</span></div>
-        <div class="ficha-b">
+  return `      <article class="estudio">
+        <div class="pila">
+          <div class="rotulo"><span>Estudio ${esc(e.numero)}</span><span>${esc(e.etiqueta || mesTexto(e.fecha))}</span></div>
           <h3>${esc(e.titulo)}</h3>
-${e.resumen ? `          <p>${esc(e.resumen)}</p>\n` : ''}${(e.cifras || []).length ? `          <ul class="cifras">
+${e.resumen ? `          <p>${esc(e.resumen)}</p>\n` : ''}${e.url ? `          <a class="btn btn-ink" href="${esc(e.url)}" target="_blank" rel="noopener">Ver el estudio completo <span class="arrow">→</span></a>\n` : ''}        </div>
+        <div class="pila">
+${(e.cifras || []).length ? `          <ul class="cifras">
 ${e.cifras.map((c) => `            <li><b>${esc(c.valor)}</b><span>${esc(c.texto)}</span></li>`).join('\n')}
-          </ul>\n` : ''}${(e.autor || e.revision || e.fuentes) ? `          <dl class="kv">${dato('Autor', esc(e.autor))}${dato('Revisión', esc(e.revision))}${dato('Fuentes', esc(e.fuentes))}</dl>\n` : ''}${e.url ? `          <a class="btn btn-ink" href="${esc(e.url)}" target="_blank" rel="noopener">Ver estudio completo <span class="arrow">→</span></a>` : ''}
+          </ul>\n` : ''}          ${kv(dato('Autor', esc(e.autor)) + dato('Revisión', esc(e.revision)) + dato('Fuentes', esc(e.fuentes)))}
         </div>
       </article>`;
 }
@@ -113,26 +147,26 @@ function portada() {
   const out = [];
   if (p) {
     const anterior = p.serie && pubs.find((x) => x !== p && x.serie === p.serie);
-    out.push(`        <article class="ficha">
-          <div class="ficha-h"><span>${esc(p.serie || p.clase || 'Publicación')}</span><span>${esc(p.serie ? numeroTexto(p) : '')}</span></div>
-          <div class="ficha-b">
+    const datos = dato('Autor', esc(p.autor)) + dato('Fecha', p.fecha ? fechaTexto(p.fecha) : '') + dato('Próxima prueba', esc(p.proxima_prueba));
+    out.push(`        <article class="destacada">
+          <img src="img/biblioteca.jpg" alt="" aria-hidden="true" loading="lazy" width="960" height="720">
+          <div>
+            <div class="rotulo"><span>${esc(p.serie || p.clase || 'Publicación')}</span><span>${esc(p.serie ? numeroTexto(p) : '')}</span></div>
             <h3>${esc(p.titulo_corto || p.titulo)}</h3>
             ${lista([p.resumen_portada || p.bajada, anterior ? `La entrega ${numeroTexto(anterior)} está en Publicaciones.` : ''])}
-            ${kv(dato('Autor', esc(p.autor)) + dato('Fecha', p.fecha ? fechaTexto(p.fecha) : '') + dato('Próxima prueba', esc(p.proxima_prueba)))}
-            <a class="more" href="analisis/${p.slug}.html">Leer el artículo <span class="arrow">→</span></a>
+            ${datos ? `<dl class="linea-datos">${datos}</dl>` : ''}
+            <a class="btn btn-gold" href="analisis/${p.slug}.html">Leer el artículo <span class="arrow">→</span></a>
           </div>
         </article>`);
   }
   if (e) {
     const otros = estudios.slice(1).map((x) => x.titulo.charAt(0).toLowerCase() + x.titulo.slice(1));
-    out.push(`        <article class="ficha">
-          <div class="ficha-h"><span>Monitor económico</span><span>${estudios.length} ${estudios.length === 1 ? 'estudio' : 'estudios'}</span></div>
-          <div class="ficha-b">
-            <h3>${esc(e.titulo)}</h3>
-            ${lista([e.resumen_corto || e.resumen, otros.length ? `También en el Monitor: ${otros.join('; ')}.` : ''])}
-            ${kv(dato('Autor', esc(e.autor)) + dato('Fuente base', esc(e.fuente_base)))}
-            <a class="more" href="#monitor">Ver en el Monitor <span class="arrow">→</span></a>
-          </div>
+    out.push(`        <article class="pieza">
+          <div class="rotulo"><span>Monitor económico</span><span>${estudios.length} ${estudios.length === 1 ? 'estudio' : 'estudios'}</span></div>
+          <h3>${esc(e.titulo)}</h3>
+          ${lista([e.resumen_corto || e.resumen, otros.length ? `También en el Monitor: ${otros.join('; ')}.` : ''])}
+          ${kv(dato('Autor', esc(e.autor)) + dato('Fuente base', esc(e.fuente_base)))}
+          <a class="more" href="#monitor">Ver en el Monitor <span class="arrow">→</span></a>
         </article>`);
   }
   return out.join('\n');
@@ -141,15 +175,11 @@ function portada() {
 // Enlace de pago del botón "Invítanos a un café" (Mercado Pago, $5.000). Se cambia solo aquí.
 const APORTE = 'https://mpago.la/2s9FksH';
 let index = leer('fuente/sitio.html').replaceAll('{{APORTE}}', APORTE);
-index = reemplazar(index, 'publicaciones', pubs.map(bloquePublicacion).join('\n'));
-index = reemplazar(index, 'predicciones', filasPredicciones());
+index = reemplazar(index, 'publicaciones', listaPublicaciones());
+index = reemplazar(index, 'predicciones', registroPredicciones());
+index = reemplazar(index, 'fechas', proximasFechas());
 index = reemplazar(index, 'monitor', estudios.map(tarjetaEstudio).join('\n\n'));
 index = reemplazar(index, 'portada', portada());
-// Las secciones fijas que siguen a las publicaciones alternan el fondo entre sí.
-['registro', 'protocolo', 'indice'].forEach((id, k) => {
-  const alt = k % 2 === 0;
-  index = index.replace(new RegExp(`<section class="sec( sec-alt)?" aria-labelledby="t-${id}">`), `<section class="${alt ? 'sec sec-alt' : 'sec'}" aria-labelledby="t-${id}">`);
-});
 
 /* ---------- páginas de artículo ---------- */
 const i0 = index.lastIndexOf('<style>', index.indexOf('/* Layout'));
@@ -221,6 +251,24 @@ function jsonLdArticulo(p, url, descripcion) {
   return JSON.stringify([dato, migas]).replace(/</g, '\\u003c');
 }
 
+// Índice del artículo con sus títulos de mayor nivel (si hay al menos dos). Agrega id solo a los que no lo traen.
+function conIndice(cuerpo) {
+  // Las tablas anchas se desplazan de lado: deben poder recorrerse con el teclado.
+  cuerpo = cuerpo.replace(/<div class="tbl-wrap">/g, '<div class="tbl-wrap" tabindex="0" role="group" aria-label="Tabla">');
+  // Si el texto parte en h3 o h4, sus títulos suben para seguir al h1 de la página.
+  const primero = [2, 3, 4].find((n) => cuerpo.includes(`<h${n}`));
+  if (primero > 2) cuerpo = cuerpo.replace(/<(\/?)h([3-6])(?=[ >])/g, (_, c, n) => `<${c}h${n - primero + 2}`);
+  const nivel = [2, 3, 4].find((n) => (cuerpo.match(new RegExp(`<h${n}[ >]`, 'g')) || []).length > 1);
+  if (!nivel) return { indice: '', html: cuerpo };
+  const items = [];
+  const html = cuerpo.replace(new RegExp(`<h${nivel}([^>]*)>([\\s\\S]*?)</h${nivel}>`, 'g'), (todo, atr, t) => {
+    const propio = (atr.match(/ id="([^"]+)"/) || [])[1];
+    const id = propio || `parte-${items.length + 1}`;
+    items.push(`<li><a href="#${id}">${t.replace(/<[^>]*>/g, '').trim()}</a></li>`);
+    return propio ? todo : `<h${nivel}${atr} id="${id}">${t}</h${nivel}>`;
+  });
+  return { html, indice: `<details class="art-indice" open><summary>En este artículo</summary><nav aria-label="En este artículo"><ol>${items.join('')}</ol></nav></details>${CIERRA_EN_CELULAR}` };
+}
 function pagina(p) {
   const cuerpo = fs.existsSync(path.join(RAIZ, `contenido/publicaciones/${p.slug}.html`)) ? leer(`contenido/publicaciones/${p.slug}.html`) : '';
   const misma = pubs.filter((x) => x.serie && x.serie === p.serie).sort((a, b) => (a.numero || 0) - (b.numero || 0));
@@ -235,6 +283,8 @@ function pagina(p) {
     // El código se corta con puntos suspensivos si no cabe en la ficha; completo queda en el enlace y al pasar el cursor.
     p.doi ? ['DOI', `<a class="doi" href="https://doi.org/${esc(p.doi)}" target="_blank" rel="noopener" title="DOI ${esc(p.doi)}" aria-label="DOI ${esc(p.doi)}">${esc(p.doi)}</a>`] : null,
   ].filter((x) => x && x[1]).map(([k, v]) => [k, k === 'Serie' || k === 'Clase' || k === 'Autor' ? esc(v) : v]);
+  const ANCHAS = ['Marco declarado', 'Fuentes', 'Condición de refutación', 'Conflictos'];
+  const { indice, html: texto } = conIndice(cuerpo.trim());
   const tituloPagina = p.serie ? `${p.serie} ${numeroTexto(p)}: ${p.titulo_corto || p.titulo}` : (p.titulo_corto || p.titulo);
   const descripcion = textoPlano(p.resumen_portada || p.bajada || p.titulo);
   const urlCanonica = urlDePagina(p);
@@ -274,36 +324,39 @@ function pagina(p) {
 <link rel="preload" href="../fonts/playfair-display-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../css/pagina.css?v=${versionCss}">
 <script src="../analitica.js" defer></script>
+<script src="/sitio.js" defer></script>
 </head>
 <body>
 <a class="saltar" href="#contenido">Saltar al contenido</a>
-${cabecera}
+${cabecera.replace('href="/publicaciones.html"', 'href="/publicaciones.html" aria-current="true"')}
+<div class="avance" aria-hidden="true"></div>
 <main id="contenido" tabindex="-1">
   <div class="art-head"><div class="wrap">
-    <span class="crumb">${esc(p.serie ? `Serie ${p.serie} · ${numeroTexto(p)}` : p.clase)}</span>
+    <nav class="crumb" aria-label="Ruta"><a href="/publicaciones.html">Publicaciones</a><span aria-hidden="true">/</span><span>${esc(p.serie ? `Serie ${p.serie} · ${numeroTexto(p)}` : p.clase)}</span></nav>
     <h1>${esc(p.titulo)}</h1>
+    ${p.bajada ? `<p class="lead-art">${rico(p.bajada)}</p>` : ''}
     <p class="meta">${esc([p.autor, p.cargo_autor, fechaTexto(p.fecha), p.lectura_minutos ? `Lectura de ${p.lectura_minutos} minutos` : ''].filter(Boolean).join(' · '))}</p>
   </div></div>
-  <section class="sec"><div class="wrap art-grid">
+  <div class="wrap">
+    <details class="ficha ficha-art" open aria-label="Ficha epistémica: ${esc(p.titulo)}"><summary>Ficha epistémica<span>${esc(numeroTexto(p))}</span></summary>
+      <dl class="kv">
+${filas.map(([k, v]) => `        <div${ANCHAS.includes(k) ? ' class="ancha"' : ''}><dt>${esc(k)}</dt><dd>${v}</dd></div>`).join('\n')}
+      </dl>
+    </details>${CIERRA_EN_CELULAR}
+  </div>
+  <div class="wrap art-grid${indice ? '' : ' sin-indice'}">
+    ${indice ? `<div>${indice}</div>` : ''}
     <article class="art">
-      ${p.bajada ? `<p class="lead-art">${rico(p.bajada)}</p>` : ''}
-      ${cuerpo.trim()}
+      ${texto}
       <p class="cafe">¿Te gustó este análisis o, al menos, te parece sano que exista? <a href="${APORTE}" target="_blank" rel="noopener">Invítanos a un café</a> con un aporte voluntario de $5.000.</p>
     </article>
-    <div class="aside-sticky">
-      <aside class="ficha" aria-label="Ficha epistémica: ${esc(p.titulo)}">
-        <div class="ficha-h"><span>Ficha epistémica</span><span>${esc(numeroTexto(p))}</span></div>
-        <div class="ficha-b"><dl class="kv">
-${filas.map(([k, v]) => `          <div><dt>${esc(k)}</dt><dd>${v}</dd></div>`).join('\n')}
-        </dl></div>
-      </aside>
+  </div>
+  <div class="wrap"><nav class="sigue" aria-label="Seguir leyendo">
 ${vecinos.join('\n')}
       <a class="btn btn-outline" href="/publicaciones.html">Volver a Publicaciones <span class="arrow">→</span></a>
-    </div>
-  </div></section>
+  </nav></div>
 </main>
 ${pie}
-<script>(function(){var n=document.getElementById('nav'),b=document.getElementById('menu-btn');b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});})();</script>
 </body>
 </html>
 `;
@@ -379,7 +432,7 @@ function paginaSeccion(k) {
     const mapa = JSON.stringify(Object.fromEntries(SECCIONES.slice(1).map(([s, , r]) => [s, r])));
     html = html.replace('</title>', `</title>\n<script>(function(){var r=${mapa},h=location.hash.slice(1);if(r[h])location.replace(r[h]);})();</script>`);
   }
-  html = enlaces(html).replace(`<a href="${ruta}">`, `<a href="${ruta}" aria-current="page">`);
+  html = enlaces(html).replace(/<nav class="nav"[\s\S]*?<\/nav>/, (n) => n.replace(`href="${ruta}"`, `href="${ruta}" aria-current="page"`));
   return html;
 }
 SECCIONES.forEach(([v, , ruta], k) => escribir(v === 'inicio' ? 'index.html' : ruta.slice(1), paginaSeccion(k)));
@@ -387,7 +440,6 @@ SECCIONES.forEach(([v, , ruta], k) => escribir(v === 'inicio' ? 'index.html' : r
 /* ---------- feed compartido (lo lee Urgencias Kast) ---------- */
 const feedRuta = 'contenido/feed.json';
 const feedPrevio = fs.existsSync(path.join(RAIZ, feedRuta)) ? JSON.parse(leer(feedRuta)) : {};
-const hoy = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Santiago' }).format(new Date()); // fecha de Chile, no UTC
 const feed = {
   sitio: 'https://locomun.cl',
   descripcion: feedPrevio.descripcion || 'Resumen de la producción pública de Lo Común para que otros sitios la muestren.',
