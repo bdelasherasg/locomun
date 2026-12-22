@@ -22,23 +22,23 @@
   "conflictos": "Lo Común asesora a parlamentarios del espacio progresista y liberal. Este análisis no fue encargado por un cliente",
   "revision": "Revisado por una persona distinta de su autor antes de publicarse",
   "original": null,
-  "proxima_prueba": "Viernes 18 de diciembre de 2026",
+  "proxima_prueba": "",
   "predicciones": [
     {
       "afirmacion": "La tesis oficialista de «obstrucción política» de la presidencia de la Comisión de Constitución.",
       "refuta": "Que la comisión mantenga tres sesiones semanales y despache a Sala al menos los proyectos con texto acordado en mesas técnicas. Se respalda si suspende sesiones ordinarias o se niega a votar proyectos priorizados formalmente por el Ejecutivo tras acuerdo de comités.",
       "verificacion": "18 dic. 2026",
       "origen": "",
-      "estado": "pendiente",
-      "nota": ""
+      "estado": "indeterminada",
+      "nota": "La comisión sesionó cuatro veces entre el 14 y el 17 de diciembre y trató cuatro proyectos, sin despachos a la Sala registrados. Tampoco consta que suspendiera sesiones o se negara a votar tras un acuerdo de comités. La demora de la reforma migratoria favorece en parte esta tesis, pero no acredita una negativa. Fuentes: Senado de Chile; El Mostrador, 17 de diciembre de 2026."
     },
     {
       "afirmacion": "La tesis opositora de «operación comunicacional y falta de priorización» del Ejecutivo.",
       "refuta": "Que La Moneda reduzca las urgencias simultáneas y concentre la discusión inmediata en dos o tres proyectos prioritarios con acuerdo previo de votos. Se confirma si mantiene la saturación de urgencias sin acuerdo legislativo y escala los emplazamientos públicos.",
       "verificacion": "18 dic. 2026",
       "origen": "",
-      "estado": "pendiente",
-      "nota": ""
+      "estado": "indeterminada",
+      "nota": "Los emplazamientos del Gobierno aumentaron, aunque desde el 14 de diciembre Mirosevic también alimentó la disputa. El 15 de diciembre el Ejecutivo rebajó la urgencia de al menos tres proyectos, sin que conste un acuerdo de votos. Los datos no permiten establecer si hubo intención comunicacional. Fuentes: La Tercera, 9 de diciembre; BioBioChile, 17 de diciembre; Senado de Chile, 2026."
     }
   ],
   "publicado_por": "bernardo"
