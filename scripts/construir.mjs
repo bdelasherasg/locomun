@@ -139,7 +139,9 @@ function portada() {
   return out.join('\n');
 }
 
-let index = leer('fuente/sitio.html');
+// Enlace de pago del botón "Invítanos a un café" (Mercado Pago, $5.000). Se cambia solo aquí.
+const APORTE = 'https://mpago.la/2s9FksH';
+let index = leer('fuente/sitio.html').replaceAll('{{APORTE}}', APORTE);
 index = reemplazar(index, 'publicaciones', pubs.map(bloquePublicacion).join('\n'));
 index = reemplazar(index, 'predicciones', filasPredicciones());
 index = reemplazar(index, 'monitor', estudios.map(tarjetaEstudio).join('\n\n'));
@@ -287,6 +289,7 @@ ${cabecera}
     <article class="art">
       ${p.bajada ? `<p class="lead-art">${rico(p.bajada)}</p>` : ''}
       ${cuerpo.trim()}
+      <p class="cafe">¿Te gustó este análisis o, al menos, te parece sano que exista? <a href="${APORTE}" target="_blank" rel="noopener">Invítanos a un café</a> con un aporte voluntario de $5.000.</p>
     </article>
     <div class="aside-sticky">
       <aside class="ficha" aria-label="Ficha epistémica: ${esc(p.titulo)}">

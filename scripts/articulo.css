@@ -15,3 +15,4 @@
 @media (max-width:960px){.aside-sticky{position:static}}
 .refs{font-size:.86rem;color:var(--fg-3);overflow-wrap:anywhere}
 .refs p{margin:0 0 .7em;padding-left:1.4em;text-indent:-1.4em}
+.art .cafe{margin-top:2.6em;padding-top:1.2em;border-top:1px solid var(--line);font-size:.94rem}
