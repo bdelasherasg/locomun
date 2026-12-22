@@ -112,7 +112,7 @@ function portada() {
   const p = pubs[0], e = estudios[0];
   const out = [];
   if (p) {
-    const anterior = pubs.find((x) => x !== p && x.serie === p.serie);
+    const anterior = p.serie && pubs.find((x) => x !== p && x.serie === p.serie);
     out.push(`        <article class="ficha">
           <div class="ficha-h"><span>${esc(p.serie || p.clase || 'Publicación')}</span><span>${esc(p.serie ? numeroTexto(p) : '')}</span></div>
           <div class="ficha-b">
