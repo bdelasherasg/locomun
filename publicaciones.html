@@ -446,11 +446,16 @@ details[open]>summary::after{rotate:225deg;translate:0 3px}
 .registro>summary{padding:22px 0;font:500 var(--t-5)/1.25 var(--display);font-variant-numeric:lining-nums}
 .registro>summary span{margin-left:auto;font:500 var(--t-2) var(--sans);color:var(--niebla);white-space:nowrap;font-variant-numeric:tabular-nums}
 .registro>ul{padding-bottom:28px;display:grid}
-.pred{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr) minmax(0,2.4fr);gap:12px 32px;padding:22px 0;border-top:1px solid var(--band-line);font-size:var(--t-2)}
+.pred{position:relative;display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr) minmax(0,2.4fr);gap:12px 32px;padding:22px 0;border-top:1px solid var(--band-line);font-size:var(--t-2)}
 .pred strong{font-weight:600;line-height:1.5}
 .pred p,.pred div{color:var(--niebla)}
 .pred small{display:block;font-size:var(--t-1);color:var(--niebla-2);font-weight:600}
-.pred .nota{margin-top:8px;font-size:var(--t-1)}
+.nota{display:inline-block;margin-left:10px;vertical-align:middle}
+.nota button{width:26px;height:26px;padding:0;border:1.5px solid var(--oro);border-radius:50%;background:none;color:var(--oro);font:700 var(--t-2)/1 var(--sans);cursor:help}
+.nota>span{display:block;visibility:hidden;opacity:0;position:absolute;z-index:5;right:0;width:min(400px,100%);padding:16px 18px;border-radius:6px;background:var(--crema);color:#221a48;font-size:var(--t-2);line-height:1.55;box-shadow:0 10px 30px rgba(0,0,0,.35);transition:opacity .15s .15s,visibility 0s .3s}
+.nota:hover>span,.nota:focus-within>span{visibility:visible;opacity:1;transition-delay:0s}
+.nota.cerrada>span{visibility:hidden;transition:none}
+.nota:hover button,.nota button:focus-visible{background:var(--oro);color:var(--indigo-deep)}
 .estado{display:inline-flex;align-items:center;gap:8px;font:600 var(--t-2) var(--sans);margin-top:8px}
 .estado::before{content:"";width:10px;height:10px;border-radius:50%;border:2px solid currentColor}
 .e-pend{color:var(--oro)}
@@ -941,7 +946,7 @@ details[open]>summary::after{rotate:225deg;translate:0 3px}
         <ul>
           <li class="pred"><strong>Recorte de US$6.000 millones del gasto público en 18 meses, sin afectar beneficios sociales</strong>
             <p><small>Qué la refutaría</small>Que la ejecución presupuestaria no muestre una reducción del gasto de esa magnitud al vencer el plazo.</p>
-            <div><small>Verificación</small>11 sep. 2027<br><span class="estado e-inm">Inmunizada</span><p class="nota">Hacienda la redefinió como ahorro proyectado</p></div></li>
+            <div><small>Verificación</small>11 sep. 2027<br><span class="estado e-inm">Inmunizada</span><span class="nota"><button type="button" aria-label="Explicación del estado">!</button><span role="note">Hacienda la redefinió como ahorro proyectado</span></span></div></li>
         </ul>
       </details><script>matchMedia('(max-width:900px)').matches&&document.currentScript.previousElementSibling.removeAttribute('open')</script>
       <details class="registro" open><summary><b>Proyección de Hacienda</b><span>1 predicción</span></summary>
@@ -955,16 +960,16 @@ details[open]>summary::after{rotate:225deg;translate:0 3px}
         <ul>
           <li class="pred"><strong>La reparación anunciada excluirá las tres rebajas a condenados por crímenes de la dictadura</strong>
             <p><small>Qué la refutaría</small>Que el proyecto de ley ingresado incluya expresamente esas rebajas.</p>
-            <div><small>Verificación</small>Ingreso del proyecto<br><span class="estado e-pend">Pendiente</span></div></li>
+            <div><small>Verificación</small>Ingreso del proyecto<br><span class="estado e-pend">Indeterminada</span><span class="nota"><button type="button" aria-label="Explicación del estado">!</button><span role="note">El proyecto del Ejecutivo (boletín 18.806-07) no menciona esas rebajas, de modo que la refutación no se cumplió. Tampoco se cuenta como acierto, por dos razones: ingresó el 27 de octubre de 2026, dos días antes de publicarse la prueba, y según la descripción de su contenido no revisa ninguna rebaja ya concedida. Fuente: Senado, mensaje del boletín 18.806-07.</span></span></div></li>
           <li class="pred"><strong>Rabat sostendrá ante la acusación constitucional la legalidad de los decretos</strong>
             <p><small>Qué la refutaría</small>Que su contestación admita la ilegalidad o atribuya el criterio a un tercero sin sostener la legalidad.</p>
-            <div><small>Verificación</small>Contestación de la acusación<br><span class="estado e-pend">Pendiente</span></div></li>
+            <div><small>Verificación</small>Contestación de la acusación<br><span class="estado e-ok">Corroborada</span><span class="nota"><button type="button" aria-label="Explicación del estado">!</button><span role="note">En la contestación presentada el 20 de noviembre de 2026, Rabat sostuvo que sus decisiones se ajustaron a la legislación vigente y a criterios de la Corte Suprema. Solo reconoció como falencia la falta de participación de las víctimas. Fuente: Nuevo Poder, 21 de noviembre.</span></span></div></li>
           <li class="pred"><strong>El Gobierno no invalidará ningún decreto por la vía del artículo 53 de la Ley 19.880</strong>
             <p><small>Qué la refutaría</small>Que algún decreto sea invalidado por ilegalidad en sede administrativa.</p>
             <div><small>Verificación</small>31 dic. 2026<br><span class="estado e-pend">Pendiente</span></div></li>
           <li class="pred"><strong>El Presidente mantendrá a Rabat hasta el final del procedimiento de acusación</strong>
             <p><small>Qué la refutaría</small>Que el Presidente lo remueva antes de la votación en la Cámara.</p>
-            <div><small>Verificación</small>Votación en la Cámara<br><span class="estado e-pend">Pendiente</span></div></li>
+            <div><small>Verificación</small>Votación en la Cámara<br><span class="estado e-ok">Corroborada</span><span class="nota"><button type="button" aria-label="Explicación del estado">!</button><span role="note">Rabat seguía en el cargo el 30 de noviembre de 2026, cuando la Cámara rechazó la acusación: 75 votos a favor, 69 en contra y 9 abstenciones, con 77 votos necesarios. Fuente: Radio Paulina, 30 de noviembre. El resultado se analiza en la Prueba pública N.° 7.</span></span></div></li>
         </ul>
       </details><script>matchMedia('(max-width:900px)').matches&&document.currentScript.previousElementSibling.removeAttribute('open')</script>
       <details class="registro" open><summary><b>Prueba pública N.° 3</b><span>6 predicciones</span></summary>
@@ -993,7 +998,7 @@ details[open]>summary::after{rotate:225deg;translate:0 3px}
         <ul>
           <li class="pred"><strong>El costo electoral de blindar a una autoridad cuestionada impide al PDG sostener una disciplina de apoyo al Ejecutivo.</strong>
             <p><small>Qué la refutaría</small>La mayoría de los 14 diputados del PDG vota en contra o se abstiene de forma coordinada para salvar al ministro Rabat.</p>
-            <div><small>Verificación</small>Votación en la Sala de la Cámara<br><span class="estado e-pend">Pendiente</span></div></li>
+            <div><small>Verificación</small>Votación en la Sala de la Cámara<br><span class="estado e-ok">Corroborada</span><span class="nota"><button type="button" aria-label="Explicación del estado">!</button><span role="note">El 30 de noviembre de 2026, diez de los quince diputados del PDG votaron a favor de la acusación, dos en contra y tres se abstuvieron. La mayoría no actuó para salvar al ministro. BioBioChile contó nueve a favor y uno sin registrar; con esa cifra el resultado es el mismo. Fuente: Emol, 30 de noviembre.</span></span></div></li>
           <li class="pred"><strong>El ataque frontal del Partido Liberal fortalece el encuadre independiente del PDG sin generar réditos opositores.</strong>
             <p><small>Qué la refutaría</small>Ruptura formal de la bancada del PDG a favor de una alianza estable con Unidad por Chile, o traslado neto de adhesión desde el electorado del PDG hacia el Partido Liberal en estudios de opinión.</p>
             <div><small>Verificación</small>Estudios de opinión posteriores al cruce<br><span class="estado e-pend">Pendiente</span></div></li>
@@ -1003,13 +1008,13 @@ details[open]>summary::after{rotate:225deg;translate:0 3px}
         <ul>
           <li class="pred"><strong>Antes del 30 de abril de 2027 habrá un cambio de gabinete con al menos dos ministros de Renovación Nacional, la UDI o Evópoli que no lo integraban el 16 de noviembre de 2026, y esos partidos tendrán más ministros que en esa fecha.</strong>
             <p><small>Qué la refutaría</small>Al 30 de abril de 2027 no hubo cambio de gabinete, o lo hubo sin cumplir ambas condiciones.</p>
-            <div><small>Verificación</small>30 abr. 2027<br><span class="estado e-pend">Pendiente</span></div></li>
+            <div><small>Verificación</small>30 abr. 2027<br><span class="estado e-ok">Corroborada</span><span class="nota"><button type="button" aria-label="Explicación del estado">!</button><span role="note">El 18 de diciembre de 2026 asumieron Diego Schalper (RN) en Trabajo y Guillermo Ramírez (UDI) en Energía. RN, la UDI y Evópoli pasaron de tres a cinco ministros. El cambio del 9 de diciembre no cuenta, porque ingresaron independientes. El resultado confirma la apertura del gabinete y no demuestra su causa: el desempleo también puede explicarla. Fuentes: Ex-Ante y Canal 9, 18 de diciembre.</span></span></div></li>
           <li class="pred"><strong>Si la primera se cumple, la aprobación entre quienes votaron por Kast en la segunda vuelta no superará, en las cuatro semanas siguientes al cambio, la última medición de Cadem anterior a él que informe ese grupo.</strong>
             <p><small>Qué la refutaría</small>Alguna medición de Cadem de ese periodo supera la anterior en más de tres puntos. Si Cadem no informa ese grupo, el resultado es indeterminado.</p>
-            <div><small>Verificación</small>Cuatro semanas tras el cambio<br><span class="estado e-pend">Pendiente</span></div></li>
+            <div><small>Verificación</small>Cuatro semanas tras el cambio<br><span class="estado e-pend">Pendiente</span><span class="nota"><button type="button" aria-label="Explicación del estado">!</button><span role="note">Se resuelve el 15 de enero de 2027. Antes del cambio, 43 % de quienes votaron por Kast en la segunda vuelta aprobaba su gestión (Cadem, 13 de diciembre). La anticipación queda refutada si una medición posterior supera 46 %. La encuesta del 20 de diciembre no informa ese grupo.</span></span></div></li>
           <li class="pred"><strong>Si la primera se cumple, el Partido Nacional Libertario no integrará el nuevo gabinete y, dentro de dos semanas, su presidente o su directiva calificarán el cambio como concesión a Chile Vamos o alejamiento del programa.</strong>
             <p><small>Qué la refutaría</small>Un militante de ese partido asume un ministerio, o su dirigencia respalda el cambio sin reservas.</p>
-            <div><small>Verificación</small>Dos semanas tras el cambio<br><span class="estado e-pend">Pendiente</span></div></li>
+            <div><small>Verificación</small>Dos semanas tras el cambio<br><span class="estado e-ok">Corroborada</span><span class="nota"><button type="button" aria-label="Explicación del estado">!</button><span role="note">Ningún militante de ese partido asumió un ministerio. El mismo 18 de diciembre su presidente, Johannes Kaiser, dijo que un presidente «extorsionado» por los partidos que dicen apoyarlo debe hacer un cambio de gabinete «para sumarlos y dejarlos tranquilos a costa de su propio partido». No usó la palabra «concesión», pero la descripción equivale a ella. Fuentes: The Clinic y T13, 18 de diciembre.</span></span></div></li>
         </ul>
       </details><script>matchMedia('(max-width:900px)').matches&&document.currentScript.previousElementSibling.removeAttribute('open')</script>
       <details class="registro" open><summary><b>Prueba pública N.° 6</b><span>2 predicciones</span></summary>
