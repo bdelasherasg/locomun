@@ -1938,6 +1938,47 @@ Zan TV. (2026). 'Bibi' instead of women's real names; new Taliban restriction. h
 
 Examina si el gobierno de José Antonio Kast puede seguir gobernando sin compartir la conducción política con los partidos de Chile Vamos. Sostiene que, con menos aprobación ciudadana y menos respaldo internacional, deberá entregarles más cargos y participación. Esa apertura tiene un costo: disuelve la distinción entre el Partido Republicano y la derecha tradicional y lo deja expuesto ante el Partido Nacional Libertario.
 
+### Actualización al 22 de diciembre de 2026
+El 27 de noviembre este análisis anticipó que, antes del 30 de abril de 2027, el gobierno abriría el gabinete a los partidos de Chile Vamos. Ocurrió el 18 de diciembre, tres semanas después de la publicación. La primera y la tercera anticipación quedan corroboradas; la segunda sigue pendiente hasta el 15 de enero de 2027.
+AnticipaciónResultadoRazón principal
+1. Cambio de gabinete con al menos dos ministros nuevos de RN, la UDI o Evópoli y más ministros de esos partidosCorroboradaIngresaron Diego Schalper (RN) y Guillermo Ramírez (UDI); los tres partidos pasaron de tres a cinco ministros
+2. La aprobación entre los votantes de Kast no sube después del cambioPendienteCadem aún no informa ese grupo después del cambio; el valor de referencia es 43 %
+3. El Partido Nacional Libertario queda fuera y critica el cambio como concesión a Chile VamosCorroboradaSu presidente afirmó que el cambio se hizo para «dejarlos tranquilos»
+#### Primera anticipación: el gabinete se abrió a Chile Vamos
+Desde la publicación hubo dos cambios de gabinete, y solo el segundo cumple las condiciones.
+El 9 de diciembre Guillermo Rolando asumió en Vivienda, tras la salida de Iván Poduje, y Gonzalo Arenas asumió como vocero (El Mostrador, 2026). Ninguno cuenta para la prueba: ambos figuran como independientes, y Arenas renunció a la UDI en 2022 (Canal 9, 2026; Ex-Ante, 2026a).
+El 18 de diciembre Diego Schalper, de Renovación Nacional, reemplazó a Tomás Rau en Trabajo, y Guillermo Ramírez, presidente de la UDI, asumió en Energía en lugar de Ximena Rincón, que pasó a Economía (Ex-Ante, 2026a; La Tercera, 2026). Ninguno de los dos integraba el gabinete el 16 de noviembre.
+PartidoAl 16 de noviembreAl 18 de diciembre
+UDI1: Claudio Alvarado2: Alvarado y Guillermo Ramírez
+Renovación Nacional1: José García Ruminot2: García Ruminot y Diego Schalper
+Evópoli1: Francisco Undurraga1: Undurraga
+Total35
+La ministra Catalina Parot, que algunas nóminas atribuyen a Evópoli, no milita en ese partido (Ex-Ante, 2026a). Contarla no cambiaría el resultado, porque estaba en el gabinete en ambas fechas.
+El artículo fijó además una regla para un cambio anterior al 31 de diciembre: se registraría como confirmación y como indicio de una crisis mayor que la descrita, porque el gobierno no habría podido esperar el inicio de su segundo año. Esa regla se aplica. La Tercera (2026) informó que la salida de Rau se preveía recién para marzo.
+#### Tercera anticipación: la reacción libertaria
+El mismo 18 de diciembre, el presidente del Partido Nacional Libertario, Johannes Kaiser, sostuvo que un presidente que se siente «extorsionado» por los partidos que dicen apoyarlo «tiene que hacer un cambio de gabinete para sumarlos y dejarlos tranquilos a costa de su propio partido» (The Clinic, 2026). En sus redes agregó: «al final, gobierna Chile Vamos» (T13, 2026).
+Kaiser no usó la palabra «concesión». Su descripción, un cargo entregado para calmar a los aliados, equivale a ella. Ningún militante de su partido asumió un ministerio, y él mismo declaró que la colectividad no es parte del gobierno ni pretende tener funcionarios en él (T13, 2026). Deseó éxito a los nuevos ministros, pero sus reparos impiden hablar de un respaldo sin reservas.
+#### Segunda anticipación: qué falta para resolverla
+La última medición de Cadem anterior al cambio que informa el grupo es la publicada el 13 de diciembre: 43 % de quienes votaron por Kast en la segunda vuelta aprobaba su gestión, 13 puntos menos que en la medición previa de ese grupo (Emol, 2026). La anticipación queda refutada si alguna medición publicada hasta el 15 de enero de 2027 supera 46 %.
+La encuesta del 20 de diciembre, con entrevistas del mismo día del cambio, no informa ese grupo. En el total de encuestados, la aprobación pasó de 22 % a 21 %, y 73 % consideró que el cambio es solo un ajuste menor (Cadem, 2026). El dato es compatible con la anticipación y no basta para resolverla.
+#### Qué prueba este resultado y qué queda abierto
+El acierto respalda la conclusión principal del artículo: el gobierno no pudo sostener el diseño con que comenzó. También hay indicios del costo anticipado en la sección 5. El Presidente reconoció que la decisión incomodaba «también al partido que ayudé a construir», y el secretario general republicano, Vicente Bruna, la describió en un chat interno como una buena medida para el gobierno, «pero costosa para nosotros» (Ex-Ante, 2026a).
+Tres puntos quedan abiertos:
+- La causa. El artículo atribuyó la apertura a la necesidad de votos y de protección frente a las acusaciones constitucionales. La acusación contra el ministro Rabat fue rechazada el 30 de noviembre, antes del cambio. El desempleo y las diferencias de Rau con la política económica (Duplos, 2026) ofrecen una explicación alternativa que esta prueba no descarta.
+- La conducción. La tesis sostiene que Chile Vamos recibiría también participación efectiva en las decisiones. Las anticipaciones midieron cargos, y dos ministerios más no acreditan ese punto. El Presidente negó haber convocado a los nuevos ministros «para repartir cargos» (Ex-Ante, 2026a).
+- La estabilidad del cambio. Ex-Ante (2026b) anuncia una segunda ronda de ajustes en enero. Si ocurre antes del día 15, será difícil separar su efecto del que mide la segunda anticipación. La fecha y la condición se mantienen.
+#### Fuentes de la actualización
+- Cadem (2026, 20 de diciembre). Plaza Pública N.° 709, entrevistas del 18 de diciembre.
+- Canal 9 (2026, 18 de diciembre). ¿Qué fuerzas políticas tienen mayor presencia en el gabinete tras el último cambio?
+- Duplos (2026, 18 de diciembre). Cambio de gabinete de Kast: quiénes son los nuevos ministros.
+- El Mostrador (2026, 9 de diciembre). ¿Nuevo diseño ministerial? Kast oficializa tercer cambio de gabinete tras salida de Poduje.
+- Emol (2026, 13 de diciembre). Cadem: A un año de ganar la elección, Kast cae a su menor aprobación.
+- Ex-Ante (2026a, 18 de diciembre). El mensaje de Kast a Republicanos por la llegada de Schalper (RN) y Ramírez (UDI) al gabinete.
+- Ex-Ante (2026b, 20 de diciembre). Kast prepara segunda ronda del cambio de gabinete. Reproducido por T13.
+- La Tercera (2026, 18 de diciembre). Marcado por ingresos de Schalper y Ramírez: Kast concreta cuarto cambio de gabinete.
+- T13 (2026, 18 de diciembre). Kaiser y cambio de gabinete de Kast.
+- The Clinic (2026, 18 de diciembre). «Esto no va a terminar bien»: Johannes Kaiser arremete contra el Gobierno.
+### Análisis publicado el 27 de noviembre de 2026
 Pregunta. ¿Puede el gobierno de José Antonio Kast seguir gobernando sin compartir la conducción política con los partidos de Chile Vamos, y qué le cuesta compartirla?
 Tesis. El gobierno se organizó con un gabinete de mayoría independiente y con la conducción concentrada en el entorno del Presidente. Los partidos de Chile Vamos recibieron dos ministerios políticos, ocupados por personas de confianza presidencial, y quedaron sin participación en las decisiones. En paralelo, el Partido Republicano mantuvo frente a ellos la distinción con la que construyó su identidad. Ese diseño fue sostenible mientras el gobierno dispuso de dos recursos que suplían la falta de coalición: la aprobación ciudadana y el respaldo de los referentes internacionales de su sector. Ambos se han reducido de manera verificable. En consecuencia, el gobierno deberá entregar a los partidos de Chile Vamos más cargos en el gabinete y participación efectiva en la conducción, para asegurar votos en el Congreso y protección frente a las acusaciones constitucionales. Esa apertura tiene un costo propio: disuelve la distinción entre el Partido Republicano y la derecha tradicional y deja un flanco abierto hacia el Partido Nacional Libertario.
 ### 1. El diseño: ministros de Chile Vamos, gobierno sin coalición
@@ -2480,6 +2521,9 @@ Siguiendo el protocolo de aportes y publicación de Lo Común, se dejan registra
 
 El análisis examina el cruce entre el senador Vlado Mirosevic y la bancada del Partido de la Gente antes de la votación de la acusación constitucional contra el ministro Fernando Rabat. Concluye que el PDG enfrenta una vulnerabilidad como bancada bisagra y que el Partido Liberal se equivoca al ubicarlo como adversario principal.
 
+#### Actualización al 22 de diciembre de 2026
+El PDG no sostendría una disciplina de apoyo al Ejecutivo: corroborada. La refutación exigía que la mayoría de sus diputados votara en contra o se abstuviera para salvar al ministro. Diez de quince votaron a favor de la acusación, dos en contra y tres se abstuvieron (Emol, 30 de noviembre). BioBioChile contó nueve a favor y uno sin registrar; con esa cifra el resultado es el mismo.
+La segunda predicción, sobre el Partido Liberal, sigue pendiente de estudios de opinión.
 #### Ficha epistémica y de respaldo (Protocolo de publicación · Herramienta 14)
 Clase de publicación: Análisis con prueba pública y lectura política de coyuntura.
 Fecha de publicación: 16 de noviembre de 2026.
@@ -3170,6 +3214,12 @@ Declaraciones del Ejecutivo y antecedentes
 
 Entre marzo y septiembre de 2026, el Ministerio de Justicia rebajó las condenas de 56 agresores sexuales de menores. Para defender esas decisiones, el ministro Fernando Rabat formuló cuatro afirmaciones verificables. Este artículo las somete al mismo criterio de falsabilidad que la entrega anterior aplicó al discurso económico del gobierno: las cuatro quedaron refutadas por documentos del propio ministerio, y la última, por el propio Presidente. Esa admisión tiene consecuencias jurídicas que el gobierno todavía no reconoce.
 
+### Actualización al 22 de diciembre de 2026
+De las cuatro pruebas pendientes, dos quedan corroboradas, una indeterminada y una sigue abierta hasta el 31 de diciembre.
+Rabat sostuvo la legalidad de los decretos: corroborada. Su contestación a la acusación, presentada el 20 de noviembre, afirma que las decisiones se ajustaron a la legislación vigente y a criterios de la Corte Suprema. Solo reconoce como falencia la falta de participación de las víctimas (Nuevo Poder, 21 de noviembre).
+El Presidente lo mantuvo hasta la votación: corroborada. La Cámara rechazó la acusación el 30 de noviembre, con 75 votos a favor, 69 en contra y 9 abstenciones, y Rabat seguía en el cargo (Radio Paulina, 30 de noviembre). La Prueba pública N.° 7 ya había declarado este resultado.
+La reparación excluiría las rebajas a condenados por crímenes de la dictadura: indeterminada. El proyecto del Ejecutivo (boletín 18.806-07) no menciona esas rebajas, de modo que la condición de refutación no se cumplió. Hay dos razones para no contarlo como acierto. El proyecto ingresó el 27 de octubre, dos días antes de publicarse la prueba. Además, según la descripción de su contenido, regula las postulaciones y no revisa ninguna rebaja ya concedida, tampoco las de agresores sexuales. La moción posterior que deroga el sistema (18.881-25) solo agrega una agravante para quien vuelva a delinquir durante el tiempo rebajado (Diario Constitucional, 23 de noviembre).
+El gobierno no invalidaría ningún decreto: pendiente hasta el 31 de diciembre. No se encontraron invalidaciones en la prensa revisada. El 9 de noviembre el gobierno anunció la suspensión de la tramitación de nuevas rebajas, que es una medida distinta (BioBioChile, 9 de noviembre).
 ### Lo que se decidió y cuándo
 La rebaja de condena existe en Chile desde 2003. La Ley 19.856 premia la conducta sobresaliente de una persona privada de libertad con un descuento de meses por cada año de pena cumplido. Una comisión evalúa la conducta, la secretaría regional ministerial revisa los antecedentes y el Ministerio de Justicia concede o rechaza la rebaja mediante un decreto (Interferencia, 2026b).
 En febrero de 2022, la Ley 21.421 excluyó de ese beneficio a quienes cometieron delitos sexuales contra niños, niñas y adolescentes. La ley no dijo qué ocurría con quienes cometieron esos delitos antes de su entrada en vigor, y de ese silencio nacen dos lecturas. Según la primera, la exclusión se aplica a toda solicitud que se resuelva después de la reforma, porque la rebaja es un beneficio administrativo que la ley puede condicionar. Según la segunda, aplicar la exclusión a delitos anteriores empeora la situación del condenado respecto del momento en que delinquió, y una norma penal más gravosa no puede aplicarse hacia atrás (Interferencia, 2026b).
