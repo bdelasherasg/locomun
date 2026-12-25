@@ -1,0 +1,28 @@
+{
+  "slug": "el-absurdo-de-la-deuda-cero",
+  "tipo": "articulo",
+  "clase": "Columna de análisis",
+  "serie": "",
+  "numero": null,
+  "fecha": "2026-12-20",
+  "lectura_minutos": 18,
+  "autor": "Bernardo de Las Heras",
+  "cargo_autor": "Codirector de Lo Común",
+  "titulo": "El absurdo de la deuda cero en una economía moderna: una lectura del IPoM de diciembre de 2026",
+  "titulo_corto": "El absurdo de la deuda cero",
+  "bajada": "El Banco Central publicó el 16 de diciembre de 2026 un Informe de Política Monetaria que confirma la recesión: el PIB caería 0,5% este año, y la CEPAL proyecta que Chile será el único país de Sudamérica con crecimiento negativo. ¿Qué parte de ese resultado se explica por una idea sobre la deuda pública que la teoría económica dejó atrás hace décadas?",
+  "presentacion": [
+    "La columna examina la negativa del gobierno de José Antonio Kast a endeudarse, a la luz del <strong>Informe de Política Monetaria de diciembre de 2026</strong>. Revisa el origen de la idea de la deuda cero, la composición del dinero en Chile y dos decisiones fiscales: el alza de los combustibles y el recorte del gasto.",
+    "Contrasta esa idea con estudios económicos y con cifras del Banco Central. Sostiene que, en una recesión, el Estado es el <strong>deudor confiable</strong> que mantiene el ahorro conectado con la producción y el empleo, y declara tres límites de su propio argumento."
+  ],
+  "resumen_portada": "Columna que contrasta la negativa del gobierno a endeudarse con el IPoM de diciembre de 2026 y sostiene que, en recesión, el Estado es el deudor que sostiene la demanda.",
+  "marco": "Paradoja del ahorro (Keynes, 1936); endeudamiento público en la contracción de balances privados (Koo, 2009); saldos sectoriales (Godley y Lavoie, 2007); liquidez provista por el Estado (Holmström y Tirole, 1998); demanda de activos seguros (Caballero, Farhi y Gourinchas, 2017); creación de dinero por los bancos (McLeay, Radia y Thomas, 2014); multiplicadores fiscales en recesión (Guajardo, Leigh y Pescatori, 2014; Blanchard y Leigh, 2013); sostenibilidad de la deuda (Blanchard, 2019)",
+  "fuentes": "Informe de Política Monetaria y estadísticas del Banco Central de Chile, datos de la CEPAL citados por prensa, notas de prensa chilena y literatura académica en economía.",
+  "condicion": "",
+  "conflictos": "Lo Común asesora a parlamentarios del espacio progresista y liberal. Este análisis no fue encargado por un cliente",
+  "revision": "Sin revisión previa por una persona distinta de su autor",
+  "original": null,
+  "proxima_prueba": "",
+  "predicciones": [],
+  "publicado_por": "bernardo"
+}
