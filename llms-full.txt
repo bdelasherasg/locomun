@@ -259,7 +259,7 @@ Lo político y la politización (PNUD, 2015); Mito (Barthes, 1957); Lógica fant
 Fuentes
 Prensa chilena, documentos de organismos públicos (PNUD, INE, SAG), bibliografía académica, y dos textos y un comentario en redes del emisor analizado (video, entrevista de Radio Semilla e Instagram).
 Revisión
-Sin revisión previa por una persona distinta de su autor
+Revisado por al menos una persona distinta de su autor
 Licencia
 CC BY-SA 4.0
 Serie Prueba pública · N.° 821 de diciembre de 2026Esteban Pinto
@@ -961,7 +961,7 @@ Si cambiamos los datos que pedimos, el uso que les damos o los servicios con que
 - Clase: Ensayo teórico
 - Marco declarado: Lo político y la politización (PNUD, 2015); Mito (Barthes, 1957); Lógica fantasmática (Glynos y Howarth, 2007); Poder como acción en concierto (Arendt, 1970); Buen sentido (Gramsci, 1975); Rasgos del fascismo (Eco, 1995)
 - Fuentes: Prensa chilena, documentos de organismos públicos (PNUD, INE, SAG), bibliografía académica, y dos textos y un comentario en redes del emisor analizado (video, entrevista de Radio Semilla e Instagram).
-- Revisión: Sin revisión previa por una persona distinta de su autor
+- Revisión: Revisado por al menos una persona distinta de su autor
 - URL: https://locomun.cl/analisis/el-derrame-y-la-parcela.html
 
 Una minera contamina el río que abastece y riega parte de Santiago. Parlamentarios de sectores opuestos le exigen responder. Un divulgador de la regeneración de suelos explica, en cambio, por qué prefiere no gastar energía en el asunto. Este ensayo analiza esa respuesta, el discurso político con el que se relaciona y la manera de contestarla.
