@@ -17,13 +17,15 @@ Ex Congreso Nacional, Santiago
 Producción pública
 ### Publicamos lo que hacemos, con sus fuentes y sus fechas de prueba
 Cada publicación declara qué observación la refutaría y en qué fecha se verifica. Los resultados se publican aunque nos contradigan. Toda la producción pública se distribuye con licencia CC BY-SA 4.0.
-Ensayo teórico
-#### Zoopolítica Aplicada y la política en Chile
-Un ensayo sobre las relaciones de poder entre humanos, animales e instituciones, que propone la Zoopolítica Aplicada para estudiar cómo Chile regula la vida de otras especies.
+Prueba públicaN.° 8
+#### Rettig a los 250 mil seguidores
+Diagnóstico del perfil público de Rodrigo Rettig a los 250 mil seguidores en Instagram: alcance digital amplio, identidad profesional y poca presencia en prensa tradicional. La entrega N.° 7 está en Publicaciones.
 Autor
-Juan Carlos Oróstica López
+Esteban Pinto
 Fecha
-8 de diciembre de 2026
+21 de diciembre de 2026
+Próxima prueba
+31 de diciembre de 2027: verificación de las condiciones de refutación.
 Leer el artículo →
 Monitor económico2 estudios
 #### Desempleo y fractura estructural en la Región de Valparaíso
@@ -56,7 +58,7 @@ Prueba pública N.° 3
 El plan pagado básico de OpenAI, Anthropic y Google mantiene su precio de lista de US$20 mensuales. Y 2 más.
 Prueba pública N.° 3
 - 31diciembre 2027
-Al menos uno de los procesos en curso (Kahn v. Anthropic, la investigación de la FTC o las de la CMA y la AGCM) produce una resolución, un acuerdo o documentos internos publicados que muestran que el proveedor sabía que su presentación de la capacidad no correspondía al uso real, o que decidió no publicar unidades medibles.
+Al menos uno de los procesos en curso (Kahn v. Anthropic, la investigación de la FTC o las de la CMA y la AGCM) produce una resolución, un acuerdo o documentos internos publicados que muestran que el proveedor sabía que su presentación de la capacidad no correspondía al uso real, o que decidió no publicar unidades medibles. Y 2 más.
 Prueba pública N.° 3
 El problema
 ### Un campo con teoría y sin herramientas
@@ -243,7 +245,45 @@ Publicamos análisis propios y de autores externos con los mismos criterios. Cad
 - Predicciones registradas
 - Cómo evaluamos lo que publicamos
 - Índice de coherencia
-Todas 17Análisis con prueba pública 7Columna de análisis 6Ensayo teórico 3Informe de análisis estratégico 1
+Todas 19Análisis con prueba pública 8Columna de análisis 7Ensayo teórico 3Informe de análisis estratégico 1
+Serie Prueba pública · N.° 821 de diciembre de 2026Esteban Pinto
+### Rodrigo A. Rettig Vargas a los 250 mil seguidores: alcance digital, marca profesional y asimetría institucional
+El diagnóstico examina el relato público de Rodrigo Rettig, abogado y militante del Partido Liberal, al llegar a 250 mil seguidores en Instagram el 17 de diciembre de 2026. Revisa su identidad profesional, los temas de sus publicaciones, su presencia en prensa tradicional y sus procesos judiciales.
+Leer el artículo completo →
+Más detalle y ficha epistémica
+Cruza dos auditorías digitales, una captura directa del perfil y un barrido de prensa, y los lee con el marco teórico de Lo Común. Entrega una matriz cualitativa de seis ejes, tres escenarios para 2027 a 2029 y condiciones de refutación con verificación el 31 de diciembre de 2027.
+Clase
+Análisis con prueba pública
+Autor
+Esteban Pinto
+Marco declarado
+Democracia de audiencia (Manin, 1995); rostridad (Deleuze y Guattari, 1980); dominio, dirección e intelectuales orgánicos (Gramsci, 1975); antagonismo, agonismo y cadena de equivalencias (Laclau y Mouffe, 1985); verdad de hecho (Arendt, 1967); falsabilidad (Popper, 1959); codificación y decodificación (Hall, 1980)
+Fuentes
+Captura directa del perfil de Instagram, dos auditorías digitales (Instagram y X), un estudio de Descifra difundido por La Tercera y un barrido de prensa y registros oficiales.
+Condición de refutación
+Se verifica el 31 de diciembre de 2027 con una nueva muestra de los últimos 30 posts y un barrido de prensa de 2027. Si al menos 10 de 30 posts exhiben marca o coautoría del Partido Liberal, o si Rettig asume un cargo orgánico o una vocería compartida con la bancada, queda refutado el desacople institucional. Si registra al menos tres entrevistas o columnas en medios nacionales, queda refutada la concentración en streaming y redes.
+Revisión
+Revisado por una persona distinta de su autor antes de publicarse
+Licencia
+CC BY-SA 4.0
+Columna de análisis20 de diciembre de 2026Bernardo de Las Heras
+### El absurdo de la deuda cero en una economía moderna: una lectura del IPoM de diciembre de 2026
+La columna examina la negativa del gobierno de José Antonio Kast a endeudarse, a la luz del Informe de Política Monetaria de diciembre de 2026. Revisa el origen de la idea de la deuda cero, la composición del dinero en Chile y dos decisiones fiscales: el alza de los combustibles y el recorte del gasto.
+Leer el artículo completo →
+Más detalle y ficha epistémica
+Contrasta esa idea con estudios económicos y con cifras del Banco Central. Sostiene que, en una recesión, el Estado es el deudor confiable que mantiene el ahorro conectado con la producción y el empleo, y declara tres límites de su propio argumento.
+Clase
+Columna de análisis
+Autor
+Bernardo de Las Heras
+Marco declarado
+Paradoja del ahorro (Keynes, 1936); endeudamiento público en la contracción de balances privados (Koo, 2009); saldos sectoriales (Godley y Lavoie, 2007); liquidez provista por el Estado (Holmström y Tirole, 1998); demanda de activos seguros (Caballero, Farhi y Gourinchas, 2017); creación de dinero por los bancos (McLeay, Radia y Thomas, 2014); multiplicadores fiscales en recesión (Guajardo, Leigh y Pescatori, 2014; Blanchard y Leigh, 2013); sostenibilidad de la deuda (Blanchard, 2019)
+Fuentes
+Informe de Política Monetaria y estadísticas del Banco Central de Chile, datos de la CEPAL citados por prensa, notas de prensa chilena y literatura académica en economía.
+Revisión
+Sin revisión previa por una persona distinta de su autor
+Licencia
+CC BY-SA 4.0
 Ensayo teórico8 de diciembre de 2026Juan Carlos Oróstica López
 ### Zoopolítica Aplicada y los límites de la organización política en Chile
 El ensayo examina qué queda fuera de la política cuando los animales se tratan solo como objetos de protección, recursos o responsabilidades privadas. Revisa las decisiones humanas que organizan la vida de otras especies y cuatro leyes chilenas sobre animales.
@@ -654,6 +694,15 @@ Indeterminada!La comisión sesionó cuatro veces entre el 14 y el 17 de diciembr
 Qué la refutaríaQue La Moneda reduzca las urgencias simultáneas y concentre la discusión inmediata en dos o tres proyectos prioritarios con acuerdo previo de votos. Se confirma si mantiene la saturación de urgencias sin acuerdo legislativo y escala los emplazamientos públicos.
 Verificación18 dic. 2026
 Indeterminada!Los emplazamientos del Gobierno aumentaron, aunque desde el 14 de diciembre Mirosevic también alimentó la disputa. El 15 de diciembre el Ejecutivo rebajó la urgencia de al menos tres proyectos, sin que conste un acuerdo de votos. Los datos no permiten establecer si hubo intención comunicacional. Fuentes: La Tercera, 9 de diciembre; BioBioChile, 17 de diciembre; Senado de Chile, 2026.
+Prueba pública N.° 82 predicciones
+- El alcance digital de Rettig está desacoplado de la marca del Partido Liberal: 5 de sus últimos 30 posts exhiben marca o coautoría estricta del partido.
+Qué la refutaríaQue en la muestra de verificación al menos 10 de 30 posts exhiban marca o coautoría del PL, o que Rettig asuma un cargo orgánico formal en el partido o una vocería compartida con su bancada.
+Verificación31 dic. 2027
+Pendiente
+- Su presencia se concentra en streaming y redes sociales: no se hallaron entrevistas suyas en radio ni televisión abierta nacional entre julio y diciembre de 2026.
+Qué la refutaríaQue durante 2027 se registren al menos tres entrevistas o columnas suyas en radio, televisión abierta o prensa escrita de circulación nacional.
+Verificación31 dic. 2027
+Pendiente
 Protocolo de publicación
 ### Cómo evaluamos lo que publicamos
 Recibimos aportes del equipo y de autores externos: académicos, investigadores, asesores y estudiantes. Se evalúan por su calidad, con independencia de quién los firma y de si coinciden con nuestras tesis.
@@ -888,6 +937,335 @@ Si cambiamos los datos que pedimos, el uso que les damos o los servicios con que
 Última actualización: 15 de noviembre de 2026.
 
 # Publicaciones
+
+## Rodrigo A. Rettig Vargas a los 250 mil seguidores: alcance digital, marca profesional y asimetría institucional
+
+- Autor: Esteban Pinto
+- Fecha: 21 de diciembre de 2026
+- Clase: Análisis con prueba pública
+- Serie: Prueba pública N.° 8
+- Marco declarado: Democracia de audiencia (Manin, 1995); rostridad (Deleuze y Guattari, 1980); dominio, dirección e intelectuales orgánicos (Gramsci, 1975); antagonismo, agonismo y cadena de equivalencias (Laclau y Mouffe, 1985); verdad de hecho (Arendt, 1967); falsabilidad (Popper, 1959); codificación y decodificación (Hall, 1980)
+- Fuentes: Captura directa del perfil de Instagram, dos auditorías digitales (Instagram y X), un estudio de Descifra difundido por La Tercera y un barrido de prensa y registros oficiales.
+- Condición de refutación: Se verifica el 31 de diciembre de 2027 con una nueva muestra de los últimos 30 posts y un barrido de prensa de 2027. Si al menos 10 de 30 posts exhiben marca o coautoría del Partido Liberal, o si Rettig asume un cargo orgánico o una vocería compartida con la bancada, queda refutado el desacople institucional. Si registra al menos tres entrevistas o columnas en medios nacionales, queda refutada la concentración en streaming y redes.
+- Revisión: Revisado por una persona distinta de su autor antes de publicarse
+- URL: https://locomun.cl/analisis/prueba-publica-8.html
+
+El diagnóstico examina el perfil público de Rodrigo Rettig al 17 de diciembre de 2026, cuando su cuenta de Instagram llegó a 250 mil seguidores. Revisa su identidad profesional, los temas de sus publicaciones, su presencia en prensa tradicional y sus procesos abiertos. Concluye que su alcance digital es amplio, con poca institucionalización formal y poca presencia en prensa tradicional.
+
+#### Ficha técnica y epistémica
+- Clase de documento: Diagnóstico público de relato, construcción de figura y proyección política, en aplicación del marco teórico de Lo Común.
+- Marco declarado: democracia de audiencia (Manin, 1995); rostridad (Deleuze y Guattari, 1980); dominio, dirección e intelectuales orgánicos (Gramsci, 1975); antagonismo, agonismo y cadena de equivalencias (Laclau y Mouffe, 1985); verdad de hecho (Arendt, 1967); falsabilidad (Popper, 1959); codificación y decodificación (Hall, 1980).
+- Fecha de verificación de las condiciones de refutación: 31 de diciembre de 2027.
+- Sujeto analizado: Rodrigo Alfonso Rettig Vargas (@rodrigoarettigv en Instagram y Threads; @RodRettig en X; proyecto Entender el Poder en YouTube), abogado y militante del Partido Liberal de Chile.
+- Fecha de corte y publicación: 17 de diciembre de 2026.
+- Ventanas de observación:- Ecosistema Instagram (Auditoría B y captura directa de perfil): 27 de septiembre al 17 de diciembre de 2026 (84 publicaciones en feed y muestra temática de los últimos 30 posts, del 18 de noviembre al 17 de diciembre).
+- Ecosistema X y verificación cruzada (Auditoría A): 27 de septiembre al 17 de diciembre de 2026.
+- Barrido de prensa tradicional y registros oficiales: enero a diciembre de 2026 (con foco en el segundo semestre).
+- Nota de transparencia metodológica: Conforme a la captura directa del perfil realizada el 17 de diciembre de 2026, la cuenta institucional @locomun_ figura entre quienes siguen a @rodrigoarettigv. Ningún dato no verificable en las fuentes consultadas ha sido estimado ni completado por inferencia; las métricas inaccesibles se declaran explícitamente como no calculables.
+#### 1. Presentación y síntesis ejecutiva
+Según el estudio de Descifra (alianza entre Copesa y Artool) difundido por La Tercera el 27 de septiembre de 2026, entre el 11 de marzo y el 21 de septiembre de ese año Rodrigo Rettig registró el mayor promedio de interacciones entre los usuarios no políticos que conversaron sobre los ministros del gobierno de José Antonio Kast en X, Instagram y Facebook (15.868 interacciones promedio, frente a 6.443 del segundo lugar), con 228 mil seguidores en Instagram y una cadencia reportada de seis o siete videos por semana.
+Al 17 de diciembre de 2026, la captura directa del perfil @rodrigoarettigv registra 250 mil seguidores (y 991 publicaciones), lo que representa una variación aproximada de +22.000 seguidores netos en 81 días (aproximadamente +9,6 %, unos 272 diarios, considerando que ambas cifras visibles se expresan en miles redondeados).
+El cruce entre las auditorías digitales de este cierre de año, la captura directa de Instagram y el barrido de prensa tradicional muestra un perfil definido por cuatro rasgos observables:
+- Alto rendimiento de audiencia personal con identidad prioritariamente profesional: En Instagram, Rettig se presenta como Emprendedor(a), abogado penal/civil y comentarista de debate público, con enlace directo a su consulta en encuadrado.com y sin mención al Partido Liberal (PL) en su biografía.
+- Predominio temático económico sobre el eje de seguridad en el último mes: En los últimos 30 posts de Instagram (18 nov. a 17 dic. 2026) la categoría más numerosa es economía, Presupuesto 2027, costo de vida y demandas sociales (30,0 %), por sobre Gobierno/Seguridad/Justicia (23,3 %).
+- Asimetría entre conversación digital y prensa tradicional: Mientras en X e Instagram interviene sobre la Acusación Constitucional contra Fernando Rabat, la Ley 20.393 y el Partido de la Gente (PDG), el barrido de prensa tradicional del segundo semestre de 2026 no registró declaraciones suyas sobre esos hitos ni entrevistas en radio o televisión abierta nacional.
+- Trazabilidad diferenciada según plataforma y flancos aún sin cierre público: Acredita dos verificaciones #Real de Fast Check (2025) y cita con frecuencia datos oficiales e institucionales; no obstante, en Instagram los enlaces y artículos legales citados de manera explícita son escasos (1 de 84 piezas), y permanecen sin resolución o explicación pública conocida tanto procesos judiciales (querella contra Sebastián Eyzaguirre; denuncia por amenazas de junio de 2025) como su renuncia al Consejo General del Colegio de Abogados en septiembre de 2025.
+#### 2. Rectificaciones de auditoría y mapa de cuentas
+Conforme al criterio de corrección abierta de Lo Común, el cruce de dos auditorías digitales independientes con la captura directa de escritorio permite fijar los identificadores exactos y depurar atribuciones previas o cruzadas:
+Plataforma / Aspecto
+Dato depurado al 17 de diciembre de 2026
+Estado de verificación y fuente
+Instagram y Threads
+@rodrigoarettigv (verificado; 991 posts, 250 mil seguidores, 3.657 seguidos). No @rodrigorettig.
+Confirmado por captura directa y ambas auditorías.
+X (ex Twitter)
+@RodRettig (Rodrigo A. Rettig V.).
+Confirmado por ambas auditorías.
+YouTube
+Canal propio enlazado como Entender el Poder (también figura una historia destacada Rettig YT en Instagram).
+Confirmado en Auditorías A y B y captura directa.
+TikTok
+rodrigo.rettig (139,4 mil seguidores y 2,9 millones de me gusta según Auditoría B).
+Verificación parcial: la Auditoría A no pudo confirmar identidad unívoca de la cuenta.
+Publicación de los 250 mil
+Post de imagen del 17 dic. 2026, 17:50: «250 mil. Libres para pensar, iguales para decidir, ciudadanos para construir Chile. Gracias, Rodrigo Rettig» (1.600 me gusta; entre 48 y 56 comentarios según el momento de consulta en la misma jornada).
+Confirmado en Auditoría B y visible en la fila 1, columna 4 de la captura directa. Caption literal, alcance y guardados no legibles.
+Discrepancias temáticas y biográficas
+• Temas de Ley Karin / Pamela Díaz y querella a Sebastián Eyzaguirre: no aparecen en las 84 piezas de Instagram (27 sep.–17 dic.).
+• Paso partidario previo: el barrido de prensa recoge que Discrepemos (10 ago. 2026) describe una migración desde Evópoli al PL y también refiere militancia previa en Ciudadanos y jefatura de Denuncia Seguro (2013–2016).
+• Cruce en Sin Filtros con Camila Flores: el barrido de prensa lo sitúa en marzo de 2026 (seguido por el choque de mayo sobre «cuota Flores»).
+Requiere contraste documental primario: los registros partidarios históricos deben confirmarse ante el Servel antes de fijar una cronología cerrada.
+#### 3. Radiografía empírica del ecosistema (27 sep. a 17 dic. 2026)
+##### 3.1. Identidad visual y biografía de @rodrigoarettigv (captura directa)
+En la vista de perfil al 17 de diciembre de 2026, Rettig se categoriza como Emprendedor(a) y define su biografía en tres líneas estrictamente profesionales y cívicas: «Abogado área penal y civil / Litigación compleja, análisis jurídico, debate público. / Derecho • Estrategia • Comunicación…», remitiendo a encuadrado.com/p/abogado-rodrigo-rettig y 4 enlaces más. No existe ninguna referencia explícita al Partido Liberal en la biografía.
+Sus siete historias destacadas mezclan autoridad técnica, divulgación mediática y cercanía personal: Newsletter (Entender el Poder), Conferen…, Batería, Rettig YT, Debates/TV, Casos (Casos Judiciales) y Columnas (Columnas Opinión). La grilla reciente (24 piezas visibles en formato 6×4) alterna extractos de debate (Entender el Poder, EN VIVO), gráficas propias (250 mil.), capturas de prensa y tuits (AHORA con titular sobre la tasa de interés del Banco Central), tablas de datos y votaciones en verde/rojo, sátira política (AXEL KAISER / AXEL-COMUNISMO), registros de premiación mediática (El mejor panelista) y coautorías de corte valórico-político (cita en blanco y negro de Delfina Guzmán sobre eutanasia).
+##### 3.2. Cadencia y piezas de mayor reacción en Instagram (Auditoría B)
+En el denominador completo recuperado entre el 27 de septiembre y el 17 de diciembre de 2026, @rodrigoarettigv sumó 84 publicaciones: 58 reels (69,0 %) y 26 posts (31,0 %: 18 imágenes y 8 carruseles). Del total, 60 piezas (71,4 %) lo tienen como autor principal y 24 (28,6 %) como coautor.
+La frecuencia semanal muestra oscilaciones pronunciadas: un máximo de 11 y 12 piezas entre el 28 de septiembre y el 11 de octubre, una caída a 2 piezas en la semana del 2 al 8 de noviembre y una reactivación posterior de 10, 8, 6, 6 y 8 piezas (la primera semana del corte incluye solo el 27 sep. y la última está truncada al 17 dic.). Para TikTok, X y YouTube la cadencia semanal exacta es no determinable en las fuentes públicas consultadas.
+Al no ser legibles las reproducciones oficiales de Instagram desde fuera de la plataforma, la Auditoría B ordenó los cinco reels con más me gusta redondeados (duración exacta no legible):
+Fecha
+Tema central
+Formato
+Me gusta (redond.)
+Comentarios (redond.)
+10 nov. 2026
+Legitimidad de Jorge Quiroz: antecedentes que el reel le atribuye (colusiones, condena por manejo en estado de ebriedad y prisión preventiva en el caso MOP-Gate, con absolución posterior)
+Grabado a cámara
+41.000
+3.100
+24 nov. 2026
+Datos económicos oficiales para contrastar gobiernos de Gabriel Boric y José Antonio Kast
+Extracto panel TV
+29.000
+1.200
+28 nov. 2026
+Caja fiscal y réplica a Nicolás Larraín en Not News
+Extracto streaming/TV
+23.000
+1.300
+20 oct. 2026
+Crecimiento proyectado cercano a 0 % bajo el gobierno de Kast
+Extracto noticiero/panel
+18.000
+530
+20 oct. 2026
+Quiroz, crecimiento cero, combustibles y riesgo de estallido social (coautoría Canal Vía X)
+Extracto TV
+18.000
+540
+Nota de contraste: La Auditoría A recuperó de forma aislada un reel indexado externamente sobre el 73 % de trabajadores con ingresos bajo un millón de pesos, Fonasa, PGU y rebaja de impuestos a empresas (896.417 y 896.741 reproducciones según dos indexadores distintos). Por falta de fecha confirmada y discrepancia entre contadores, no se incorpora al cuadro anterior.
+##### 3.3. Matriz temática de los últimos 30 posts de Instagram (18 nov.–17 dic. 2026)
+Codificados por una sola categoría dominante a partir de la descripción de contenido (sin acceso masivo a captions literales ni transcripciones completas):
+Categoría dominante
+Cantidad
+%
+Alcance descriptivo (Auditoría B)
+Economía / Presupuesto 2027 / Costo de vida / Demandas sociales
+9
+30,0 %
+Rau y Quiroz, deuda pública, tasa del Banco Central, caja fiscal, crecimiento y bienestar.
+Gobierno de Kast / Seguridad / Justicia
+7
+23,3 %
+AC contra Rabat (30 nov.), agenda anticrimen ACOT, caso Poduje, informe de crimen organizado y críticas a Kast.
+Marca partidaria / ciudadana
+6 (5 estrictas)
+20,0 % (16,7 %)
+5 piezas con marca explícita o coautoría del PL (ej. Ruta Libre Podcast con @liberales_chile; Delfina Guzmán y eutanasia con @vladomirosevic y @liberales_chile) + 1 gráfica (3,3 %) de los 250 mil clasificada como marca personal ciudadana.
+Peleas personales / Meta-medios
+5
+16,7 %
+Ping-pong político, segunda vuelta, sátira a Axel Kaiser, premios de panelista y estándar Sin Filtros.
+Derecho / Casos / Cultura / Marca profesional
+3
+10,0 %
+FILSA, fútbol personal y promoción de su práctica legal.
+Total de la muestra
+30
+100,0 %
+Últimos 30 posts al 17 dic. 2026 (incluye coautorías).
+##### 3.4. Presencia en prensa tradicional, frente gremial y procesos judiciales (ene.–dic. 2026)
+El barrido de prensa nacional y registros oficiales expone una brecha clara entre influencia en plataformas digitales y cobertura en medios tradicionales:
+- Relación orgánica y proyección electoral: No consta ningún cargo en la directiva nacional, tribunal supremo ni comisión política del PL durante 2026 (su rol partidario documentado fue ser coordinador programático de la precandidatura de Vlado Mirosevic). Tras obtener cerca de 30.000 votos en el Distrito 11 en 2025 sin resultar electo por el arrastre del subpacto (consignado por Emol y La Cuarta), algunos registros comunales lo listan como eventual precandidato del PL en el mismo distrito, aunque no existe declaración pública suya confirmando una postulación para 2028 o 2029.
+- Cobertura en el segundo semestre de 2026: Solo se identificaron apariciones puntuales en La Cuarta (2 jul. 2026, querella contra Eyzaguirre) y en medios digitales como Discrepemos (10 ago. 2026) y El PUCLítico (13 sep. 2026, cancelación de conversatorio en la UC junto a Mirosevic). No se hallaron entrevistas en radio ni televisión abierta nacional entre julio y diciembre de 2026; los formatos televisivos presentes en su feed corresponden a canales de pago o streaming (Vía X, Not News, TVR, Turno en Vivo).
+- Asimetría sobre Rabat y el PDG: La prensa tradicional no registró declaraciones de Rettig respecto del cruce entre Mirosevic y el PDG por «cogobierno» ni del rechazo a la AC contra Fernando Rabat (30 nov. 2026). Sin embargo, en redes sociales sí intervino: en X (@RodRettig) anunció el 30 de noviembre su intención de presentar una querella ligada a la Ley 20.393 en torno al caso Rabat y el 16 de diciembre abordó a los «Bad Boys» citando $95,2 millones, antecedentes del Servel y el Oficio N.° 2004 (Auditoría A); en Instagram publicó una pieza sobre la AC con el marcador 75 a favor, 69 en contra y 9 abstenciones, presentándola como protección parlamentaria al ministro (Auditoría B; véase el contraste con el artículo publicado en locomun.cl sobre el desenlace de esa sesión).
+- Procesos judiciales, gremio y fact-checking:- Querella por injurias graves con publicidad contra Sebastián Eyzaguirre y panelistas de La Cofradía: basada en el episodio #127 del 25 de mayo de 2026, ingresada el 26 de junio de 2026 ante el 8° Juzgado de Garantía de Santiago. Al 2 de julio la admisibilidad seguía pendiente; en noviembre figuró entre audiencias clave de acciones penales de rostros televisivos sin que se reportara resolución de fondo.
+- Querella por amenazas de muerte en Instagram (junio de 2025): sin actualizaciones reportadas entre 2025 y 2026.
+- Colegio de Abogados de Chile: electo consejero en junio de 2025 por la lista Todas y Todos; presentó su renuncia el 8 de septiembre de 2025 (reemplazado por Pablo Lagos Puccio), sin que se encuentren declaraciones públicas explicando los motivos.
+- Verificaciones externas: Fast Check calificó como #Real dos afirmaciones suyas en 2025 (abril: caída de 4,8 % de homicidios en 2024 respecto de 2023; diciembre: proyecto de Gaspar Rivas para disolver el Congreso). Mala Espina no registra verificaciones específicas sobre él.
+#### 4. Análisis desde el marco teórico de Lo Común
+Leído desde el marco teórico de Lo Común, que articula las teorías de la representación, la hegemonía y la recepción expuestas a continuación, el caso de Rodrigo Rettig ofrece un ejemplo nítido de aplicación intuitiva de la gramática de audiencia contemporánea (personificación, narración breve, alta frecuencia y crítica apoyada en datos), acompañada de tensiones estructurales propias de un liderazgo digital aún no institucionalizado.
+##### 4.1. Rostridad, capital profesional e hiperpersonalización (Manin; Deleuze y Guattari; Gramsci)
+En la democracia de audiencia descrita por Bernard Manin (1995), donde la representación se organiza en torno a personas antes que a partidos, y en la lectura de la rostridad de Deleuze y Guattari (1980), que estudia cómo un rostro concentra y organiza significados, puede leerse que Rettig construye un rostro autónomo del aparato partidario: abogado litigante, Emprendedor(a) y divulgador de datos. A diferencia de la comunicación institucional del PL, donde la ausencia de vocerías corales y la concentración en Vlado Mirosevic fueron documentadas en el artículo publicado en locomun.cl sobre el caso Rabat, Rettig aporta un polo digital propio de alto alcance, pero no articulado de forma permanente a la marca partidaria (apenas 5 de sus últimos 30 posts, un 16,7 %, exhiben marca o coautoría estricta del PL, y su biografía no menciona militancia).
+En los términos de Gramsci (1975), que distingue el dominio, ejercido mediante la coerción y la administración, de la dirección, que obtiene el consentimiento mediante ideas, y que llama intelectuales orgánicos a quienes producen esas ideas para un grupo, Rettig opera como un productor de interpretación pública identificado con el liberalismo, aunque su alcance no se traduce automáticamente en estructura territorial, bancada ni presencia sostenida en prensa tradicional.
+##### 4.2. Frontera antagónica y significantes (Laclau y Mouffe)
+En la descripción de las 84 piezas de Instagram (Auditoría B), el mapa de conceptos y adversarios muestra una frontera claramente concentrada en el Ejecutivo y su conducción económica, en consonancia con el principio de agonismo democrático frente a actores gobernantes:
+Núcleo conceptual / Actor en las 84 descripciones de IG (Auditoría B)
+Piezas donde aparece
+% sobre 84
+Economía / económico
+30
+35,7 %
+José Antonio Kast
+23
+27,4 %
+Datos / cifras / estadísticas
+21
+25,0 %
+Libertad / liberal
+20
+23,8 %
+Gabriel Boric (como contraste)
+15
+17,9 %
+Jorge Quiroz
+10
+11,9 %
+Hipocresía / archivo / contradicción / doble estándar
+8
+9,5 %
+Deuda / Dogmatismo-ideología / Igualdad-desigualdad
+7 cada uno
+8,3 % cada uno
+En el conteo de actores secundarios, el eje meta-mediático (Not News, Larraín, Feito: 5; Sin Filtros: 3) supera al PDG/Parisi (2) e iguala al eje Republicanos (3) / Kaiser (3). Bajo el marco de Lo Común se siguen dos implicancias:
+- Concentración correcta en el antagonista estructural, con fricción en los bordes: Al priorizar a Kast (23) y Quiroz (10) sobre el PDG (2), Rettig evita en Instagram el error de dispersar el grueso de su ofensiva contra la bancada bisagra cuyo cruce con Mirosevic se analizó en el artículo publicado en locomun.cl sobre ese episodio. No obstante, el uso puntual de calificativos fuertes en piezas concretas (timador, piramidal para el PDG, dogmático, maldad/crueldad) y la aparición de un 16,7 % de piezas recientes centradas en disputas personales o meta-medios abren una tensión con el límite agonístico que adopta Lo Común, que exige tratar al adversario como oponente legítimo y criticar sus actos verificables sin reducir el debate a descalificaciones globales (Mouffe, 2000).
+- Significante en construcción, pero con vínculo partidario débil: La presencia de libertad / liberal (20/84) y igualdad / desigualdad (7/84), junto al lema de los 250 mil («Libres para pensar, iguales para decidir, ciudadanos para construir Chile»), resuena con el núcleo de democracia liberal que propone Lo Común. Sin embargo, sin la explicitación recurrente de un vínculo institucional y de programas locales concretos, cabe pensar que la etiqueta opera más como identidad personal de comentarista que como cadena de equivalencias programática, es decir, como la articulación de demandas distintas bajo un mismo nombre (Laclau y Mouffe, 1985).
+##### 4.3. Verdad de hecho, trazabilidad y lectura de audiencias (Arendt; Popper; Hall)
+- Trazabilidad dual (fortaleza en el insumo, brecha en la forma): En X (@RodRettig), la Auditoría A verifica citas normativas y documentales precisas (Ley 20.393, Servel Oficio N.° 2004, montos específicos). En Instagram, las 84 descripciones recurren con frecuencia a porcentajes (15), montos en dinero (11), titulares de prensa (10) y capturas de pantalla (7), nombrando fuentes como Dipres (2), Banco Central (2), INE (1), Fiscalía (1) y Cuentas Nacionales (1). Sin embargo, solo 1 de 84 descripciones cita explícitamente un artículo legal (art. 11 de la Convención de Viena, 30 sep.). A diferencia de un dosier con enlaces auditables, la autoridad en Instagram se apoya en el archivo audiovisual, el titular en pantalla y la cifra hablada, lo que eleva su eficacia en recepción distraída pero dificulta la falsación rápida (Popper, 1959) por parte de un lector escéptico si el caption no adjunta enlace directo.
+- Decodificación de audiencias (Hall, 1980): Stuart Hall distingue tres lecturas posibles de un mensaje: dominante, cuando el público lo acepta en los términos propuestos; negociada, cuando acepta una parte y discute otra; y oposicional, cuando lo rechaza. La muestra estructurada de unos 80 comentarios con más me gusta (publicación de 250 mil y los 3 reels políticos más virales) es no calculable con los accesos públicos actuales. En consecuencia, no se informan porcentajes de lectura dominante, negociada ni oposicional. Lo único observable cualitativamente en los resúmenes de los tres reels con más me gusta (Auditoría B) es:- Lectura dominante (predominante en los resúmenes): celebra la fórmula «dato mata relato» y respalda la crítica a Quiroz y Kast; en el reel de Quiroz (10 nov.), los comentarios destacados cuestionan su autoridad moral para conducir la economía a partir de los antecedentes que el video expone.
+- Lecturas negociada y oposicional (sin citas literales recuperables en esta muestra): aparecen descritas de manera minoritaria como pedidos de prueba legal, acusaciones de sesgo o selección de datos, disputas sobre herencia económica e inflación y defensa de Kast.
+##### 4.4. Coherencia temporal y puntos de escrutinio
+Aplicando las mismas reglas documentales que Lo Común emplea frente a autoridades y oficialismo, el balance de coherencia muestra dos planos:
+- Consistencia observable: Mantenimiento sostenido de una línea de fiscalización económica y jurídica, uso recurrente de estadísticas oficiales y respaldo de dos evaluaciones #Real en Fast Check (2025).
+- Puntos abiertos ante el escrutinio público: (i) la renuncia al Consejo General del Colegio de Abogados (8 sep. 2025) a meses de resultar electo, sin explicación pública registrada en prensa; (ii) la indefinición de rol entre ejercicio profesional privado (Emprendedor(a) / encuadrado.com), opinión independiente y eventual precandidatura en el D11; y (iii) la necesidad de transparencia procesal cuando avancen o se resuelvan las acciones penales iniciadas (Eyzaguirre; amenazas de 2025).
+#### 5. Matriz cualitativa en seis ejes
+Los criterios metodológicos de Lo Común impiden asignar puntajes numéricos o calificaciones cerradas sin codificación completa de captions, transcripciones y comentarios. Por eso, los seis ejes del diagnóstico se presentan de forma estrictamente cualitativa:
+Eje de evaluación
+Estado cualitativo al 17 dic. 2026
+Evidencia clave y tensión observada
+Confianza
+1. Autonomía discursiva
+Instalación activa de agenda económica con componente reactivo en paneles
+El 30 % de los últimos 30 posts aborda economía y costo de vida, y marca contraste frente a Kast (23/84) y Quiroz (10/84). El 16,7 % reciente responde a meta-medios o polémicas de panel.
+Media
+2. Cobertura de demandas
+Predominio de macroeconomía, probidad y seguridad
+Abarca crecimiento, inflación/tasas, caja fiscal, impuestos y seguridad; menor presencia visible en la muestra de demandas microterritoriales específicas de comunas del D11 u otras regiones.
+Media-Baja (sin transcripciones)
+3. Núcleo y significantes
+Enunciación liberal reconocible, pero desacoplada de la estructura partidaria
+Libertad / liberal (20/84) y el lema de los 250 mil operan como marca cívica personal; no aparece mención al PL en la biografía y solo 5/30 piezas son estrictamente de marca partidaria.
+Media
+4. Trazabilidad
+Frecuente en cifras y datos oficiales; incompleta en enlaces y artículos en IG
+Dos #Real en Fast Check; 15 piezas con porcentajes y 11 con montos en IG; citas legales explícitas en X (Ley 20.393, Oficio Servel N.° 2004), pero solo 1/84 citas de artículo legal en descripciones de IG.
+Media
+5. Coherencia
+Consistencia factual con flancos biográficos/gremiales sin cierre público
+Sostiene un repertorio verificable y crítico, pero persisten preguntas abiertas sobre la renuncia al Colegio de Abogados (sep. 2025), la cronología partidaria reportada (Evópoli/Ciudadanos) y su eventual estatus de candidato.
+Media
+6. Posición y fuerza
+Alcance digital amplio en paralelo a baja institucionalización formal
+250 mil seguidores en IG y promedio destacado por Descifra, pero sin cargo electo, sin cargo en la directiva del PL y sin presencia registrada en radio o TV abierta nacional en el segundo semestre de 2026.
+Alta
+#### 6. Escenarios de proyección (2027 a 2029) y prueba pública
+De cara a los ciclos municipal/regional de 2028 y parlamentario/presidencial de 2029, el caso plantea tres trayectorias posibles, sin que ninguna resulte predeterminada:
+- Integración orgánica y despliegue coral: Articulación explícita entre la audiencia personal de Rettig, las cuentas institucionales del PL (@liberales_chile) y su bancada parlamentaria, lo que convertiría un alcance individual en capacidad institucional replicable.
+- Consolidación como analista/comentarista autónomo: Profundización del eje profesional y mediático (Entender el Poder, litigio complejo, asesoría en compliance y paneles de streaming), manteniendo independencia frente a las negociaciones partidarias y evitando los costos orgánicos de una campaña.
+- Rearticulación electoral: Uso del capital de notoriedad acumulado (cerca de 30.000 votos personales reportados en el D11 en 2025) en una negociación de lista más competitiva, dentro o fuera del pacto actual, lo cual exigiría traducir alcance digital general en arraigo territorial medible.
+##### Condiciones de refutación y fecha de verificación
+El diagnóstico se verifica el 31 de diciembre de 2027, con una muestra de los últimos 30 posts de @rodrigoarettigv a esa fecha codificada con las categorías de la sección 3.3, y con un barrido de prensa del año 2027. Los resultados se publican con independencia de su signo. Antes de esa fecha, cualquiera de los siguientes antecedentes se incorpora como rectificación a la vista:
+- Auditoría completa de comentarios y captions: La obtención del texto literal de los captions y de un censo verificable de comentarios con más me gusta en @rodrigoarettigv (n ≥ 80) permitirá calcular por primera vez las proporciones exactas de lectura dominante, negociada y oposicional (Hall) y verificar la frecuencia real de enlaces a fuentes primarias en Instagram.
+- Prueba de institucionalización partidaria: Si en la muestra de verificación al menos 10 de 30 posts (un tercio, frente a 5 de 30 en esta entrega) exhiben marca o coautoría del PL, o si Rettig asume un cargo orgánico formal en el partido o una vocería compartida con su bancada, el diagnóstico de desacople institucional queda refutado.
+- Prueba de alcance en prensa tradicional: Si durante 2027 se registran al menos tres entrevistas o columnas suyas en radio, televisión abierta o prensa escrita de circulación nacional, frente a ninguna entre julio y diciembre de 2026, la tesis de concentración en streaming y redes sociales queda refutada.
+- Cierres documentales: Resoluciones oficiales en el 8° Juzgado de Garantía de Santiago (causa Eyzaguirre), explicaciones públicas sobre la renuncia al Colegio de Abogados y verificación directa de historial partidario ante el Servel permitirán actualizar el eje de coherencia.
+#### Registro de fuentes, derecho a respuesta y licencia
+- Fuentes de Lo Común: estudio de Descifra (Copesa y Artool), difundido por La Tercera el 27 de septiembre de 2026; artículos publicados en locomun.cl sobre el cruce entre Mirosevic y el PDG y sobre la acusación constitucional contra Fernando Rabat (noviembre y diciembre de 2026).
+- Evidencia empírica primaria y secundaria levantada para esta entrega (17 dic. 2026): Captura directa de escritorio de @rodrigoarettigv (Instagram); Auditoría A (identificadores, reel indexado externamente y publicaciones de X @RodRettig); Auditoría B (84 piezas de Instagram, matriz de los últimos 30 posts, post de los 250 mil y resumen cualitativo de comentarios en tres reels); y barrido de prensa y registros oficiales ene.–dic. 2026 (La Cuarta, Discrepemos, El PUCLítico, Emol, Fast Check, Mala Espina, registros del Colegio de Abogados y del 8° Juzgado de Garantía de Santiago).
+- Limitaciones explícitas: Sin acceso a Insights privados de Meta, reproducciones oficiales por reel, duración exacta, captions completos en bloque, censos individuales de comentarios ni historial íntegro de TikTok, X y YouTube.
+- Derecho a respuesta y rectificación abierta: Conforme al código ético de Lo Común, Rodrigo Rettig, el Partido Liberal o cualquier persona o institución mencionada en este análisis puede remitir antecedentes documentales, aclaraciones biográficas o resoluciones judiciales o gremiales; toda rectificación verificable se incorporará a la vista con fecha.
+- Licencia: Producción pública de Lo Común · Laboratorio Político y Estratégico (locomun.cl), distribuida bajo licencia Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0).
+
+## El absurdo de la deuda cero en una economía moderna: una lectura del IPoM de diciembre de 2026
+
+- Autor: Bernardo de Las Heras
+- Fecha: 20 de diciembre de 2026
+- Clase: Columna de análisis
+- Marco declarado: Paradoja del ahorro (Keynes, 1936); endeudamiento público en la contracción de balances privados (Koo, 2009); saldos sectoriales (Godley y Lavoie, 2007); liquidez provista por el Estado (Holmström y Tirole, 1998); demanda de activos seguros (Caballero, Farhi y Gourinchas, 2017); creación de dinero por los bancos (McLeay, Radia y Thomas, 2014); multiplicadores fiscales en recesión (Guajardo, Leigh y Pescatori, 2014; Blanchard y Leigh, 2013); sostenibilidad de la deuda (Blanchard, 2019)
+- Fuentes: Informe de Política Monetaria y estadísticas del Banco Central de Chile, datos de la CEPAL citados por prensa, notas de prensa chilena y literatura académica en economía.
+- Revisión: Sin revisión previa por una persona distinta de su autor
+- URL: https://locomun.cl/analisis/el-absurdo-de-la-deuda-cero.html
+
+El Banco Central publicó el 16 de diciembre de 2026 un Informe de Política Monetaria que confirma la recesión: el PIB caería 0,5% este año, y la CEPAL proyecta que Chile será el único país de Sudamérica con crecimiento negativo. ¿Qué parte de ese resultado se explica por una idea sobre la deuda pública que la teoría económica dejó atrás hace décadas?
+
+El gobierno de José Antonio Kast ha hecho de la negativa a endeudarse un criterio de conducción económica. En marzo ordenó un recorte transversal de 3% del gasto de los ministerios y suspendió el efecto amortiguador del Mecanismo de Estabilización de Precios de los Combustibles (MEPCO), lo que trasladó de una vez el precio internacional del petróleo a los consumidores (Ex-Ante, 2026; El Dínamo, 2026). En noviembre, ante la propuesta de ampliar el endeudamiento para contener el precio de los combustibles, el ministro de Hacienda, Jorge Quiroz, respondió: «no contemplamos en absoluto ningún endeudamiento» (El Dínamo, 2026). El Presidente resumió el criterio ante los empresarios reunidos en Enade: «Podíamos haber pedido prestado, como algunos decían, pero eso no era lo responsable» (BioBioChile, 2026a).
+Detrás de esas decisiones opera una premisa que el oficialismo presenta como sentido común y que su electorado comparte: que la deuda pública es un mal en sí mismo, que el Estado debe administrarse como un hogar prudente y que una economía mejora a medida que su Estado deja de pedir prestado, con la deuda cero como horizonte ideal.
+Esta columna sostiene que esa premisa proviene del programa de ajuste de los años ochenta y que no describe el funcionamiento de una economía financiera contemporánea. En Chile, el ahorro financiero que hogares y empresas mantienen en depósitos a plazo, fondos mutuos, bonos y ahorro previsional voluntario equivale a cerca de treinta veces el efectivo en circulación. Ese ahorro se convierte en gasto, inversión y empleo presentes solo si alguien se endeuda contra él. Cuando hogares y empresas se retraen, el deudor confiable que queda disponible es el Estado. Negarse a endeudarse en plena contracción retira a ese deudor en el momento en que la economía más lo necesita, y el IPoM de diciembre registra las consecuencias.
+### Lo que registra el IPoM de diciembre
+El Informe de Política Monetaria (IPoM) de diciembre describe una economía en contracción, con inflación al alza y un mercado laboral deteriorado. Sus cifras principales son las siguientes (Banco Central de Chile, 2026a):
+- El PIB caería 0,5% en 2026, principalmente por una contracción de la minería en torno a 7,5%; el PIB no minero crecería apenas 0,5%.
+- Para 2027 el rango de crecimiento se redujo a entre 1,75% y 2,75%, desde el 2% a 3% proyectado en septiembre.
+- La inflación llegó a 4,8% anual en noviembre, se ubicaría cerca de 5% en los próximos meses y su convergencia a la meta de 3% se posterga hasta mediados de 2028.
+- El Consejo subió la tasa de política monetaria en 25 puntos base, hasta 4,75%, y anticipa una trayectoria de tasas más alta que la prevista.
+- La tasa de desocupación llegó a 10% en el trimestre móvil terminado en octubre.
+El informe atribuye el debilitamiento de la demanda interna a un conjunto de factores que enumera expresamente: el impacto negativo del alza de los combustibles en los ingresos de los hogares, el deterioro del mercado laboral, la caída de la confianza de personas y empresas, el estrechamiento de las condiciones financieras, la menor inversión pública, la debilidad del sector inmobiliario y la postergación de proyectos privados (Banco Central de Chile, 2026a, p. 4). Sobre la inflación, señala que los precios de los combustibles se mantuvieron por sobre lo anticipado y que la depreciación del peso amplió las presiones (Banco Central de Chile, 2026a, pp. 49-50).
+Dos elementos del informe interesan para el argumento de esta columna. El primero es que dos de los factores del deterioro, el alza de los combustibles y la menor inversión pública, son resultado directo de decisiones fiscales del gobierno. El segundo es que la recuperación proyectada para 2027 descansa en el sector público: el escenario supone un crecimiento del gasto acorde con el presupuesto aprobado, con recuperación de la inversión pública, y señala como principal impulso de la inversión la implementación de la Ley de Reconstrucción, cuyo plazo constituye un riesgo (Banco Central de Chile, 2026a, pp. 6, 40-41). El propio Banco Central sitúa en el gasto del Estado la fuente principal de la salida de la recesión.
+El contraste regional refuerza el diagnóstico. Según el Balance Preliminar de la CEPAL, América del Sur crecería 1,9% en 2026, mientras Chile caería 0,5%, como único país de la subregión con crecimiento negativo (BioBioChile, 2026b). La caída de la minería explica buena parte de la diferencia, pero un PIB no minero que crece 0,5% en un año de expansión regional indica que la demanda interna carece de un sostén propio.
+### La receta de los años ochenta
+La idea de que reducir la deuda pública mejora por sí misma la economía tiene un origen histórico preciso. Tras la crisis de la deuda latinoamericana de 1982, los programas de ajuste promovidos por los organismos financieros internacionales hicieron de la disciplina fiscal su primera condición. John Williamson sistematizó ese programa en 1990 bajo el nombre de Consenso de Washington, y la disciplina fiscal encabeza su lista de diez reformas (Williamson, 1990).
+Esa receta respondía a un problema real de su tiempo. Los Estados latinoamericanos de los ochenta debían en moneda extranjera a acreedores externos, enfrentaban inflaciones altas y operaban con sistemas financieros internos pequeños. En ese contexto, cada peso de déficit presionaba la emisión, el tipo de cambio y la solvencia externa. La disciplina fiscal era una respuesta razonable a esas condiciones particulares.
+El paso de la receta al sentido común se produjo mediante una analogía: el Estado como hogar. Un hogar que gasta más de lo que gana se empobrece, y uno que paga sus deudas prospera; por extensión, un Estado sin deuda sería un Estado sano. El ministro Quiroz expresó esa analogía al presentar el Decreto de Política Fiscal: «Cada peso que gasta el Estado es un peso de todos los chilenos» (El Mostrador, 2026). En la década de 2000 la analogía recibió respaldo académico con la tesis de la austeridad expansiva, según la cual los recortes de gasto pueden aumentar el crecimiento al mejorar la confianza de los inversionistas (Alesina y Ardagna, 2010).
+La evidencia posterior refutó esa tesis. Guajardo, Leigh y Pescatori (2014), economistas del Fondo Monetario Internacional, revisaron los episodios de consolidación fiscal en economías avanzadas con un método que corrige los sesgos de los estudios anteriores y encontraron que los ajustes reducen el producto y aumentan el desempleo en el corto plazo. Blanchard y Leigh (2013) mostraron que los pronósticos de crecimiento durante la crisis europea subestimaron sistemáticamente el daño de la austeridad, porque los multiplicadores fiscales en recesión eran bastante mayores que los supuestos. El propio Fondo, que había difundido la receta, documentó sus límites.
+Corresponde una precisión. La regla oficial del gobierno tolera la deuda: el Decreto de Política Fiscal fija como ancla una deuda bruta del Gobierno Central de 45% del PIB, y Quiroz afirmó en esa ocasión que «la disciplina fiscal no es un fin en sí misma» (El Mostrador, 2026). La práctica, en cambio, trata cada nuevo endeudamiento como una irresponsabilidad. El gobierno rechazó endeudarse para amortiguar el alza de los combustibles y, cuando en noviembre debió congelar los precios tras la movilización de los camioneros, financió el costo de US$547 millones con la venta de activos del Tesoro Público (El Dínamo, 2026). Lo que esta columna discute es ese criterio práctico y el discurso que lo acompaña, que su electorado recibe como la versión correcta de la economía.
+### Cómo está compuesto el dinero en Chile
+La analogía del hogar supone que el dinero es una cantidad dada que el Estado, como una familia, debe administrar sin excederse. Las estadísticas monetarias del Banco Central muestran otra composición. El Banco Central agrupa el dinero en agregados de liquidez decreciente (Banco Central de Chile, 2026b):
+- M1: el circulante (billetes y monedas en poder del público) más los depósitos en cuenta corriente, los depósitos a la vista y el ahorro a la vista. Es el dinero disponible para pagar hoy.
+- M2: el M1 más los depósitos y el ahorro a plazo, las cuotas de fondos mutuos de deuda de hasta un año y las captaciones de cooperativas.
+- M3: el M2 más los depósitos en moneda extranjera, los documentos del Banco Central, los bonos de la Tesorería, las letras de crédito, el resto de las cuotas de fondos mutuos y el ahorro previsional voluntario.
+Los saldos más recientes disponibles permiten comparar cada agregado con el circulante:
+Agregado
+Saldo (miles de millones de pesos)
+Veces el circulante
+Circulante (promedio semanal a octubre de 2026)
+11.308
+1
+M1 (noviembre de 2026)
+64.446
+5,7
+M2 (noviembre de 2026)
+209.705
+18,5
+M3 (noviembre de 2026)
+413.160
+36,5
+Fuentes: circulante, Banco Central de Chile (2026c); M1, M2 y M3, datos del Banco Central de Chile publicados por Trading Economics (2026). Las cifras corresponden a fechas cercanas pero distintas, por lo que los cocientes deben leerse como órdenes de magnitud.
+La tabla permite precisar una intuición frecuente. El dinero de uso inmediato, el M1, equivale a cerca de seis veces el efectivo. El dinero comprometido a plazo, es decir, la diferencia entre M3 y M1, suma unos 348.714 miles de millones de pesos y equivale a cerca de treinta y una veces el efectivo en circulación. La mayor parte de la riqueza financiera de los chilenos consiste en depósitos a plazo, cuotas de fondos, bonos y ahorro previsional, que son promesas de pago a una fecha futura.
+Cada una de esas promesas tiene un deudor. Un depósito a plazo rinde interés porque el banco prestó esos recursos a alguien que comprometió sus ingresos futuros para pagarlos. El Banco de Inglaterra describió este mecanismo en un documento de divulgación que corrigió la versión de manual: en las economías modernas, la mayor parte del dinero se crea cuando los bancos otorgan préstamos, y los depósitos son la contrapartida contable de esas deudas (McLeay, Radia y Thomas, 2014). El acervo de dinero de una economía es, en su mayor parte, el reflejo de su endeudamiento.
+La definición de M3 contiene además un dato que la analogía del hogar no puede explicar: los bonos de la Tesorería forman parte del dinero amplio de Chile. La deuda del Estado es uno de los activos en que los hogares, las empresas y los fondos guardan su ahorro.
+### El deudor confiable
+Si la mayor parte del dinero consiste en promesas de pago futuro, la pregunta relevante para el crecimiento es quién está dispuesto a endeudarse para que ese ahorro se use en el presente. Un ahorro que no encuentra deudor no financia inversión ni consumo, y la producción que habría generado no ocurre.
+John Maynard Keynes describió este problema como la paradoja del ahorro. Cuando todos los agentes intentan ahorrar más al mismo tiempo, el gasto cae, los ingresos caen con él y el ahorro total no aumenta (Keynes, 1936). Richard Koo documentó su versión contemporánea en Japón: cuando hogares y empresas dejan de endeudarse para ordenar sus balances, la economía se contrae aunque las tasas de interés sean bajas, y el endeudamiento público es lo que sostiene la demanda mientras dura ese proceso (Koo, 2009). La contabilidad de saldos sectoriales formaliza la misma relación: el ahorro financiero neto del sector privado, del sector público y del resto del mundo suma cero, de modo que si el sector privado ahorra más de lo que invierte y el resto del mundo no absorbe la diferencia, algún otro sector debe incurrir en déficit (Godley y Lavoie, 2007).
+El Estado ocupa ese lugar por una razón que la teoría económica ha precisado. Holmström y Tirole (1998) mostraron que el Estado puede proveer liquidez que el sector privado no puede crear por sí solo, porque es el único agente capaz de comprometer de manera creíble ingresos futuros de toda la economía, mediante su potestad tributaria. Caballero, Farhi y Gourinchas (2017) documentaron que las economías contemporáneas demandan activos seguros en cantidades crecientes, porque fondos de pensiones, aseguradoras, bancos y hogares necesitan instrumentos de bajo riesgo, y que la escasez de esos activos deprime las tasas y la actividad. La deuda soberana de un Estado solvente es el principal de esos activos. El Estado es el deudor confiable de última instancia de una economía financiera.
+El IPoM de diciembre describe una economía en la que los deudores privados se retiran. El crédito bancario crece de forma acotada, la confianza de hogares y empresas cae y los proyectos privados se postergan (Banco Central de Chile, 2026a, pp. 4, 21). Mientras tanto, el ahorro sigue fluyendo hacia instrumentos de plazo: solo en noviembre, los bancos captaron 52.411 miles de millones de pesos en depósitos a plazo en moneda nacional, a tasas de entre 4,1% y 5,3% según el plazo (Banco Central de Chile, 2026d). En esas condiciones, el gobierno retiró también al deudor público.
+#### El alza de los combustibles y los recortes
+Las dos decisiones fiscales que el IPoM identifica entre las causas de la contracción muestran el mecanismo en funcionamiento.
+La primera es el alza de los combustibles. A fines de marzo, el gobierno suspendió el efecto amortiguador del MEPCO y los precios subieron hasta $391,5 por litro en las gasolinas y $580,3 en el diésel (BioBioChile, 2026a). El MEPCO existe para que el Estado absorba de forma transitoria las fluctuaciones del precio internacional del petróleo; su suspensión trasladó de una vez ese costo a los hogares para evitar que el fisco se endeudara. El Banco Central registra el resultado: el alza redujo los ingresos de los hogares, y el precio de los combustibles es el principal factor de una inflación que llevó al Consejo a subir la tasa de política monetaria a 4,75% (Banco Central de Chile, 2026a, pp. 4, 49; The Clinic, 2026b). El ahorro fiscal se transformó en un costo mayor del crédito para toda la economía. En noviembre, tras la movilización de los camioneros, el gobierno congeló los precios por un costo de US$547 millones, con un gasto acumulado del MEPCO de US$1.400 millones al 5 de noviembre (El Dínamo, 2026). El fisco terminó absorbiendo parte del shock de todos modos, ocho meses después y luego de que el daño sobre la demanda estuviera hecho.
+La segunda es el recorte del gasto. En marzo, Hacienda ordenó un recorte transversal de 3% a todos los ministerios, con una primera fase de US$3.000 millones para 2026, que incluía revisar las inversiones de cada servicio (Ex-Ante, 2026). El IPoM señala la menor inversión pública como uno de los factores de la caída de la inversión total (Banco Central de Chile, 2026a, pp. 4, 16). En una economía donde los deudores privados ya se retiraban, el recorte retiró también la demanda pública, y la contracción de la inversión redujo los ingresos de las empresas y del empleo que habrían pagado impuestos.
+El resultado fiscal de esta política tampoco corresponde a lo que la analogía del hogar promete. La deuda bruta del Gobierno Central alcanzó 44,7% del PIB en septiembre, al borde del límite de 45% fijado por el propio gobierno, en parte por el alza del tipo de cambio (The Clinic, 2026a). La deuda se mide como proporción del PIB, y una política que reduce el PIB eleva esa proporción aunque reduzca el gasto.
+### Los límites del argumento
+La crítica a la deuda cero no equivale a afirmar que el endeudamiento público carece de costo. Tres límites deben quedar explícitos.
+El primero es el costo financiero. El IPoM informa que la tasa del bono a diez años de Estados Unidos subió en torno a 100 puntos base desde febrero y estima que cada 100 puntos de alza en esa tasa se traspasan en cerca de 80 a las tasas largas chilenas (Banco Central de Chile, 2026a, pp. 22-23). Endeudarse hoy cuesta más que hace un año. La sostenibilidad de una deuda depende de la relación entre la tasa de interés que paga y el crecimiento de la economía (Blanchard, 2019), y en recesión esa relación empeora. El mismo criterio, sin embargo, cuestiona la austeridad: un ajuste que reduce el crecimiento también deteriora la relación entre deuda y producto.
+El segundo es la inflación. Con una inflación cercana a 5%, una expansión amplia del gasto corriente podría presionar los precios y obligar a tasas más altas. El argumento de esta columna justifica un endeudamiento focalizado y transitorio: amortiguar un shock de precios externo como el del petróleo, sostener la inversión pública y acelerar la reconstrucción. No justifica un aumento permanente del gasto corriente financiado con deuda.
+El tercero es la confianza. Un Estado es un deudor confiable mientras sus reglas lo hacen creíble. Chile construyó esa credibilidad con una regla de balance estructural que ordena ahorrar en los ciclos favorables y permite endeudarse en los adversos, y con el ancla de deuda de 45% del PIB que el gobierno mantiene. El propio Informe de Finanzas Públicas proyecta que la deuda bruta se mantendría entre 42,5% y 44% del PIB hasta 2031 (CNN Chile, 2026). Esa regla existe para que el Estado pueda usar su capacidad de endeudamiento en una recesión como la actual. Renunciar a usarla en el momento para el que fue diseñada desperdicia la credibilidad acumulada.
+### El riesgo de 2027 y una teoría por actualizar
+En 2026, Chile se contrajo mientras Sudamérica crecía. Eso indica que el entorno regional no explica la recesión. La CEPAL proyecta que América del Sur crecería 2,2% en 2027 (BioBioChile, 2026b), pero el IPoM de diciembre ya revisó a la baja las perspectivas para América Latina (Banco Central de Chile, 2026a, p. 43).
+Lo que sigue es una proyección condicional y se declara como tal. Si el crecimiento regional se debilita en 2027, la economía chilena dependerá en mayor medida de su demanda interna. Con hogares que perdieron ingresos, empresas que postergan proyectos y un crédito bancario acotado, el único agente en condiciones de sostener esa demanda sería el Estado. Si el gobierno mantiene el criterio de no endeudarse, la economía enfrentaría un shock externo sin el deudor que en otros países amortigua esos episodios, y la recuperación que el Banco Central proyecta, que descansa en el gasto público y en la Ley de Reconstrucción, quedaría expuesta a ese riesgo.
+El problema de fondo es de teoría. La economía chilena de 2026 guarda la mayor parte de su riqueza financiera en promesas de pago futuro, en un volumen que equivale a cerca de treinta veces el efectivo en circulación, y una de esas promesas es la propia deuda del Estado. En una economía así, el ahorro necesita deudores, y cuando los privados se retiran, el Estado solvente es el deudor que mantiene ese ahorro conectado con la producción y el empleo. El gobierno aplica a esta economía una receta formulada para las crisis de deuda externa de los años ochenta y defendida con la analogía del hogar. El IPoM de diciembre registra el resultado: recesión, desempleo de 10% e inflación de 5%, en un año en que el resto de Sudamérica creció.
+### Referencias
+Alesina, A. y Ardagna, S. (2010). Large changes in fiscal policy: Taxes versus spending. Tax Policy and the Economy, 24, 35–68.
+Banco Central de Chile. (2026a). Informe de Política Monetaria, diciembre de 2026. https://www.bcentral.cl/documents/33528/8929324/IPoM%20Diciembre%202026.pdf/8a4da20a-0a71-3366-d4b1-ec923e4afcdf
+Banco Central de Chile. (2026b). Boletín Estadístico, 18 de marzo de 2026 (Serie 90, N.° 1268). https://si3.bcentral.cl/estadisticas/Principal1/enlaces/Informes/BOLETIN/pdf/BE20260318.pdf
+Banco Central de Chile. (2026c). Agregados monetarios: promedios a la fecha [Base de Datos Estadísticos]. https://si3.bcentral.cl/Siete/ES/Siete/Cuadro/CAP_DYB/MN_ESTAD_MON55/ICS_AGREGADOS
+Banco Central de Chile. (2026d). Estadísticas Monetarias y Financieras, noviembre de 2026. https://www.bcentral.cl/documents/33528/8854676/Informe+Mensual+de+Estad%C3%ADsticas+Monetarias+y+Financieras+noviembre+2026.pdf/e42dc36e-fb34-23a0-d4e1-03a45a7e2683
+BioBioChile. (2026a, 28 de octubre). Kast reitera defensa al bencinazo: «Sabíamos que ese costo lo íbamos a pagar en las encuestas». https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/10/28/kast-reitera-defensa-al-bencinazo-sabiamos-que-ese-costo-lo-ibamos-a-pagar-en-las-encuestas.shtml
+BioBioChile. (2026b, 16 de diciembre). Cepal proyecta que Chile sería el único país de Sudamérica que cerraría con recesión económica en 2026. https://www.biobiochile.cl/noticias/economia/actualidad-economica/2026/12/16/cepal-proyecta-que-chile-seria-el-unico-pais-de-sudamerica-que-cerraria-con-recesion-economica-en-2026.shtml
+Blanchard, O. (2019). Public debt and low interest rates. American Economic Review, 109(4), 1197–1229.
+Blanchard, O. y Leigh, D. (2013). Growth forecast errors and fiscal multipliers. American Economic Review, 103(3), 117–120.
+Caballero, R. J., Farhi, E. y Gourinchas, P.-O. (2017). The safe assets shortage conundrum. Journal of Economic Perspectives, 31(3), 29–46.
+CNN Chile. (2026). Hacienda recorta a 0,7% la proyección de crecimiento para 2026 y la deuda pública llegaría a 44% del PIB en 2029. https://www.cnnchile.com/negocios/hacienda-recorta-proyeccion-de-crecimiento-para-2026-y-deuda-publica-llegaria-a-44-del-pib-en-2029/
+El Dínamo. (2026, 12 de noviembre). Del bencinazo al congelamiento: el giro del Gobierno y la prueba para su meta fiscal. https://www.eldinamo.cl/politica/2026/11/12/del-bencinazo-al-congelamiento-el-giro-del-gobierno-y-la-prueba-para-su-meta-fiscal/
+El Mostrador. (2026, 9 de julio). Gobierno y Quiroz oficializan Decreto de Política Fiscal: cuidarán «con celo» dinero de chilenos. https://www.elmostrador.cl/noticias/pais/2026/07/09/gobierno-y-quiroz-oficializan-decreto-de-politica-fiscal-cuidaran-con-celo-dinero-de-chilenos/
+Ex-Ante. (2026, 9 de marzo). «El ajuste es ineludible»: Jorge Quiroz comienza recorte de US$3.800 millones para este año con drásticos cambios. https://www.ex-ante.cl/economia/el-ajuste-es-ineludible-jorge-quiroz-comienza-recorte-de-us-3800-millones-para-este-ano-con-drasticos-cambios/
+Godley, W. y Lavoie, M. (2007). Monetary economics: An integrated approach to credit, money, income, production and wealth. Palgrave Macmillan.
+Guajardo, J., Leigh, D. y Pescatori, A. (2014). Expansionary austerity? International evidence. Journal of the European Economic Association, 12(4), 949–968.
+Holmström, B. y Tirole, J. (1998). Private and public supply of liquidity. Journal of Political Economy, 106(1), 1–40.
+Keynes, J. M. (1936). The general theory of employment, interest and money. Macmillan.
+Koo, R. C. (2009). The holy grail of macroeconomics: Lessons from Japan's great recession. Wiley.
+McLeay, M., Radia, A. y Thomas, R. (2014). Money creation in the modern economy. Bank of England Quarterly Bulletin, 54(1), 14–27.
+The Clinic. (2026a, 2 de noviembre). Deuda bruta del Gobierno Central queda al borde del límite de 45% fijado por el ministro Quiroz: en septiembre alcanzó un 44,7% del PIB. https://www.theclinic.cl/2026/11/02/deuda-bruta-del-gobierno-central-queda-al-borde-del-limite-prudencial-de-45-en-septiembre-alcanzo-un-447-del-pib/
+The Clinic. (2026b, 16 de diciembre). Banco Central confirma empeoramiento del escenario macro y estanflación para este año con caída del PIB de 0,5% e inflación en 5%. https://www.theclinic.cl/2026/12/16/banco-central-confirma-empeoramiento-del-escenario-macro-y-estanflacion-para-este-ano-con-caida-del-pib-de-05-e-inflacion-en-5
+Trading Economics. (2026). Chile money supply M3 [Datos del Banco Central de Chile]. https://tradingeconomics.com/chile/money-supply-m3
+Williamson, J. (1990). What Washington means by policy reform. En J. Williamson (Ed.), Latin American adjustment: How much has happened? Institute for International Economics.
 
 ## Zoopolítica Aplicada y los límites de la organización política en Chile
 
